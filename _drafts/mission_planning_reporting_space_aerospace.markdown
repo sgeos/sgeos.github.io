@@ -888,6 +888,36 @@ and the text notes that the study doubled the dry weight margin to reach that fi
 For the terminal descent of the lander the Addendum studied margins on the nominal delta-v and states its choice.
 "A 30% delta-V margin was selected as the reference baseline."
 
+The spacing of the rows follows from the orbits,
+and the main report states it.
+"Mission opportunities occur approximately every 2.1 years in a cycle that repeats every 15 years"
+[Drake 2009a][agency_nasa_dra5_2009].
+The interval is the synodic period,
+the time after which two planets that start abreast of each other in their orbits are abreast again.
+A NASA educational page by David Stern derives it from the rates at which Earth and Mars go round the Sun,
+with Earth one full orbit ahead of Mars at the end of each synodic period
+[Stern 2004][agency_nasa_stargazers_21d].
+Let $T\_{\mathrm{I}}$ be the sidereal orbital period of the inner planet,
+$T\_{\mathrm{O}}$ that of the outer planet
+and $S$ the synodic period,
+all in the same unit of time.
+
+$$
+\frac{1}{S} = \frac{1}{T_{\mathrm{I}}} - \frac{1}{T_{\mathrm{O}}}
+\tag{1}
+$$
+
+The page takes the orbital period of Mars as 1.8822 years.
+With the period of Earth as one year,
+the relation gives a synodic period of 2.1335 years,
+or about 25.6 months.
+The Addendum's eight crewed departures run from 23 February 2031 to 6 February 2046,
+which makes seven intervals of 2.14 years on average.
+Seven synodic periods make 14.93 years,
+which is the cycle of about 15 years that the main report names.
+A launch window in a plan of this kind is therefore fixed by the synodic period,
+and a mission that misses one window waits about 2.1 years for the next.
+
 ### Ground Rules and Assumptions
 
 The Addendum separates what the study held fixed from what it was free to vary.
@@ -1041,6 +1071,48 @@ and aggregates the individual costs by a linear sum.
 The report names the alternative.
 A linear sum is pessimistic and assumes that the manoeuvres depend fully on one another.
 A root sum square is optimistic and assumes that they are independent.
+The report names the two rules and prints neither as a formula,
+so the following statement of them is the author's.
+Let $\Delta V\_{i}$ be the cost of the $i$th manoeuvre at a chosen percentile,
+in metres per second,
+and let each sum run over the manoeuvres aggregated.
+
+$$
+\begin{aligned}
+\Delta V_{\mathrm{LS}} &= \sum_{i} \Delta V_{i} \\
+\Delta V_{\mathrm{RSS}} &= \Bigl( \sum_{i} \Delta V_{i}^{2} \Bigr)^{1/2}
+\end{aligned}
+\tag{2}
+$$
+
+For the tour of Jupiter's moons at the 99 percent level,
+the report prints a total of 301 metres per second by the linear sum and 157 metres per second by the root sum square,
+over 33 fly-bys.
+Each column also gives a cost per fly-by for each of four phases of the tour.
+On the author's check,
+those costs multiplied by the number of fly-bys in each phase sum to 301.5 and 157.2 metres per second.
+The root sum square therefore applies within a phase,
+and the phases add linearly in both columns.
+
+A Monte Carlo analysis of one phase found the real cost between the two rules,
+at 74 to 79 percent of the way from the root sum square to the linear sum,
+and the report takes 75 percent for the budget.
+Let $\bar{c}\_{\mathrm{LS}}$ and $\bar{c}\_{\mathrm{RSS}}$ be the two totals divided by the number of fly-bys,
+$f$ that fraction
+and $\Delta V\_{\mathrm{GA}}$ the average stochastic cost that the budget allows for each gravity assist.
+
+$$
+\Delta V_{\mathrm{GA}} = \bar{c}_{\mathrm{RSS}} + f \left( \bar{c}_{\mathrm{LS}} - \bar{c}_{\mathrm{RSS}} \right)
+\tag{3}
+$$
+
+[ESA 2017][esa_juice_crema_2017]
+
+The report takes the averages as 4.8 and 9.1 metres per second.
+With $f$ at 0.75 the relation gives 8.0 metres per second for each gravity assist,
+which the report rounds to 8.
+The stochastic budget is therefore neither of the two rules but a stated point between them,
+fixed by a simulation.
 The author's reading is that this report treats the margin as a property of navigation,
 computed and tabulated,
 where other documents add it as a percentage.
@@ -1112,7 +1184,7 @@ The predicted mass is the basic mass with its growth allowance.
 
 $$
 M_{\mathrm{P}} = M_{\mathrm{B}} + M_{\mathrm{G}}
-\tag{1}
+\tag{4}
 $$
 
 The margin is what remains between the predicted mass and the allowable mass,
@@ -1120,7 +1192,7 @@ and the rule states it as a percentage $m$ of the basic mass.
 
 $$
 m = \frac{M_{\mathrm{A}} - M_{\mathrm{P}}}{M_{\mathrm{B}}} \times 100
-\tag{2}
+\tag{5}
 $$
 
 In the standard's own notation the second relation reads
@@ -1136,6 +1208,24 @@ more than 10 percent at the Preliminary Design Review,
 more than 5 percent at the Critical Design Review,
 more than 2 percent at the System Integration Review
 and zero in Phase D.
+
+The test that a reviewer applies at each of these milestones is the author's formalisation of the table.
+Let $m\_{\mathrm{req}}$ be the margin in percent that the table sets for the review in question.
+
+$$
+m > m_{\mathrm{req}}
+\tag{6}
+$$
+
+The table prints its thresholds with a strict sign.
+The illustration above,
+with a margin of exactly 15 percent,
+therefore fails the test at the System Requirements Review,
+where the threshold is 15 percent,
+and passes it at the Preliminary Design Review,
+where the threshold is 10 percent.
+The table prints a bare zero for Phase D without a sign,
+and the author reads that entry as a margin of no less than zero.
 
 Two notes to the table matter to anyone who writes a budget.
 The first fixes the vocabulary.
@@ -1172,6 +1262,35 @@ and 2 percent of propellant residuals.
 The document does not use the words deterministic or stochastic.
 That division comes from the mission analysis report above.
 
+The author writes the delta-v rules of this document as one sum.
+Let $\Delta V\_{\mathrm{acc}}$ be the delta-v of the accurately calculated manoeuvres,
+$\Delta V\_{\mathrm{gen}}$ that of the general orbit maintenance manoeuvres,
+$\Delta V\_{\mathrm{att}}$ that of attitude control and angular momentum management,
+all in metres per second,
+$N\_{\mathrm{pl}}$ the number of planetary gravity assists,
+$N\_{\mathrm{moon}}$ the number of gravity assists at moons
+and $\Delta V\_{\mathrm{B}}$ the delta-v that the budget must carry.
+The sum assumes chemical propulsion and effective delta-v figures that already include gravity losses.
+It leaves out launcher dispersion,
+for which the document requires an assessment and sets no percentage.
+
+$$
+\begin{aligned}
+\Delta V_{\mathrm{B}} ={}& 1.05 \, \Delta V_{\mathrm{acc}} + 2 \left( \Delta V_{\mathrm{gen}} + \Delta V_{\mathrm{att}} \right) \\
+&+ 15 \, N_{\mathrm{pl}} + 10 \, N_{\mathrm{moon}}
+\end{aligned}
+\tag{7}
+$$
+
+The two allocations are in metres per second for each gravity assist.
+As an illustration by the author,
+the six rows of the lunar orbiter's budget marked deterministic total 1,126 metres per second.
+Treated as accurately calculated,
+those rows would carry a margin of about 56 metres per second under this document.
+The orbiter's budget holds 39 metres per second as unallocated margin for all of its rows together.
+The same manoeuvres therefore carry different margins under two documents,
+and nobody can compare a budget that does not name its convention with another.
+
 A second ESA guideline,
 for satellites in low Earth orbit,
 takes the opposite line
@@ -1193,7 +1312,7 @@ and $V\_{\mathrm{e}}$ the exhaust velocity.
 
 $$
 P_{\mathrm{EOL}} = \left( m_{\mathrm{dry}} + P_{\mathrm{RES}} + P_{\mathrm{UNC}} \right) \left( e^{\Delta V_{\mathrm{EOL}} / V_{\mathrm{e}}} - 1 \right)
-\tag{3}
+\tag{8}
 $$
 
 The exhaust velocity is the product of the average specific impulse $I\_{\mathrm{sp}}$,
@@ -1203,17 +1322,55 @@ which the guideline gives as 9.80665 metres per second squared.
 
 $$
 V_{\mathrm{e}} = I_{\mathrm{sp}} \, \eta \, g_{0}
-\tag{4}
+\tag{9}
 $$
 
 The propellant of each earlier phase uses the same form,
 with the propellant of every later phase added to the mass that the burn must move.
+For the phase of mission operations,
+let $P\_{\mathrm{OP}}$ be its propellant,
+$\Delta V\_{\mathrm{OP}}$ its delta-v
+and $V\_{\mathrm{e,OP}}$ its exhaust velocity.
+
+$$
+\begin{aligned}
+P_{\mathrm{OP}} ={}& \left( m_{\mathrm{dry}} + P_{\mathrm{RES}} + P_{\mathrm{UNC}} + P_{\mathrm{EOL}} \right) \\
+&\times \left( e^{\Delta V_{\mathrm{OP}} / V_{\mathrm{e,OP}}} - 1 \right)
+\end{aligned}
+\tag{10}
+$$
+
+[ESA 2019][esa_delta_v_guidelines_2019]
+
+The formula for the beginning of life adds $P\_{\mathrm{OP}}$ in its turn.
 The author notes a consequence.
 Nobody can read a budget built this way off a table of delta-v alone,
 since each row depends on the rows after it.
 The guideline sets the residuals at 1 percent
 and the gauging allowance at 2 percent of the maximum propellant load of the selected tank,
 and a system margin of 15 percent on dry mass where the satellite's requirements are silent.
+
+The guideline works its procedure through an example satellite
+and warns of its own figures.
+"It is highlighted that the numbers provided in this example may not be accurate."
+The example has a dry mass of 730 kilograms and a tank of 200 kilograms,
+so the residuals are 2 kilograms and the gauging allowance is 4 kilograms.
+Its end of life manoeuvres need 223 metres per second,
+at a specific impulse of 200 seconds and a thruster efficiency of 0.985.
+The exhaust velocity is then 1,932 metres per second,
+and the end of life relation gives 90.1 kilograms of propellant,
+which agrees with the 90 kilograms that the guideline prints.
+The mission operations need 38.4 metres per second at a specific impulse of 210 seconds,
+and the mass that their burns must move is 826 kilograms.
+On the author's computation the relation for mission operations gives 15.8 kilograms,
+where the guideline prints 16.6.
+For the beginning of life,
+with 32.5 metres per second,
+a specific impulse of 220 seconds
+and a mass of 842.6 kilograms,
+the corresponding relation gives 13.0 kilograms,
+where the guideline prints 14.9.
+The author found no stated term in the guideline that accounts for either difference.
 
 The documents read therefore place the margin in five different ways.
 The lunar orbiter's budget gives it a row.
@@ -1836,6 +1993,19 @@ The text above the table states the agreement as a tolerance.
 The consumed row is consistent with that statement to the nearest percent.
 The actual total falls 30 pounds short of the plan,
 a difference of about 5 percent of the planned figure.
+The author writes that difference as a formula.
+Let $q\_{\mathrm{A}}$ be the actual value of a quantity,
+$q\_{\mathrm{P}}$ its planned value in the same unit
+and $\delta$ the difference in percent of the plan.
+
+$$
+\delta = \frac{q_{\mathrm{A}} - q_{\mathrm{P}}}{q_{\mathrm{P}}} \times 100
+\tag{11}
+$$
+
+A statement that plan and flight agreed within a tolerance of $\tau$ percent then reads $\lvert \delta \rvert \le \tau$.
+For the consumed row the difference is minus 5.08 percent,
+so the stated agreement within 5 percent holds for that row only after rounding to the nearest percent.
 The same paragraph explains the difference by phase of flight,
 with usage above expectation early and below it during the rendezvous.
 
@@ -2493,7 +2663,7 @@ and $g$ the acceleration of gravity.
 
 $$
 N_{\mathrm{Fr}} = \frac{V^{2}}{l g}
-\tag{5}
+\tag{12}
 $$
 
 A model smaller than the aircraft has a smaller $l$,
@@ -2526,13 +2696,32 @@ The ratio $k$ of the two is the first thing a reader needs.
 
 $$
 k = \frac{q_{\mathrm{S}}}{q_{\mathrm{R}}}
-\tag{6}
+\tag{13}
 $$
 
 On the principle of the paper,
 a stand-in that preserved every governing dimensionless group would be similar to its target however far each $k$ lay from one.
 A stand-in whose ratios differ from quantity to quantity without a scheme is not a scale model,
 and its results transfer only where an argument shows that they do.
+
+The paper's table of scale factors shows such a scheme.
+Let $n$ be the ratio of a length in the model to the same length in the aircraft
+and $k\_{V}$ the ratio of their velocities.
+Under Froude scaling the ratio of the gravity fields is one,
+and equal Froude numbers then require the velocity ratio that the table gives,
+the square root of the length ratio.
+
+$$
+k_{V} = n^{1/2}
+\tag{14}
+$$
+
+[Wolowicz et al. 1979][agency_nasa_tp_1435]
+
+The paper's own example is a model at half scale,
+for which the velocity ratio is 0.707.
+Every ratio of such a model follows from $n$ by a stated rule,
+and that rule is what makes the model a scale model.
 
 ### A Worked Comparison of Venus and Eve
 
@@ -2609,6 +2798,15 @@ The surface pressure of Venus is about 91 times that of Earth,
 on the fact sheets' figures of 92 bars and 1,014 millibars,
 and the wiki gives the pressure of Eve as 5 times that of Kerbin.
 
+The synodic period gives a comparison that bears on launch windows.
+The fact sheet prints a synodic period of 583.92 days for Venus,
+and the wiki prints 14,687,035.5 seconds for Eve.
+From the sidereal periods in the same sources,
+the synodic relation above gives 583.92 days for Venus and 14,687,033 seconds for Eve,
+which agree with the printed values.
+Measured in years of its own home world,
+the synodic period is 1.60 years for Venus and 1.60 years for Eve.
+
 The third comparison is direct,
 the ratio $k$ of Eve to Venus.
 The radius of Eve is 0.116 of the radius of Venus,
@@ -2634,6 +2832,7 @@ The consequences are the author's reading of the ratios.
   Eve's orbit is 0.723 of Kerbin's,
   as the orbit of Venus is 0.723 of Earth's,
   and the periods stand in the same ratio of 0.615 in both systems.
+  The launch windows therefore recur every 1.60 years of the home world in both.
   The shape of the transfer problem,
   an inner planet reached from a home planet whose orbit is larger in the same proportion,
   therefore survives the change of scale.
@@ -3035,6 +3234,9 @@ The exceptions follow.
 - **Sources read in part.**
   The author read the survey of terrestrial analogues and the paper that proposes the game as a platform in their abstracts only,
   and the study of the game as a research environment as a preprint.
+- **An archival page.**
+  The derivation of the synodic period comes from a NASA educational page that the agency keeps online for archival purposes,
+  last updated in 2004.
 - **A mirror.**
   The author read the defence standard from a mirror site and did not confirm that Change 1 is its current state.
 - **A community source.**
@@ -3092,6 +3294,8 @@ and the text names each as one where it appears.
   each drawn from the entries read.
 - That the Jupiter report treats margin as a computed cost of navigation,
   and the list of five conventions for margin.
+- That the Jupiter report applies the root sum square within each phase of the tour and adds the phases linearly,
+  which rests on the author's arithmetic on its tables.
 - That launch hold criteria answer to launch commit criteria and mission rules to flight rules.
 - That the launch poll requires unanimity while the board's poll advises a chair.
 - That the weights of the analogue assessment report rank analogues against one another and measure no absolute distance.
@@ -3110,12 +3314,18 @@ and the text names each as one where it appears.
 The launch service directive gives two timings for its Flight Readiness Review in one clause,
 and the management handbook gives a third.
 The author did not resolve the difference.
+The delta-v guideline's example prints propellant for mission operations and for the beginning of life that its own formulas,
+applied by the author to its own inputs,
+do not reproduce.
+The guideline warns that the example's numbers may not be accurate,
+and the author did not resolve those differences either.
 
 **The author's view.**
 The list of fourteen shared elements,
 the table of differences,
 the three structures for a small programme,
 the parts and rules marked as additions,
+the equations marked bespoke in the Equations section,
 and the worked comparison of Venus and Eve are the author's.
 The comparison illustrates a form and validates nothing.
 The author offers all of them as a reading of the documents,
@@ -3198,73 +3408,167 @@ provided it writes each before the flight that will test it.
 
 <!-- Equations generated by _lib/equations.py from _sources/equations/. Edit the data file and regenerate. Do not edit this section by hand. -->
 
-This section collects the 6 display equations of the article in the order they appear,
+This section collects the 14 display equations of the article in the order they appear,
 each under its number and reproduced exactly as it stands in the text.
 A title in bold names an established result,
 and a title in italics beginning with the word Bespoke names a construction made for this analysis.
-Of the 6, 5 are established and 1 are bespoke.
-The mass equations take masses in one unit throughout and give the margin in percent. The propellant equation takes delta-v and exhaust velocity in the same unit of velocity. The Froude number and the stand-in ratio are dimensionless, and the ratio requires both values in the same unit.
+Of the 14, 9 are established and 5 are bespoke.
+The synodic relation takes both periods in one unit of time. The aggregation and budget equations take delta-v in metres per second, and the constants 15 and 10 in the science margin sum are metres per second for each gravity assist. The mass equations take masses in one unit throughout and give the margin in percent. The propellant equations take delta-v and exhaust velocity in the same unit of velocity. The difference between actual and planned values is in percent and requires both values in the same unit. The Froude number, the stand-in ratio and the velocity scaling are dimensionless. The letter m is the mass margin in percent, while m with the subscript dry is a mass.
 
-**Equation 1, Predicted Mass.**
+**Equation 1, Synodic Period.**
+The synodic period of two planets from their sidereal orbital periods, which a NASA educational page derives from the difference of their rates of revolution and works in numbers for Earth and Mars.
+[Stern 2004][agency_nasa_stargazers_21d]
+
+$$
+\frac{1}{S} = \frac{1}{T_{\mathrm{I}}} - \frac{1}{T_{\mathrm{O}}}
+\tag{1}
+$$
+
+*Equation 2, Bespoke Linear Sum and Root Sum Square of Manoeuvre Costs.*
+The two rules that the Jupiter mission analysis report names for aggregating stochastic manoeuvre costs, written by the author as formulas because the report prints neither.
+
+$$
+\begin{aligned}
+\Delta V_{\mathrm{LS}} &= \sum_{i} \Delta V_{i} \\
+\Delta V_{\mathrm{RSS}} &= \Bigl( \sum_{i} \Delta V_{i}^{2} \Bigr)^{1/2}
+\end{aligned}
+\tag{2}
+$$
+
+**Equation 3, Stochastic Cost per Gravity Assist.**
+The average stochastic cost per gravity assist, taken at a stated fraction of the way from the root sum square to the linear sum, as the Jupiter report computes it with a fraction of 0.75.
+[ESA 2017][esa_juice_crema_2017]
+
+$$
+\Delta V_{\mathrm{GA}} = \bar{c}_{\mathrm{RSS}} + f \left( \bar{c}_{\mathrm{LS}} - \bar{c}_{\mathrm{RSS}} \right)
+\tag{3}
+$$
+
+**Equation 4, Predicted Mass.**
 The predicted mass of a flight system is its basic mass plus the mass growth allowance.
 [NASA 2025b][agency_nasa_gsfc_std_1000i]
 
 $$
 M_{\mathrm{P}} = M_{\mathrm{B}} + M_{\mathrm{G}}
-\tag{1}
+\tag{4}
 $$
 
-**Equation 2, Mass Margin as a Percentage of Basic Mass.**
+**Equation 5, Mass Margin as a Percentage of Basic Mass.**
 The mass margin is the allowable mass less the predicted mass, stated as a percentage of the basic mass.
 [NASA 2025b][agency_nasa_gsfc_std_1000i]
 
 $$
 m = \frac{M_{\mathrm{A}} - M_{\mathrm{P}}}{M_{\mathrm{B}}} \times 100
-\tag{2}
+\tag{5}
 $$
 
-**Equation 3, Propellant for the End of Life Manoeuvres.**
+*Equation 6, Bespoke Mass Margin Test at a Review.*
+The author's statement of the Goddard table as a strict inequality between the mass margin and the threshold for a review, assuming that each printed threshold carries the table's strict sign.
+
+$$
+m > m_{\mathrm{req}}
+\tag{6}
+$$
+
+*Equation 7, Bespoke Delta-V Budget Under the Science Margin Philosophy.*
+The author's sum of the delta-v rules of the ESA science margin philosophy, assuming chemical propulsion and effective delta-v that already includes gravity losses, and omitting launcher dispersion, for which the document sets no percentage.
+
+$$
+\begin{aligned}
+\Delta V_{\mathrm{B}} ={}& 1.05 \, \Delta V_{\mathrm{acc}} + 2 \left( \Delta V_{\mathrm{gen}} + \Delta V_{\mathrm{att}} \right) \\
+&+ 15 \, N_{\mathrm{pl}} + 10 \, N_{\mathrm{moon}}
+\end{aligned}
+\tag{7}
+$$
+
+**Equation 8, Propellant for the End of Life Manoeuvres.**
 The propellant that the end of life manoeuvres consume, given the mass that remains after them and the ratio of their delta-v to the exhaust velocity.
 [ESA 2019][esa_delta_v_guidelines_2019]
 
 $$
 P_{\mathrm{EOL}} = \left( m_{\mathrm{dry}} + P_{\mathrm{RES}} + P_{\mathrm{UNC}} \right) \left( e^{\Delta V_{\mathrm{EOL}} / V_{\mathrm{e}}} - 1 \right)
-\tag{3}
+\tag{8}
 $$
 
-**Equation 4, Exhaust Velocity.**
+**Equation 9, Exhaust Velocity.**
 The exhaust velocity as the product of the average specific impulse, the thruster efficiency and the standard gravitational acceleration.
 [ESA 2019][esa_delta_v_guidelines_2019]
 
 $$
 V_{\mathrm{e}} = I_{\mathrm{sp}} \, \eta \, g_{0}
-\tag{4}
+\tag{9}
 $$
 
-**Equation 5, Froude Number.**
+**Equation 10, Propellant for Mission Operations.**
+The propellant for the manoeuvres of mission operations, with the end of life propellant added to the mass that the burns must move.
+[ESA 2019][esa_delta_v_guidelines_2019]
+
+$$
+\begin{aligned}
+P_{\mathrm{OP}} ={}& \left( m_{\mathrm{dry}} + P_{\mathrm{RES}} + P_{\mathrm{UNC}} + P_{\mathrm{EOL}} \right) \\
+&\times \left( e^{\Delta V_{\mathrm{OP}} / V_{\mathrm{e,OP}}} - 1 \right)
+\end{aligned}
+\tag{10}
+$$
+
+*Equation 11, Bespoke Difference Between Actual and Planned Values.*
+The author's statement of the difference between an actual and a planned value as a percentage of the plan, which the Apollo report states as a tolerance in words.
+
+$$
+\delta = \frac{q_{\mathrm{A}} - q_{\mathrm{P}}}{q_{\mathrm{P}}} \times 100
+\tag{11}
+$$
+
+**Equation 12, Froude Number.**
 The dimensionless group that a model and a full-scale vehicle must share for inertial and gravitational effects to be similar.
 [Wolowicz et al. 1979][agency_nasa_tp_1435]
 
 $$
 N_{\mathrm{Fr}} = \frac{V^{2}}{l g}
-\tag{5}
+\tag{12}
 $$
 
-*Equation 6, Bespoke Ratio of a Stand-In Quantity to the Real Quantity.*
+*Equation 13, Bespoke Ratio of a Stand-In Quantity to the Real Quantity.*
 The article states each difference between a stand-in and the real system as the value of a quantity in the stand-in divided by its value in the real system.
 
 $$
 k = \frac{q_{\mathrm{S}}}{q_{\mathrm{R}}}
-\tag{6}
+\tag{13}
+$$
+
+**Equation 14, Froude Scaling of Velocity.**
+Under Froude scaling, with the ratio of gravity fields equal to one, the ratio of model to full-scale velocity is the square root of the length scale factor.
+[Wolowicz et al. 1979][agency_nasa_tp_1435]
+
+$$
+k_{V} = n^{1/2}
+\tag{14}
 $$
 
 ### Notation
 
+- $S$, the synodic period
+- $T_{\mathrm{I}}$, the sidereal orbital period of the inner planet
+- $T_{\mathrm{O}}$, the sidereal orbital period of the outer planet
+- $\Delta V_{i}$, the cost of one manoeuvre at a chosen percentile
+- $\Delta V_{\mathrm{LS}}$, the aggregate cost by linear sum
+- $\Delta V_{\mathrm{RSS}}$, the aggregate cost by root sum square
+- $\Delta V_{\mathrm{GA}}$, the average stochastic cost per gravity assist
+- $\bar{c}_{\mathrm{LS}}$, the linear sum total divided by the number of fly-bys
+- $\bar{c}_{\mathrm{RSS}}$, the root sum square total divided by the number of fly-bys
+- $f$, the fraction of the way from the root sum square to the linear sum
 - $M_{\mathrm{P}}$, the predicted mass
 - $M_{\mathrm{B}}$, the basic mass
 - $M_{\mathrm{G}}$, the mass growth allowance
 - $M_{\mathrm{A}}$, the allowable mass
 - $m$, the mass margin in percent
+- $m_{\mathrm{req}}$, the mass margin in percent that the table sets for a review
+- $\Delta V_{\mathrm{B}}$, the delta-v that the budget must carry
+- $\Delta V_{\mathrm{acc}}$, the delta-v of the accurately calculated manoeuvres
+- $\Delta V_{\mathrm{gen}}$, the delta-v of the general orbit maintenance manoeuvres
+- $\Delta V_{\mathrm{att}}$, the delta-v of attitude control and angular momentum management
+- $N_{\mathrm{pl}}$, the number of planetary gravity assists
+- $N_{\mathrm{moon}}$, the number of gravity assists at moons
 - $P_{\mathrm{EOL}}$, the propellant for the end of life manoeuvres
 - $m_{\mathrm{dry}}$, the dry mass of the satellite
 - $P_{\mathrm{RES}}$, the propellant residuals
@@ -3274,6 +3578,12 @@ $$
 - $I_{\mathrm{sp}}$, the average specific impulse
 - $\eta$, the thruster efficiency
 - $g_{0}$, the standard gravitational acceleration
+- $P_{\mathrm{OP}}$, the propellant for mission operations
+- $\Delta V_{\mathrm{OP}}$, the delta-v of mission operations
+- $V_{\mathrm{e,OP}}$, the exhaust velocity during mission operations
+- $\delta$, the difference between actual and planned values in percent of the plan
+- $q_{\mathrm{A}}$, the actual value of a quantity
+- $q_{\mathrm{P}}$, the planned value of the same quantity
 - $N_{\mathrm{Fr}}$, the Froude number
 - $V$, the velocity
 - $l$, the characteristic dimension
@@ -3281,6 +3591,8 @@ $$
 - $k$, the ratio of a quantity in the stand-in to the same quantity in the real system
 - $q_{\mathrm{S}}$, the value of a quantity in the stand-in
 - $q_{\mathrm{R}}$, the value of the same quantity in the real system
+- $k_{V}$, the ratio of model velocity to full-scale velocity
+- $n$, the ratio of a length in the model to the same length in the full-scale aircraft
 
 ## References
 
@@ -3338,6 +3650,7 @@ $$
 - [Reference, Preston et al. 2012, The Catalogue of Planetary Analogues][esa_catalogue_planetary_analogues]
 - [Reference, Reagan et al. 2012, NASA's Analog Missions, Driving Exploration Through Innovative Testing, AIAA 2012-5238][agency_nasa_reagan_2012]
 - [Reference, Roza 2005, Simulation Fidelity Theory and Practice, Doctoral Thesis, Delft University of Technology][ref_roza_2005]
+- [Reference, Stern 2004, From Stargazers to Starships, Section 21d, Flight to Mars, the Return Trip][agency_nasa_stargazers_21d]
 - [Reference, Williams 2024a, Venus Fact Sheet][agency_nasa_venus_fact_sheet]
 - [Reference, Williams 2024b, Earth Fact Sheet][agency_nasa_earth_fact_sheet]
 - [Reference, Wolowicz et al. 1979, NASA Technical Paper 1435, Similitude Requirements and Scaling Relationships as Applied to Model Testing][agency_nasa_tp_1435]
@@ -3374,6 +3687,7 @@ $$
 [agency_nasa_pm_handbook_2022]: https://ntrs.nasa.gov/citations/20220009501
 [agency_nasa_reagan_2012]: https://www.nasa.gov/wp-content/uploads/2016/04/nasa_analog_missions_2012.pdf
 [agency_nasa_se_handbook_2016]: https://ntrs.nasa.gov/citations/20170001761
+[agency_nasa_stargazers_21d]: https://pwg.gsfc.nasa.gov/stargaze/Smars3.htm
 [agency_nasa_std_7009b]: https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf
 [agency_nasa_sts_81_mission_report]: https://ntrs.nasa.gov/citations/19970016099
 [agency_nasa_tp_1435]: https://ntrs.nasa.gov/citations/19790022005

@@ -1,9 +1,33 @@
 # Equation classification for A393. Read by `python3 _lib/equations.py`.
 
-caution = "The mass equations take masses in one unit throughout and give the margin in percent. The propellant equation takes delta-v and exhaust velocity in the same unit of velocity. The Froude number and the stand-in ratio are dimensionless, and the ratio requires both values in the same unit."
+caution = "The synodic relation takes both periods in one unit of time. The aggregation and budget equations take delta-v in metres per second, and the constants 15 and 10 in the science margin sum are metres per second for each gravity assist. The mass equations take masses in one unit throughout and give the margin in percent. The propellant equations take delta-v and exhaust velocity in the same unit of velocity. The difference between actual and planned values is in percent and requires both values in the same unit. The Froude number, the stand-in ratio and the velocity scaling are dimensionless. The letter m is the mass margin in percent, while m with the subscript dry is a mass."
 
 [[equation]]
 tag = 1
+class = "standard"
+title = "Synodic Period"
+gloss = "The synodic period of two planets from their sidereal orbital periods, which a NASA educational page derives from the difference of their rates of revolution and works in numbers for Earth and Mars."
+cite = ["agency_nasa_stargazers_21d"]
+digest = "5eaf25d85c79a2f3"
+
+[[equation]]
+tag = 2
+class = "bespoke"
+title = "Bespoke Linear Sum and Root Sum Square of Manoeuvre Costs"
+gloss = "The two rules that the Jupiter mission analysis report names for aggregating stochastic manoeuvre costs, written by the author as formulas because the report prints neither."
+cite = []
+digest = "a5ee377cf9e07959"
+
+[[equation]]
+tag = 3
+class = "standard"
+title = "Stochastic Cost per Gravity Assist"
+gloss = "The average stochastic cost per gravity assist, taken at a stated fraction of the way from the root sum square to the linear sum, as the Jupiter report computes it with a fraction of 0.75."
+cite = ["esa_juice_crema_2017"]
+digest = "d780f238beffe80c"
+
+[[equation]]
+tag = 4
 class = "standard"
 title = "Predicted Mass"
 gloss = "The predicted mass of a flight system is its basic mass plus the mass growth allowance."
@@ -11,7 +35,7 @@ cite = ["agency_nasa_gsfc_std_1000i"]
 digest = "6776db59e28f310a"
 
 [[equation]]
-tag = 2
+tag = 5
 class = "standard"
 title = "Mass Margin as a Percentage of Basic Mass"
 gloss = "The mass margin is the allowable mass less the predicted mass, stated as a percentage of the basic mass."
@@ -19,7 +43,23 @@ cite = ["agency_nasa_gsfc_std_1000i"]
 digest = "1bf11db7af811574"
 
 [[equation]]
-tag = 3
+tag = 6
+class = "bespoke"
+title = "Bespoke Mass Margin Test at a Review"
+gloss = "The author's statement of the Goddard table as a strict inequality between the mass margin and the threshold for a review, assuming that each printed threshold carries the table's strict sign."
+cite = []
+digest = "e9771e31e320d6ba"
+
+[[equation]]
+tag = 7
+class = "bespoke"
+title = "Bespoke Delta-V Budget Under the Science Margin Philosophy"
+gloss = "The author's sum of the delta-v rules of the ESA science margin philosophy, assuming chemical propulsion and effective delta-v that already includes gravity losses, and omitting launcher dispersion, for which the document sets no percentage."
+cite = []
+digest = "445d8baa2a9bd3a3"
+
+[[equation]]
+tag = 8
 class = "standard"
 title = "Propellant for the End of Life Manoeuvres"
 gloss = "The propellant that the end of life manoeuvres consume, given the mass that remains after them and the ratio of their delta-v to the exhaust velocity."
@@ -27,7 +67,7 @@ cite = ["esa_delta_v_guidelines_2019"]
 digest = "1336b224748d98f7"
 
 [[equation]]
-tag = 4
+tag = 9
 class = "standard"
 title = "Exhaust Velocity"
 gloss = "The exhaust velocity as the product of the average specific impulse, the thruster efficiency and the standard gravitational acceleration."
@@ -35,7 +75,23 @@ cite = ["esa_delta_v_guidelines_2019"]
 digest = "b051494de0131b9d"
 
 [[equation]]
-tag = 5
+tag = 10
+class = "standard"
+title = "Propellant for Mission Operations"
+gloss = "The propellant for the manoeuvres of mission operations, with the end of life propellant added to the mass that the burns must move."
+cite = ["esa_delta_v_guidelines_2019"]
+digest = "329609aaba8da2dc"
+
+[[equation]]
+tag = 11
+class = "bespoke"
+title = "Bespoke Difference Between Actual and Planned Values"
+gloss = "The author's statement of the difference between an actual and a planned value as a percentage of the plan, which the Apollo report states as a tolerance in words."
+cite = []
+digest = "41741359a4976271"
+
+[[equation]]
+tag = 12
 class = "standard"
 title = "Froude Number"
 gloss = "The dimensionless group that a model and a full-scale vehicle must share for inertial and gravitational effects to be similar."
@@ -43,12 +99,60 @@ cite = ["agency_nasa_tp_1435"]
 digest = "0168d00e821918d5"
 
 [[equation]]
-tag = 6
+tag = 13
 class = "bespoke"
 title = "Bespoke Ratio of a Stand-In Quantity to the Real Quantity"
 gloss = "The article states each difference between a stand-in and the real system as the value of a quantity in the stand-in divided by its value in the real system."
 cite = []
 digest = "9458d16580898af7"
+
+[[equation]]
+tag = 14
+class = "standard"
+title = "Froude Scaling of Velocity"
+gloss = "Under Froude scaling, with the ratio of gravity fields equal to one, the ratio of model to full-scale velocity is the square root of the length scale factor."
+cite = ["agency_nasa_tp_1435"]
+digest = "e40421438f7d88c0"
+
+[[symbol]]
+tex = 'S'
+meaning = "the synodic period"
+
+[[symbol]]
+tex = 'T_{\mathrm{I}}'
+meaning = "the sidereal orbital period of the inner planet"
+
+[[symbol]]
+tex = 'T_{\mathrm{O}}'
+meaning = "the sidereal orbital period of the outer planet"
+
+[[symbol]]
+tex = '\Delta V_{i}'
+meaning = "the cost of one manoeuvre at a chosen percentile"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{LS}}'
+meaning = "the aggregate cost by linear sum"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{RSS}}'
+meaning = "the aggregate cost by root sum square"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{GA}}'
+meaning = "the average stochastic cost per gravity assist"
+
+[[symbol]]
+tex = '\bar{c}_{\mathrm{LS}}'
+meaning = "the linear sum total divided by the number of fly-bys"
+
+[[symbol]]
+tex = '\bar{c}_{\mathrm{RSS}}'
+meaning = "the root sum square total divided by the number of fly-bys"
+
+[[symbol]]
+tex = 'f'
+meaning = "the fraction of the way from the root sum square to the linear sum"
 
 [[symbol]]
 tex = 'M_{\mathrm{P}}'
@@ -69,6 +173,34 @@ meaning = "the allowable mass"
 [[symbol]]
 tex = 'm'
 meaning = "the mass margin in percent"
+
+[[symbol]]
+tex = 'm_{\mathrm{req}}'
+meaning = "the mass margin in percent that the table sets for a review"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{B}}'
+meaning = "the delta-v that the budget must carry"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{acc}}'
+meaning = "the delta-v of the accurately calculated manoeuvres"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{gen}}'
+meaning = "the delta-v of the general orbit maintenance manoeuvres"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{att}}'
+meaning = "the delta-v of attitude control and angular momentum management"
+
+[[symbol]]
+tex = 'N_{\mathrm{pl}}'
+meaning = "the number of planetary gravity assists"
+
+[[symbol]]
+tex = 'N_{\mathrm{moon}}'
+meaning = "the number of gravity assists at moons"
 
 [[symbol]]
 tex = 'P_{\mathrm{EOL}}'
@@ -107,6 +239,30 @@ tex = 'g_{0}'
 meaning = "the standard gravitational acceleration"
 
 [[symbol]]
+tex = 'P_{\mathrm{OP}}'
+meaning = "the propellant for mission operations"
+
+[[symbol]]
+tex = '\Delta V_{\mathrm{OP}}'
+meaning = "the delta-v of mission operations"
+
+[[symbol]]
+tex = 'V_{\mathrm{e,OP}}'
+meaning = "the exhaust velocity during mission operations"
+
+[[symbol]]
+tex = '\delta'
+meaning = "the difference between actual and planned values in percent of the plan"
+
+[[symbol]]
+tex = 'q_{\mathrm{A}}'
+meaning = "the actual value of a quantity"
+
+[[symbol]]
+tex = 'q_{\mathrm{P}}'
+meaning = "the planned value of the same quantity"
+
+[[symbol]]
 tex = 'N_{\mathrm{Fr}}'
 meaning = "the Froude number"
 
@@ -133,3 +289,11 @@ meaning = "the value of a quantity in the stand-in"
 [[symbol]]
 tex = 'q_{\mathrm{R}}'
 meaning = "the value of the same quantity in the real system"
+
+[[symbol]]
+tex = 'k_{V}'
+meaning = "the ratio of model velocity to full-scale velocity"
+
+[[symbol]]
+tex = 'n'
+meaning = "the ratio of a length in the model to the same length in the full-scale aircraft"
