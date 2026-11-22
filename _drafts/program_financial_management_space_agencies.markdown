@@ -29,8 +29,13 @@ The survey finds three things.
 The first is that the regimes keep the same small set of records under vocabularies that differ.
 The second is that they measure performance in two different ways.
 United States practice computes earned value,
-which prices the work done at its budget and compares that figure with the plan and with the cost.
-The three European management standards read for this survey contain no earned value management.
+which prices the work done at its budget and compares that figure with the plan and with the cost
+[NASA 2021b][agency_nasa_evm_handbook_2021]
+[DoD 2019b][mil_evmsig_2019].
+The three European management standards read for this survey contain no earned value management
+[ECSS 2009][ecss_m_st_10c_rev1]
+[ECSS 2008a][ecss_m_st_60c]
+[ECSS 2008b][ecss_m_st_80c].
 They compare a baseline with a current forecast,
 milestone by milestone and work package by work package.
 The third is that the phrase cost per mission names at least five quantities of different kinds,
@@ -121,7 +126,8 @@ uncoupled,
 loosely coupled
 and tightly coupled,
 and it sorts projects into three categories by life-cycle cost and priority,
-with breaks at 365 million and 2 billion dollars.
+with breaks at 365 million and 2 billion dollars
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 The European terms have a weaker footing than a reader might expect.
 The ECSS standard on cost and schedule management defines only six terms of its own.
@@ -136,7 +142,7 @@ and neither document defines schedule,
 baseline
 or milestone as a term
 [ECSS 2023][ecss_s_st_00_01c_rev1]
-[ECSS 2026][ecss_definitions_2026].
+[ECSS 2026a][ecss_definitions_2026].
 The working definitions are therefore the descriptive sentences of the standard itself,
 which later sections quote.
 
@@ -152,12 +158,14 @@ and its fourth change dates from 14 November 2024
 An interim directive of 9 December 2024 restates and amends it.
 The page of the directives library for revision F says of the interim text that it
 "is the interim directive to NPR 7120.5F and contains the most recent requirements. Please use NID 7120.148."
+[NASA 2021a][agency_nasa_npr_7120_5f].
 NPR stands for NASA Procedural Requirements
 and NID for NASA Interim Directive.
 The standing of the interim text needs a caution.
 Its cover prints an expiration date of 9 December 2025,
 which has passed.
-A single line in the library's listing of interim directives records an extension to 1 August 2027,
+A single line in the library's listing of interim directives records an extension to 1 August 2027
+[NASA 2026d][agency_nasa_nodis_opd_list],
 and the author found no reissued cover.
 This article cites revision F as amended by the interim directive,
 and its quotations follow the interim text
@@ -173,9 +181,11 @@ The Project Plan adds one party.
 The template leaves no section to choice.
 "H.1.3 Each section of the Project Plan template is required. If a section is not applicable to a particular project, indicate by stating that in the appropriate section and provide a rationale."
 The Program Plan carries the same rule,
-and the omission of a section that does apply needs a waiver.
+and the omission of a section that does apply needs a waiver
+[NASA 2024a][agency_nasa_nid_7120_148].
 
-The Project Plan template has six numbered parts.
+The Project Plan template has six numbered parts
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 | Part | Heading | Sections |
 |---|---|---|
@@ -204,7 +214,8 @@ The Program Plan template follows the same pattern with six sections in its over
 five baselines
 and twenty-two control plans.
 The project template prints the heading of its section 2.4 as the single word Resource,
-where the programme template prints Resource Baseline.
+where the programme template prints Resource Baseline
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 Part 2.0 is the part that matters for later measurement.
 The template describes what it holds.
@@ -224,13 +235,15 @@ current
 and remaining years,
 and it continues with a second instruction.
 "Provide a breakdown of the project's funding requirements to the WBS Level 2 elements."
+[NASA 2024a][agency_nasa_nid_7120_148].
 WBS stands for work breakdown structure.
 
 The first control plan binds the project to report.
 The template tells the author of the plan to
 "Describe how the project plans to report technical, schedule, and cost status to the program manager, including the frequency and level of detail of reporting."
 The same section asks how the project will monitor its commitment
-and how it will act before cost growth reaches the threshold for a new baseline.
+and how it will act before cost growth reaches the threshold for a new baseline
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 ### Two Baselines and the Rule for Rebaselining
 
@@ -245,6 +258,7 @@ The directive calls it the Agency Baseline Commitment,
 which it abbreviates to ABC,
 and insists that it is unique.
 "Only one official baseline exists for a NASA program or project, and it is the Agency Baseline Commitment."
+[NASA 2024a][agency_nasa_nid_7120_148].
 The difference between the two is money held above the project.
 The directive defines unallocated future expenses as the part of the estimated cost,
 needed to meet a stated confidence level,
@@ -254,11 +268,21 @@ An advisory of May 2025 states the arithmetic.
 [NASA 2025a][agency_nasa_naii_7120_1].
 MA stands for Management Agreement.
 That NASA therefore runs each project against two nested baselines is the author's reading of these passages.
+An audit of the joint confidence process by NASA's Office of Inspector General,
+dated 29 September 2015,
+when revision E of the directive was in force,
+describes the same nesting.
+"Based on this analysis, projects are funded at a minimum of the 50 percent confidence level (the Management Agreement) and budgeted at the 70 percent confidence level (the Agency Baseline Commitment or external commitment)"
+[NASA OIG 2015][agency_nasa_oig_ig_15_024].
+The audit places the difference above the project.
+"Funds associated with the difference between the 50 and 70 percent confidence levels are held outside of the project at the Mission Directorate level as unallocated future expenses"
+[NASA OIG 2015][agency_nasa_oig_ig_15_024].
 
 A third baseline serves earned value.
 The directive defines the performance measurement baseline as
 "The time-phased budget plan for accomplishing all authorized work scope in a project's life cycle, which includes both NASA internal costs and supplier costs."
-It excludes the unallocated future expenses.
+It excludes the unallocated future expenses
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 The directive limits the occasions on which the outer baseline may change.
 NASA must rebaseline a programme or project when its estimated development cost exceeds the development cost in the commitment by 30 per cent or more,
@@ -270,7 +294,8 @@ The paragraph ends by closing the door on anything less.
 "ABCs for projects are not rebaselined to reflect cost or schedule growth that does not meet one or more of these criteria."
 Development cost has a defined span in the directive,
 from the approval to proceed to implementation at the start of Phase C
-to operational readiness at the end of Phase D.
+to operational readiness at the end of Phase D
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 The author writes the cost criterion as an inequality.
 Let $D\_{\mathrm{ABC}}$ be the development cost in the Agency Baseline Commitment
@@ -308,6 +333,16 @@ That growth leaves the commitment in place,
 and it exceeds the growth of 15 per cent that the auditor gives as an example of a reason to replan.
 The figures of the case are the author's illustration.
 
+An audit of one project records a commitment as the agency set it.
+NASA's Office of Inspector General reports that the Dragonfly project passed KDP C in April 2024,
+when the Agency Program Management Council
+"granted the project authority to formally proceed from Formulation to Implementation with an ABC of \\$3.35 billion and a July 2028 launch readiness date."
+[NASA OIG 2025][agency_nasa_oig_ig_25_011].
+A footnote of the same report states the standing of that figure.
+"The ABC is the official cost and schedule baseline for a program or project against which NASA's performance is measured and forms the basis for the Agency's commitments to the Office of Management and Budget and Congress."
+[NASA OIG 2025][agency_nasa_oig_ig_25_011].
+The article cites the audit for the form of the commitment and draws no conclusion about the project.
+
 ### The European Project Management Plan
 
 The ECSS standards arrange the same matter around a contract between a customer and a supplier,
@@ -322,12 +357,14 @@ ECSS-M-ST-80C,
 both date from 31 July 2008
 [ECSS 2008a][ecss_m_st_60c]
 [ECSS 2008b][ecss_m_st_80c].
-All three stood on the list of active ECSS standards in November 2026.
+All three stood on the list of active ECSS standards in November 2026
+[ECSS 2026b][ecss_active_standards].
 
 Every supplier writes a plan.
 "Each supplier in the customer-supplier chain shall prepare a project management plan (PMP) in conformance with Annex A."
 The supplier submits it to the customer for approval.
-The annex fixes eleven sections.
+The annex fixes eleven sections
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 1. Introduction.
 2. Applicable and reference documents.
@@ -346,10 +383,14 @@ Sections 6,
 7,
 10
 and 11 may give a brief description and refer to a separate plan.
-Section 8 refers to a standard numbered ECSS-M-ST-70.
-The ECSS lists of active and superseded standards hold no document of that number.
+Section 8 refers to a standard numbered ECSS-M-ST-70
+[ECSS 2009][ecss_m_st_10c_rev1].
+The ECSS lists of active and superseded standards hold no document of that number
+[ECSS 2026b][ecss_active_standards]
+[ECSS 2026c][ecss_superseded_standards].
 They hold only ECSS-M-70A of 1996,
 which the ECSS site marks as cancelled and superseded by a standard on integrated product support issued in November 2024
+[ECSS 2026d][ecss_m_70a_page]
 [ECSS 2024][ecss_i_st_30_10c].
 
 The European baselines are two,
@@ -366,7 +407,8 @@ The standard gives the change notice twelve fields,
 among them the reason for the change,
 its price,
 its effect on the schedule
-and the signatures.
+and the signatures
+[ECSS 2008a][ecss_m_st_60c].
 
 The two regimes thus answer the question of rebaselining differently.
 NASA sets a numerical threshold and two judgements above the project.
@@ -393,6 +435,7 @@ since a properly structured tree lets cost,
 schedule
 and performance data roll up from the lowest elements
 "without allocation of a single element of work scope to two or more WBS elements."
+[NASA 2025b][agency_nasa_wbs_handbook_2025].
 The handbook does not use the phrase 100 per cent rule.
 
 The defence standard does use it.
@@ -404,13 +447,14 @@ Its definition begins with the same image,
 "A product-oriented family tree composed of hardware, software, services, data, and facilities."
 Its rule of completeness reads as follows.
 "This is called the 100% rule, which states the next level of decomposition of a WBS element (child level) must represent 100% of the work applicable to the next higher level (parent level)."
+[DoD 2022a][mil_std_881f].
 
 The European standards build the tree in two steps.
 The glossary defines the product tree as a
 "hierarchical representation of the product into successive levels of detail"
 and the work breakdown structure as a
 "hierarchical representation of the activities necessary to complete a project"
-[ECSS 2026][ecss_definitions_2026].
+[ECSS 2026a][ecss_definitions_2026].
 The planning standard derives the second from the first by adding support functions such as management,
 engineering
 and product assurance.
@@ -418,13 +462,16 @@ It states the purpose of the structure in one sentence.
 "The WBS is the principal structure used in managing a project and provides a framework for managing cost, schedule and technical content."
 Its rule of completeness sits among the requirements for the document.
 "All defined work-packages together shall cover the total work scope."
+[ECSS 2009][ecss_m_st_10c_rev1].
 The cost and schedule standard adds that proper use of the structure ensures
 "that all work is included without duplication of effort."
+[ECSS 2008a][ecss_m_st_60c].
 ECSS does not call this a hundred per cent rule either.
 The customer approves the product tree,
 the work breakdown structure
 and the project's organisation breakdown structure,
-and each work package has a single responsible manager.
+and each work package has a single responsible manager
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 ### NASA's Standard Level 2 Elements
 
@@ -432,11 +479,14 @@ NASA fixes the top of the tree.
 "The top two levels of a project WBS are dictated and controlled by the Agency through standard, level-two WBS templates."
 Level 1 is the whole project.
 Project management develops and controls the levels below the second,
-and the agency's accounting system captures cost to a depth of seven levels.
+and the agency's accounting system captures cost to a depth of seven levels
+[NASA 2025b][agency_nasa_wbs_handbook_2025].
 
 The handbook's dictionary gives the eleven standard elements of the second level for a space flight project.
 The directive shows the same eleven numbers in a figure,
-and the two documents do not word five of the elements alike.
+and the two documents do not word five of the elements alike
+[NASA 2025b][agency_nasa_wbs_handbook_2025]
+[NASA 2021a][agency_nasa_npr_7120_5f].
 
 | Number | Handbook dictionary, Revision E | Directive figure, read by eye |
 |---|---|---|
@@ -453,7 +503,8 @@ and the two documents do not word five of the elements alike.
 | 11 | Education and Public Outreach | STEM and Public Outreach |
 
 The figure in the directive is an image,
-and the author read its labels by eye from the edition of revision F that the directives library publishes as web pages.
+and the author read its labels by eye from the edition of revision F that the directives library publishes as web pages
+[NASA 2021a][agency_nasa_npr_7120_5f].
 The differences in elements 05,
 06,
 07
@@ -475,12 +526,14 @@ covers
 The handbook notes that the template assumes a typical spacecraft development project,
 and it allows a project to delete an element that does not apply.
 "The elements such as payload, launch vehicle/services, ground system(s), and mission operations (system) that are not applicable may be deleted."
+[NASA 2025b][agency_nasa_wbs_handbook_2025].
 
 ### The Defence Standard's Appendices
 
 MIL-STD-881F gives a template for each kind of system in an appendix.
 Its foreword makes the standard binding.
 "This Standard is mandatory for all Acquisition Category (ACAT) programs."
+[DoD 2022a][mil_std_881f].
 The standard defines three levels,
 the whole system,
 its major elements
@@ -494,7 +547,8 @@ That rule appears in the cost guide of the Government Accountability Office.
 "However, each WBS should, at the very least, include three levels."
 [GAO 2020][gao_20_195g].
 
-Appendix F covers space systems.
+Appendix F covers space systems
+[DoD 2022a][mil_std_881f].
 Its first level is the space system,
 and its second level has five elements.
 
@@ -509,7 +563,8 @@ integration,
 test
 and programme management.
 The fifth element refers the reader to Appendix I,
-which covers launch vehicle systems and has twelve elements at its second level.
+which covers launch vehicle systems and has twelve elements at its second level
+[DoD 2022a][mil_std_881f].
 
 - 1.1 Systems Engineering, Integration, Test, Program Management (SEIT/PM)
 - 1.2 Launch Vehicle
@@ -538,6 +593,7 @@ A tree of titles is not enough,
 and each regime requires a text for each element.
 NASA's handbook explains why.
 "A WBS dictionary lists and defines the WBS element contents. It is prepared by the project team for the purposes of ensuring that all work scope has been identified and to eliminate duplication and overlap of work assignments."
+[NASA 2025b][agency_nasa_wbs_handbook_2025].
 It lists eight items for each element.
 
 1. The element title.
@@ -558,10 +614,12 @@ It lists eight items for each element.
    which is the charge code.
 
 A dictionary for a contract adds the contract line item and the contract number.
-The handbook treats the dictionary as a controlled document under the baseline.
+The handbook treats the dictionary as a controlled document under the baseline
+[NASA 2025b][agency_nasa_wbs_handbook_2025].
 
 The ECSS counterpart is the work package description,
-which the planning standard defines in a normative annex with eighteen elements.
+which the planning standard defines in a normative annex with eighteen elements
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 1. Project name and project phase.
 2. Title of the work package.
@@ -592,12 +650,14 @@ The last element is worth copying,
 since a statement of what a package excludes prevents two packages from each assuming that the other holds a task.
 The description carries no field for cost or labour.
 Cost enters through the forms of the cost and schedule standard,
-which a later section describes.
+which a later section describes
+[ECSS 2008a][ecss_m_st_60c].
 That reading of the annex is an inference.
 
 ECSS also names the level at which reporting happens.
 "Control work packages are identified by the supplier at the level in the WBS where visibility and control is required, and for which reporting is to be performed. The control work packages represent the total work-scope and are agreed by the customer."
-An informative annex offers eleven questions to decide whether an element needs further decomposition.
+An informative annex offers eleven questions to decide whether an element needs further decomposition
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 ## The Schedule
 
@@ -613,31 +673,38 @@ The word integrated has a stated meaning.
 In the handbook's words,
 it
 "implies the incorporation of all activities, even contractor and subcontractor efforts, necessary to complete the P/p."
+[NASA 2024b][agency_nasa_schedule_handbook_2024].
 
 Four further terms carry most of the weight.
 
 - **Baseline.**
   "The schedule performance baseline, or simply, the schedule baseline or baseline IMS, is the time-phased schedule of all the work to be performed, against which performance measurements are tracked and corrective actions are taken to ensure that the P/p is performing to plan with acceptable risk."
-  The project keeps it under change control.
+  The project keeps it under change control
+  [NASA 2024b][agency_nasa_schedule_handbook_2024].
 - **Critical path.**
   "Critical Path. The longest continuous string of activities from time now to P/p completion with the least amount of float."
+  [NASA 2024b][agency_nasa_schedule_handbook_2024].
 - **Float.**
   "Float or Slack. In general terms, float is the number of workdays that an activity can be delayed without impacting the start of a later activity."
   The schedule computes it.
   "It is calculated by subtracting early dates from late dates (i.e., Float = Late Dates - Early Dates)."
+  [NASA 2024b][agency_nasa_schedule_handbook_2024].
 - **Margin.**
   "Margin is intentionally loaded in the IMS just like any other activity; however, these activities do not have any defined scope, nor do they have any associated budget."
+  [NASA 2024b][agency_nasa_schedule_handbook_2024].
 
 The handbook keeps the last two apart.
 Float falls out of the logic of the network,
 and margin is a quantity of time that the project plans on purpose against its risks and uncertainties.
 The project manager owns the margin and releases it only by a formal process.
 "P/ps will create a margin burndown curve and track against that burndown curve."
+[NASA 2024b][agency_nasa_schedule_handbook_2024].
 
 Milestones come in two kinds.
 Sponsors own the control milestones.
 The project controls the notification milestones and must tell the sponsor of any change to them,
-and the handbook has the project compile these into a milestone registry.
+and the handbook has the project compile these into a milestone registry
+[NASA 2024b][agency_nasa_schedule_handbook_2024].
 
 The handbook sorts schedule reports into three kinds.
 "These include: Status Reporting, Progress Reporting, and Forecasting."
@@ -652,6 +719,7 @@ The figures in the handbook are examples,
 and the author found no mandatory layout among them.
 The rhythm is monthly.
 "Typically, the IMS is statused at least monthly to support routine P/p reporting, such as monthly status reviews and other internal reviews."
+[NASA 2024b][agency_nasa_schedule_handbook_2024].
 
 The schedule file itself is also a deliverable.
 A memorandum of the Office of the Chief Financial Officer of 15 August 2025 requires projects to submit their integrated master schedules in the native format of the scheduling tool
@@ -691,7 +759,8 @@ and 8 to the third,
 and practices 9
 and 10 to the fourth.
 The guide's definition of the critical path is shorter than NASA's.
-It is the path of longest duration through the sequence of activities.
+It is the path of longest duration through the sequence of activities
+[GAO 2015][gao_16_89g].
 
 ### The Defence Master Plan and Master Schedule
 
@@ -702,7 +771,8 @@ A guide of May 2023 defines the pair
 IMP stands for integrated master plan.
 The schedule extends the plan downward.
 "The IMS is an extension of the information contained within the IMP, reflecting not only the Events, Accomplishments, and Criteria identified in the IMP, but also Tasks and subtasks subordinate to the Criteria."
-The guide adds that the approved plan generally becomes part of the contract.
+The guide adds that the approved plan generally becomes part of the contract
+[DoD 2023b][mil_imp_ims_guide_2023].
 
 ### European Practice
 
@@ -715,13 +785,16 @@ The supplier submits the baseline schedule for the customer's approval.
 The working schedule has a lesser standing,
 which the standard states candidly.
 "The current schedule identifies the most realistic view of the project status given by the supplier to the customer, and hence does not necessarily reflect an agreed and accepted project status."
+[ECSS 2008a][ecss_m_st_60c].
 
 The standard and the glossary define the critical path in different words.
 The standard has
 "chain of activities critical to the timely completion of the project"
 and the glossary has
 "chain of activities that determines the earliest completion of the project"
-with a note that a delay of any task on the path extends the project.
+with a note that a delay of any task on the path extends the project
+[ECSS 2008a][ecss_m_st_60c]
+[ECSS 2026a][ecss_definitions_2026].
 
 ECSS names two instruments for watching the schedule.
 The first is the milestone trend chart,
@@ -731,7 +804,8 @@ a rising line a delay
 and a falling line an acceleration.
 The second is a traffic light.
 The standard prints thresholds of ten days for it,
-in a descriptive clause and under a figure that it labels as an example.
+in a descriptive clause and under a figure that it labels as an example
+[ECSS 2008a][ecss_m_st_60c].
 The author therefore reads those thresholds as an illustration and not as a requirement.
 
 ## Cost Estimating
@@ -745,20 +819,25 @@ It names three basic methods and describes each.
 
 - **Analogy.**
   "The analogy method uses the cost of a similar system, adjusts for differences, and estimates the cost of the new system."
+  [NASA 2015a][agency_nasa_ceh_2015].
 - **Parametric.**
   "Parametric cost estimates are a result of a cost estimating methodology using statistical relationships between historical costs and other program variables such as system physical or performance characteristics, contractor output measures, or personnel loading."
+  [NASA 2015a][agency_nasa_ceh_2015].
 - **Engineering build-up.**
   This method,
   which the handbook also calls grassroots,
   "produces a detailed project cost estimate that is computed by estimating the cost of every activity in a Work Breakdown Structure, summing these estimates, and adding appropriate overheads."
+  [NASA 2015a][agency_nasa_ceh_2015].
 
 The handbook adds a fourth technique for a project already under way,
 which is extrapolation from actual costs by means of earned value.
 It states the weakness of the parametric method plainly.
 "The implicit assumption in parametric cost estimating is that the same forces that affected cost in the past will affect cost in the future."
+[NASA 2015a][agency_nasa_ceh_2015].
 
 An appendix of the handbook works through the most common nonlinear form of a parametric relation,
-which it calls the power model.
+which it calls the power model
+[NASA 2015a][agency_nasa_ceh_2015].
 Let $Y$ be the estimated cost in a unit of currency,
 $X$ the cost driver in its own unit,
 such as a mass in kilograms,
@@ -779,7 +858,8 @@ In the handbook's example five observations fall by roughly a fifth at each doub
 The fit returns an exponent of about negative 0.3222
 and a coefficient of about 99.98.
 The factor for one doubling is then 0.80,
-and the fitted cost at a driver of 8 is about 51.2 against an observed 51.
+and the fitted cost at a driver of 8 is about 51.2 against an observed 51
+[NASA 2015a][agency_nasa_ceh_2015].
 
 The auditor's cost guide applies the same form to repeated production,
 where it calls the relation a learning curve
@@ -806,18 +886,21 @@ and a tenth at about 70.5.
 The guide also describes a cumulative average formulation of the same form,
 in which $Y$ is the average cost of the first $X$ units,
 and it says that some space systems are better modelled that way.
-It confines learning to recurring costs.
+It confines learning to recurring costs
+[GAO 2020][gao_20_195g].
 A slope of 80 per cent gives an exponent of about negative 0.322,
 so the handbook's example of the power model traces nearly an 80 per cent learning curve.
 That remark is the author's.
 
 The informative annex of the ECSS cost and schedule standard lists the same three families under the names parametric,
 analogy based
-and bottom-up.
+and bottom-up
+[ECSS 2008a][ecss_m_st_60c].
 
 ### The Steps of an Estimate
 
-The NASA handbook divides the work into three parts and twelve tasks.
+The NASA handbook divides the work into three parts and twelve tasks
+[NASA 2015a][agency_nasa_ceh_2015].
 
 1. Receive the customer request and understand the project.
 2. Build or obtain a work breakdown structure.
@@ -837,6 +920,7 @@ tasks 4 to 7 the part on cost methodology
 and tasks 8 to 12 the part on the estimate itself.
 The handbook cautions that the order is not rigid.
 "It is in practice often an iterative process that is rarely linear."
+[NASA 2015a][agency_nasa_ceh_2015].
 
 The cost guide of the Government Accountability Office,
 dated March 2020,
@@ -863,6 +947,7 @@ It measures the result against four characteristics.
 "The four characteristics of a high-quality, reliable cost estimate are that it is comprehensive, well documented, accurate, and credible."
 The first of them restates the rule of the work breakdown structure in terms of money.
 "A comprehensive estimate includes all possible costs, ensures that no costs were omitted or double-counted, and explains and documents key assumptions."
+[GAO 2020][gao_20_195g].
 
 The two lists agree on the frame.
 Both open with what the estimate is for and with a structure for it,
@@ -875,11 +960,13 @@ That comparison is the author's.
 
 NASA's directive adds a duty of record.
 "The program or project shall document the basis of estimate (BOE) for cost estimates and planned schedules in retrievable program or project records."
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 ### The European Cost Estimate Report
 
 The ECSS standard defines the document and not the procedure.
-Its cost estimate report has nine sections.
+Its cost estimate report has nine sections
+[ECSS 2008a][ecss_m_st_60c].
 
 1. Introduction.
 2. Applicable and reference documents.
@@ -908,13 +995,15 @@ supplies and other direct costs,
 subcontracts
 and non-production expenses.
 Profit is not among them,
-since the standard does not count it as an expense of the supplier.
+since the standard does not count it as an expense of the supplier
+[ECSS 2008a][ecss_m_st_60c].
 
 ### Life-Cycle Cost
 
 NASA's directive defines the quantity that its baselines commit to.
 "Life-Cycle Cost. The total of the direct, indirect, recurring, nonrecurring, and other related expenses both incurred and estimated to be incurred in the design, development, verification, production, deployment, prime mission operation, maintenance, support, and disposal of a project, including closeout, but not extended operations."
-The definition adds that the figure includes the cost of the launch vehicle.
+The definition adds that the figure includes the cost of the launch vehicle
+[NASA 2024a][agency_nasa_nid_7120_148].
 Two features deserve notice.
 The figure joins costs already incurred to costs still estimated,
 so it is part record and part forecast for most of a project's life.
@@ -927,17 +1016,20 @@ Its full life-cycle cost
 
 The ECSS standard on integrated product support describes life cycle cost analysis in a clause of principles.
 The author found no requirement in it that defines a cost record,
-and reads the cost records of the European standards as remaining in the cost and schedule standard.
+and reads the cost records of the European standards as remaining in the cost and schedule standard
+[ECSS 2024][ecss_i_st_30_10c].
 
 ### The Joint Cost and Schedule Confidence Level
 
 NASA does not commit to a point estimate alone.
 It commits to a probability.
 "Joint Cost and Schedule Confidence Level. The probability that cost will be equal to or less than the targeted cost and schedule will be equal to or less than the targeted schedule date."
-The directive abbreviates the term to JCL.
+The directive abbreviates the term to JCL
+[NASA 2024a][agency_nasa_nid_7120_148].
 The cost handbook gives the method,
 which loads cost and risk onto a summary schedule.
-The handbook numbers its steps from zero.
+The handbook numbers its steps from zero
+[NASA 2015a][agency_nasa_ceh_2015].
 
 - Step 0 identifies the goals of the analysis.
 - Step 1 develops a summary analysis schedule.
@@ -970,7 +1062,8 @@ $$
 $$
 
 The formalisation and the bound are the author's.
-The handbook's appendix on the method gives an example.
+The handbook's appendix on the method gives an example
+[NASA 2015a][agency_nasa_ceh_2015].
 A project's point estimate of 600 million dollars has a cost confidence of 29.7 per cent,
 its planned completion date has a schedule confidence of 31.6 per cent,
 and the joint confidence of meeting both is 19.6 per cent.
@@ -994,7 +1087,11 @@ Funding must be consistent with the Management Agreement and
 unless the decision authority approves otherwise.
 A single-project programme,
 or a project whose estimated life-cycle cost exceeds 250 million dollars,
-must calculate the figure again when NASA rebaselines it.
+must calculate the figure again when NASA rebaselines it
+[NASA 2024a][agency_nasa_nid_7120_148].
+The inspector general's audit of 2015 dates the requirement.
+"In 2009, NASA implemented NASA Policy Directive (NPD) 1000.5 requiring use of joint cost and schedule estimates in Agency acquisitions."
+[NASA OIG 2015][agency_nasa_oig_ig_15_024].
 
 The budget request shows how the figure reaches the public.
 Its table of development cost for each project carries a column for the confidence level,
@@ -1005,7 +1102,8 @@ with a note on what the number means.
 ### The Cost Analysis Data Requirement
 
 NASA also requires each project to leave its cost history behind for later estimators.
-The directive defines the cost analysis data requirement as a document in three parts.
+The directive defines the cost analysis data requirement as a document in three parts
+[NASA 2024a][agency_nasa_nid_7120_148].
 The first is a narrative,
 the second is technical data in tables,
 and the third holds the project's life-cycle cost estimate,
@@ -1017,9 +1115,11 @@ the preliminary design review,
 the critical design review,
 the systems integration review,
 launch
-and the end of the mission.
+and the end of the mission
+[NASA 2015a][agency_nasa_ceh_2015].
 The directive gives the purpose,
-which is to supply data for the cost and schedule estimates of new projects.
+which is to supply data for the cost and schedule estimates of new projects
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 ## Earned Value Management
 
@@ -1027,6 +1127,7 @@ which is to supply data for the cost and schedule estimates of new projects.
 
 NASA's directive defines the method in one sentence.
 "Earned Value Management. A project management approach for measuring and assessing project performance through the integration of technical scope with schedule and cost objectives during the execution of the project."
+[NASA 2024a][agency_nasa_nid_7120_148].
 The governing industry standard is Standard 748 of the Electronic Industries Alliance,
 EIA,
 which the documents cite as EIA-748,
@@ -1038,7 +1139,8 @@ which says of itself that it
 "is used as the basis for the DoD to assess EVMS compliance with the 32 Guidelines."
 [DoD 2019b][mil_evmsig_2019].
 EVMS stands for earned value management system.
-The guide arranges the guidelines in five categories.
+The guide arranges the guidelines in five categories
+[DoD 2019b][mil_evmsig_2019].
 
 | Category | Guidelines | Subjects, abridged from the guide's short titles |
 |---|---|---|
@@ -1055,36 +1157,43 @@ The guideline asks for two comparisons at least monthly.
 "Comparison of the amount of planned budget and the amount of budget earned for work accomplished. This comparison provides the schedule variance."
 The second follows in the same form.
 "Comparison of the amount of the budget earned and the actual (applied where appropriate) direct costs for the same work. This comparison provides the cost variance."
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 
 ### The Quantities
 
 A project measures three quantities and sets or estimates two.
 Each of the three measured quantities has an older name and a newer one,
 and the documents use both.
-The cost guide of the Government Accountability Office defines the three measured ones in a table that it credits to the Department of Defense.
+The cost guide of the Government Accountability Office defines the three measured ones in a table that it credits to the Department of Defense
+[GAO 2020][gao_20_195g].
 
 - **Budgeted cost for work scheduled.**
   The guide abbreviates it to BCWS,
   and the newer name is planned value,
   PV.
   "The sum of the budgets for all work packages and planning packages scheduled to be accomplished within a given time period."
+  [GAO 2020][gao_20_195g].
 - **Budgeted cost for work performed.**
   The abbreviation is BCWP,
   and the newer name is earned value,
   EV.
   "The sum of the budgets for completed work and completed portions of ongoing work within a given time period."
+  [GAO 2020][gao_20_195g].
 - **Actual cost of work performed.**
   The abbreviation is ACWP,
   and the newer name is actual cost,
   AC.
   "The costs actually incurred and recorded in the earned value management system for accomplishing the work performed within a given time period."
+  [GAO 2020][gao_20_195g].
 - **Budget at completion.**
   The abbreviation is BAC.
   "The sum of the estimated budgets for all cost elements."
+  [GAO 2020][gao_20_195g].
 - **Estimate at completion.**
   The abbreviation is EAC.
   NASA's handbook defines it as
   "A value (expressed in dollars and/or hours) developed to represent a realistic projection of the final cost of a task (or group of tasks) when completed."
+  [NASA 2021b][agency_nasa_evm_handbook_2021].
 
 The second quantity is the one that gives the method its name.
 It is neither a cost nor a date.
@@ -1093,12 +1202,15 @@ It is the budget of the work that the project has done.
 ### Variances and Indices
 
 No single free document prints every formula.
-The defence implementation guide prints none in symbols except the variance at completion.
+The defence implementation guide prints none in symbols except the variance at completion
+[DoD 2019a][mil_evmig_2019].
 The cost guide of the Government Accountability Office prints the two indices,
 one to-complete index
 and one general form of the estimate at completion,
-and gives the variances in words.
-NASA's handbook prints the two variances and four indices in its glossary.
+and gives the variances in words
+[GAO 2020][gao_20_195g].
+NASA's handbook prints the two variances and four indices in its glossary
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 A one-page reference card of the Department of Energy,
 DOE,
 dated 10 July 2019,
@@ -1114,7 +1226,8 @@ $\mathrm{SV}$ the schedule variance,
 $\mathrm{BCWP}$ the budgeted cost for work performed,
 $\mathrm{ACWP}$ the actual cost of work performed
 and $\mathrm{BCWS}$ the budgeted cost for work scheduled.
-NASA's glossary prints the two variances as follows.
+NASA's glossary prints the two variances as follows
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 
 $$
 \mathrm{CV} = \mathrm{BCWP} - \mathrm{ACWP}
@@ -1129,7 +1242,8 @@ $$
 The energy card prints the same pair and also writes each in the newer names,
 as earned value less actual cost and as earned value less planned value.
 Both variances are in the unit of the budget,
-which the defence report gives in both dollars and hours,
+which the defence report gives in both dollars and hours
+[DoD 2021][mil_di_mgmt_81861c],
 including the schedule variance,
 which measures the budget of the work that is late and not the number of days.
 A positive value is favourable.
@@ -1157,7 +1271,10 @@ With $\mathrm{CPI}$ the cost performance index
 and $\mathrm{SPI}$ the schedule performance index,
 NASA's glossary,
 the auditor's guide
-and the energy card all print the two ratios in the same form.
+and the energy card all print the two ratios in the same form
+[NASA 2021b][agency_nasa_evm_handbook_2021]
+[GAO 2020][gao_20_195g]
+[DOE 2019][doe_evms_gold_card_2019].
 
 $$
 \mathrm{CPI} = \mathrm{BCWP} / \mathrm{ACWP}
@@ -1173,12 +1290,14 @@ The auditor's guide explains the reading.
 "A CPI value greater than 1.0 indicates the work accomplished cost less than planned, while a value less than 1.0 indicates the work accomplished cost more than planned."
 The schedule index reads the same way.
 "An SPI value greater than 1.0 indicates more work was accomplished than planned, while an SPI value less than 1.0 indicates less work was accomplished than planned."
+[GAO 2020][gao_20_195g].
 
 ### Estimates at Completion
 
 The estimate at completion has several forms,
 and the auditor's cost guide treats the plurality as a virtue.
 "EVM data can be used to develop a multitude of EACs, and it is a best practice to develop more than one EAC."
+[GAO 2020][gao_20_195g].
 EVM stands for earned value management.
 
 The energy card defines the work remaining first.
@@ -1262,11 +1381,13 @@ the schedule index
 or their product,
 and that each may be cumulative,
 current
-or an average over time.
+or an average over time
+[GAO 2020][gao_20_195g].
 
 A last form needs no index at all.
 With $\mathrm{ETC}$ the estimate to complete,
-the card defines the estimate at completion as the cost to date plus a fresh estimate of the rest.
+the card defines the estimate at completion as the cost to date plus a fresh estimate of the rest
+[DOE 2019][doe_evms_gold_card_2019].
 
 $$
 \mathrm{EAC} = \mathrm{ACWP} + \mathrm{ETC}
@@ -1275,7 +1396,8 @@ $$
 
 This is the form that a manager's own bottom-up forecast takes.
 It corresponds to the estimate of the European standards,
-which add forecast expenses to actual expenses and use no index.
+which add forecast expenses to actual expenses and use no index
+[ECSS 2008a][ecss_m_st_60c].
 
 With $\mathrm{VAC}$ the variance at completion,
 the card and the glossary of the defence implementation guide print the final difference alike
@@ -1293,7 +1415,8 @@ A negative value forecasts an overrun.
 The last index looks forward.
 NASA's glossary defines it in words before it gives the formulas.
 "The future cost efficiency needed to accomplish the remaining work within a financial goal such as the Budget at Completion (BAC) or the Estimate at Completion (EAC)."
-The abbreviation is TCPI.
+The abbreviation is TCPI
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 The energy card prints the form that takes the estimate at completion as the goal.
 
 $$
@@ -1303,7 +1426,8 @@ $$
 
 The auditor's guide prints the same relation in the older names,
 with $\mathrm{BCWR}$ the budgeted cost of work remaining,
-which a footnote defines as the budget at completion less the budgeted cost for work performed.
+which a footnote defines as the budget at completion less the budgeted cost for work performed
+[GAO 2020][gao_20_195g].
 
 $$
 \mathrm{TCPI} = \mathrm{BCWR} / ( \mathrm{EAC} - \mathrm{ACWP} )
@@ -1315,7 +1439,8 @@ The institute sells its practice standard,
 and the author did not read it.
 NASA's glossary prints two forms,
 one against each goal,
-with $\mathrm{BCWP}\_{\mathrm{cum}}$ and $\mathrm{ACWP}\_{\mathrm{cum}}$ the cumulative values.
+with $\mathrm{BCWP}\_{\mathrm{cum}}$ and $\mathrm{ACWP}\_{\mathrm{cum}}$ the cumulative values
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 
 $$
 \mathrm{TCPI}_{\mathrm{BAC}} = ( \mathrm{BAC} - \mathrm{BCWP}_{\mathrm{cum}} ) / ( \mathrm{BAC} - \mathrm{ACWP}_{\mathrm{cum}} )
@@ -1328,9 +1453,18 @@ $$
 $$
 
 Neither the energy card nor the auditor's guide prints the form against the budget,
-although the guide names it in a later table.
+although the guide names it in a later table
+[GAO 2020][gao_20_195g].
 The auditor's guide gives the index its use.
 "A rule of thumb is that if the TCPI is more than 5 percentage points higher than the CPI, the EAC is too optimistic."
+[GAO 2020][gao_20_195g].
+NASA's description of its own earned value system states a wider margin.
+"When the CPI varies by more than ten percent (10%) points (e.g., CPI = 0.93 and TCPI = 1.03), the EAC needs to be questioned and justified."
+[NASA 2021c][agency_nasa_evm_system_description_2021].
+The two documents therefore disagree on the margin,
+which is 5 percentage points in the auditor's guide and 10 in NASA's system description.
+NASA's text also speaks of a variation in either direction,
+where the auditor's rule concerns only a to-complete index above the cost index.
 The author writes the rule as a test,
 with $\mathrm{TCPI}$ the to-complete index against the estimate at completion
 and $\mathrm{CPI}$ the cumulative cost index,
@@ -1348,6 +1482,11 @@ the guide's rule judges the estimate at completion too optimistic.
 
 ### A Worked Example
 
+The case applies the formulas of the energy card
+[DOE 2019][doe_evms_gold_card_2019]
+and of the auditor's guide
+[GAO 2020][gao_20_195g]
+to figures that are the author's.
 Consider a small programme with a budget at completion of 1,000 units of its currency.
 At the status date the plan called for work budgeted at 400 units.
 The work actually completed carried a budget of 360 units,
@@ -1388,16 +1527,21 @@ since that estimate assumes by construction that the efficiency to date continue
 NASA's directive sets one threshold for the project as a whole.
 Projects and single-project programmes whose life-cycle cost or initial capability cost is
 "estimated to be greater than \\$250M shall perform earned value management (EVM) and comply with EIA-748"
-for the work done in house and the work under contract alike.
+for the work done in house and the work under contract alike
+[NASA 2024a][agency_nasa_nid_7120_148].
 Reporting against the performance measurement baseline begins in Phase B.
-Below the threshold the method is optional for in-house work.
+Below the threshold the method is optional for in-house work
+[NASA 2024a][agency_nasa_nid_7120_148].
 The 2021 handbook records the origin of the figure.
 "In late 2017, NASA raised the EVM project threshold from \\$20 million (M) to \\$250M Life Cycle Cost (LCC) for in-house work"
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 Contracts follow NASA's supplement to the federal acquisition regulation whatever the size of the project.
 The author did not read the supplement.
 The 2021 handbook states the contract thresholds as 20 million dollars for compliance with the standard
-and 100 million dollars for a system that the agency or its designee has accepted.
-The directive also requires an integrated baseline review wherever it requires earned value.
+and 100 million dollars for a system that the agency or its designee has accepted
+[NASA 2021b][agency_nasa_evm_handbook_2021].
+The directive also requires an integrated baseline review wherever it requires earned value
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 The defence thresholds appear in the Defense Federal Acquisition Regulation Supplement,
 which the author read as displayed in November 2026 under a change dated 7 May 2026
@@ -1410,8 +1554,10 @@ and for firm-fixed-price contracts of any value the regulation discourages it.
 The second threshold is the one at which the government must formally determine that the contractor's system complies.
 The regulation states it as follows.
 "For cost or incentive contracts and subcontracts valued at \\$50,000,000 or more, the contractor shall have an earned value management system that has been determined by the cognizant Federal agency to be in compliance with the guidelines in ANSI/EIA-748."
+[DoD 2026][mil_dfars_234_2].
 The department's own implementation guide of 18 January 2019 gives a different figure for the same determination.
 "Compliance with the Guidelines and an EVMS that has been determined to be acceptable by the Cognizant Federal Agency (CFA) are required for DoD cost reimbursement or incentive contracts and agreements valued at or greater than \\$100M."
+[DoD 2019a][mil_evmig_2019].
 The guide adds that its thresholds are in then-year dollars.
 The author could not resolve the difference between 50 million and 100 million dollars from the documents read,
 and reports both figures as their sources state them.
@@ -1423,12 +1569,17 @@ The three ECSS management standards read here contain no earned value management
 The phrase does not occur in the standards on planning,
 on cost and schedule
 or on risk,
-and the publisher's export of the defined terms of all active ECSS standards holds no such term.
+and the publisher's export of the defined terms of all active ECSS standards holds no such term
+[ECSS 2009][ecss_m_st_10c_rev1]
+[ECSS 2008a][ecss_m_st_60c]
+[ECSS 2008b][ecss_m_st_80c]
+[ECSS 2026a][ecss_definitions_2026].
 The cost and schedule standard names no cost performance index and no schedule performance index.
 The author did not search the ECSS handbooks.
 
 The standard does require measurement.
 "The supplier shall perform continuous performance measurement of the project."
+[ECSS 2008a][ecss_m_st_60c].
 What it measures is the distance between a baseline and a forecast.
 On the side of the schedule the instruments are the milestone trend chart
 and the comparison of the current working schedule with the baseline schedule.
@@ -1442,6 +1593,7 @@ The second term follows.
 The supplier must build the estimate from the facts of the project and not from an index.
 The requirement asks for an estimate
 "showing commitments and payments, taking account of the schedule, physical progress of the work, including all agreed, submitted or known potential changes."
+[ECSS 2008a][ecss_m_st_60c].
 Physical progress thus enters the European estimate as a judgement,
 where earned value turns it into a number.
 That contrast is the author's inference.
@@ -1453,13 +1605,15 @@ the nature of the payment,
 its definition,
 its indicative date
 and its amount,
-and the supplier certifies the achievement of each one.
+and the supplier certifies the achievement of each one
+[ECSS 2008a][ecss_m_st_60c].
 Payment by milestone is itself a coarse measure of earned value,
 though the standard does not describe it so,
 and that remark is also the author's.
 
 The standard does print one formula,
-for restating a price from the economic conditions of the contract to those of the present.
+for restating a price from the economic conditions of the contract to those of the present
+[ECSS 2008a][ecss_m_st_60c].
 Let $P$ be the revised amount at current economic conditions,
 $P\_{0}$ the basis amount at the reference economic conditions,
 $a$,
@@ -1474,7 +1628,8 @@ P = P_{0} \times ( a + b \times S / S_{0} + c \times M / M_{0} )
 $$
 
 The standard explains that the indices generally reflect the prices of raw materials and the pay of the labour categories that the project uses.
-The standard requires suppliers to express cost information in the economic conditions that the customer specifies.
+The standard requires suppliers to express cost information in the economic conditions that the customer specifies
+[ECSS 2008a][ecss_m_st_60c].
 
 A worked case shows the role of the fixed weight.
 Take a basis amount of 1,000 units,
@@ -1505,22 +1660,25 @@ It ties risk to objectives.
 The directive characterises a risk operationally as a set of triplets,
 each made of a scenario,
 its likelihood
-and its consequence.
+and its consequence
+[NASA 2022a][agency_nasa_npr_8000_4c].
 The defence guide on the subject,
 dated September 2023 and read with its change 2.2,
 ties risk to three kinds of programme objective
 [DoD 2023a][mil_rio_guide_2023].
 "A risk is a potential future event or condition that may have a negative effect on achieving program objectives for cost, schedule, and performance."
+[DoD 2023a][mil_rio_guide_2023].
 The ECSS glossary ties it to the project.
 A risk is an
 "undesirable situation or circumstance that has both a likelihood of occurring and a potential negative consequence on a project"
-[ECSS 2026][ecss_definitions_2026].
+[ECSS 2026a][ecss_definitions_2026].
 
 The defence guide separates a risk from two neighbours.
 "An issue is an event or condition with negative effect that has occurred (such as a realized risk) or is certain to occur (likelihood of 5) that should be addressed."
 The second neighbour looks the other way.
 "An opportunity offers potential future benefits to the program's cost, schedule, or performance baseline."
-The guide allows a programme to keep the three in one register.
+The guide allows a programme to keep the three in one register
+[DoD 2023a][mil_rio_guide_2023].
 
 ### The Risk Statement
 
@@ -1528,6 +1686,7 @@ NASA recommends a sentence form.
 The directive gives it in a note,
 which attributes the form to NASA's risk management handbook of 2011.
 "Given that [CONDITION], there is a possibility of [DEPARTURE] from the baseline adversely impacting [ASSET], thereby leading to [CONSEQUENCE]."
+[NASA 2022a][agency_nasa_npr_8000_4c].
 The second version of NASA's risk management handbook,
 dated November 2024,
 adds a fifth slot for the objective
@@ -1538,12 +1697,15 @@ The condition is a present fact that causes concern.
 The departure is a possible change from the baseline plan.
 The asset is an element of the organisation's portfolio,
 which the handbook compares to an element of a work breakdown structure.
-The consequence is the undesired state of the asset.
+The consequence is the undesired state of the asset
+[NASA 2024c][agency_nasa_rm_handbook_2024].
 The same note adds a narrative to the sentence.
 "Each risk statement or scenario is accompanied by a descriptive narrative, which captures the context of the risk by describing the circumstances, contributing factors, uncertainty, range of possible consequences, and related issues (such as what, where, when, how, and why)."
+[NASA 2022a][agency_nasa_npr_8000_4c].
 
 The other two regimes are looser.
-The defence guide says that a programme may describe the risk event as an if-then statement.
+The defence guide says that a programme may describe the risk event as an if-then statement
+[DoD 2023a][mil_rio_guide_2023].
 The ECSS standard speaks of a risk scenario,
 which it defines as a
 "sequence or combination of events leading from the initial cause to the unwanted consequence"
@@ -1568,11 +1730,13 @@ the planned closure date,
 the target rating
 and the status of the plan.
 The guide presents the table as an excerpt,
-and the author found no requirement in it for a particular layout.
+and the author found no requirement in it for a particular layout
+[DoD 2023a][mil_rio_guide_2023].
 
 The ECSS standard requires a register and offers a form for it.
 The risk assessment report must carry the register in its annexes.
 "The assessment report shall contain the following information: 1. risk register (see ECSS-M-ST-80, Annex D); 2. ranked risk log; 3. rating scheme; 4. overall risk rating; 5. other analysis."
+[ECSS 2008b][ecss_m_st_80c].
 The annex that shows the form is informative,
 so the form is an example.
 Its header names the project,
@@ -1605,11 +1769,13 @@ the ranked risk log,
 lists the risks in order of rank with their colour,
 domain,
 actions
-and status.
+and status
+[ECSS 2008b][ecss_m_st_80c].
 
 No NASA agency document that the author read lists the fields of a risk record.
 The directive states instead what the risk database must hold for each decision,
-as the section on dispositions below describes.
+as the section on dispositions below describes
+[NASA 2022a][agency_nasa_npr_8000_4c].
 A minimum record that satisfies those duties would hold an identifier,
 the statement,
 the narrative,
@@ -1626,7 +1792,8 @@ The three regimes differ most on scales,
 and a reader should know which of the published scales bind anyone.
 
 **Defence.**
-The defence guide prints a five-level scale of likelihood under the title of typical criteria.
+The defence guide prints a five-level scale of likelihood under the title of typical criteria
+[DoD 2023a][mil_rio_guide_2023].
 
 | Level | Name | Probability of occurrence |
 |---|---|---|
@@ -1648,11 +1815,13 @@ and performance.
 The guide labels that table a sample.
 Its cost criteria for the three highest levels are increases of 10 per cent or more,
 of 5 to less than 10 per cent
-and of 1 to less than 5 per cent over the acquisition programme baseline.
+and of 1 to less than 5 per cent over the acquisition programme baseline
+[DoD 2023a][mil_rio_guide_2023].
 The worst of the three scores governs.
 "The assessment should capture the greatest anticipated impact in any area as if the risk were fully realized, that is, without further risk reduction or mitigation activities."
 A matrix then turns the two numbers into a level.
 "This matrix converts the combination of likelihood and the maximum of the cost, schedule, and performance consequence scores to form a risk level for each risk: low (green); moderate (yellow); or high (red)."
+[DoD 2023a][mil_rio_guide_2023].
 The matrix is a colour figure with no text layer.
 The author read its cells from the image,
 so the table below is a reading and not a quotation.
@@ -1671,12 +1840,14 @@ On that reading 6 cells are high,
 and 11 are low.
 The guide also prices a risk.
 "The cost exposure or risk-weighted consequence of a risk can be expressed as its EMV, which is the likelihood of the risk multiplied by the cost consequence of the risk if realized."
+[DoD 2023a][mil_rio_guide_2023].
 EMV stands for expected monetary value.
 
 **Europe.**
 Every scale in the ECSS standard is an example.
 The standard requires the project to state its scales in a risk management policy document,
-and it offers its own figures as a proposal.
+and it offers its own figures as a proposal
+[ECSS 2008b][ecss_m_st_80c].
 "In the examples, five categories are used for illustration only; more or fewer categories or designations are also possible."
 The example scale of severity runs from 1 to 5 under the names negligible,
 significant,
@@ -1691,6 +1862,7 @@ high
 and maximum,
 each with a frequency.
 "B Low Will seldom occur, about 1 in 1000 projects"
+[ECSS 2008b][ecss_m_st_80c].
 The standard defines the risk index as a combination of the two scores,
 and in the example the index is a pair such as E4 and not a product.
 The example then sorts the 25 pairs into five magnitudes.
@@ -1699,7 +1871,8 @@ Three pairs are very high,
 4 are medium,
 8 are low
 and 7 are very low.
-The example marks the first three magnitudes as unacceptable and the last two as acceptable.
+The example marks the first three magnitudes as unacceptable and the last two as acceptable
+[ECSS 2008b][ecss_m_st_80c].
 The author read the shading of the printed figure from the page image.
 Red covers very high and high,
 yellow covers medium and low,
@@ -1710,13 +1883,15 @@ and a template that used three colours as a proxy for the decision would misread
 **NASA.**
 No NASA agency document that the author read prints a standard matrix with scales.
 The directive leaves the categories to each project's risk management plan,
-which defines categories of likelihood and of consequence severity where the project needs them.
+which defines categories of likelihood and of consequence severity where the project needs them
+[NASA 2022a][agency_nasa_npr_8000_4c].
 The 2024 handbook argues against the traditional use of the matrix.
 It says that the practice of placing each risk scenario into a cell of such a matrix
 "purely on the basis of mostly qualitative assessment criteria, can no longer be considered valid."
 It still allows the display.
 Once a project has assessed and classified a risk,
 "such a risk can, if so desired for any practical reasons, still be displayed and communicated by means of a 5x5 matrix."
+[NASA 2024c][agency_nasa_rm_handbook_2024].
 The author did not obtain the standards of NASA's individual centres
 and cannot say what scales they print.
 
@@ -1724,6 +1899,7 @@ and cannot say what scales they print.
 
 NASA's directive requires a decision on every risk and allows exactly one.
 "i. Only one of the following possible risk dispositions is applied to any given risk."
+[NASA 2022a][agency_nasa_npr_8000_4c].
 
 | Disposition | What the risk database must then hold |
 |---|---|
@@ -1738,11 +1914,14 @@ For the dispositions of mitigate,
 watch
 and research the directive requires that
 "an entity is designated to implement the disposition."
+[NASA 2022a][agency_nasa_npr_8000_4c].
 
 The defence guide names four options,
 "the four risk mitigation options: accept, avoid, transfer, or control"
+[DoD 2023a][mil_rio_guide_2023]
 and the ECSS standard two,
-to accept or to reduce.
+to accept or to reduce
+[ECSS 2008b][ecss_m_st_80c].
 ECSS adds a rule about who may accept.
 "Risks are formally accepted by the next higher level responsibility within the customer/supplier chain."
 The ECSS process as a whole is normative.
@@ -1752,7 +1931,8 @@ through identifying and assessing the risks
 and deciding and acting on them,
 to monitoring,
 communicating
-and submitting the remaining risks for acceptance.
+and submitting the remaining risks for acceptance
+[ECSS 2008b][ecss_m_st_80c].
 
 ## Status Reporting
 
@@ -1766,18 +1946,24 @@ The Project Plan must say how the project reports technical,
 schedule
 and cost status,
 how often
-and in what detail.
+and in what detail
+[NASA 2024a][agency_nasa_nid_7120_148].
 The template for the Program Plan names leading indicators for the programme to report,
 among them
 "Cost Trends (Plan vs. actual, UFE, EVM). Schedule Trends (critical path slack/float, critical milestone dates)."
+[NASA 2024a][agency_nasa_nid_7120_148].
 The schedule handbook supplies the milestone reports,
 the earned value documents supply the cost and schedule performance data,
-and the risk management plan supplies the list of risks.
+and the risk management plan supplies the list of risks
+[NASA 2024b][agency_nasa_schedule_handbook_2024]
+[NASA 2021c][agency_nasa_evm_system_description_2021]
+[NASA 2022a][agency_nasa_npr_8000_4c].
 
 The reports rise through monthly reviews at the project,
 the centre
 and the mission directorate to one agency forum.
 "Baseline Performance Review. A monthly Agency-level independent assessment to inform senior leadership of performance and progress toward the Agency's mission and program/project performance."
+[NASA 2024a][agency_nasa_nid_7120_148].
 NASA's handbook on programme and project management,
 which is guidance and not requirement,
 describes what the forum looks at
@@ -1803,6 +1989,7 @@ the variance at completion in dollars and in per cent,
 and the to-complete index against each of the two.
 The system reports by exception.
 "The NASA EVM Capability employs the principle of management by exception."
+[NASA 2021c][agency_nasa_evm_system_description_2021].
 The project sets thresholds,
 and a variance beyond a threshold obliges the manager of the control account to write an analysis.
 The form asks the same three things of each variance,
@@ -1815,9 +2002,11 @@ the current and the cumulative cost variance
 and the variance at completion.
 The figures must agree with the books.
 "After each month-end close and actual cost download from the Core Financial System to the EVM Tool, the project business office performs a reconciliation of the WBS actual costs."
+[NASA 2021c][agency_nasa_evm_system_description_2021].
 
 A contractor reports to NASA in the Integrated Program Management Report of seven formats,
-according to the 2021 handbook.
+according to the 2021 handbook
+[NASA 2021b][agency_nasa_evm_handbook_2021].
 The formats cover cost and schedule data by work breakdown structure,
 the same data by organisation,
 the baseline,
@@ -1827,10 +2016,13 @@ the integrated master schedule
 and a time-phased history and forecast of cost.
 The description of the system adds that
 "The two most commonly required formats are Formats 1 and 5."
-The defence standard on work breakdown structures calls that report a legacy format,
+[NASA 2021c][agency_nasa_evm_system_description_2021].
+The defence standard on work breakdown structures calls that report a legacy format
+[DoD 2022a][mil_std_881f],
 and the author did not check whether NASA's contracts have since moved to its successor.
 The 2025 memorandum requires projects to submit their monthly earned value reports to a central repository
-and to assess the data for anomalies each month.
+and to assess the data for anomalies each month
+[NASA 2025c][agency_nasa_bpm_25_05].
 
 ### The Contractor's Performance Report
 
@@ -1856,7 +2048,8 @@ The report has three components.
 The description fixes the frequency and the deadline.
 "IPMDAR data shall be required at least monthly."
 All parts must reflect the same accounting period,
-and the contractor must deliver them no later than sixteen business days after that period ends.
+and the contractor must deliver them no later than sixteen business days after that period ends
+[DoD 2021][mil_di_mgmt_81861c].
 
 The narrative is the nearest thing in the documents read here to a prescribed status report.
 Its executive summary has five headings.
@@ -1869,6 +2062,7 @@ Its executive summary has five headings.
 2. Contract performance overview,
    which must include
    "an integrated schedule, cost, and technical performance summary."
+   [DoD 2021][mil_di_mgmt_81861c].
 3. Contract modifications since the last report.
 4. Integrated baseline review,
    with the date of the most recent one.
@@ -1889,6 +2083,7 @@ the schedule margin
 and the schedule risk assessment.
 A variance needs three things.
 "Provide the root cause, impact, and mitigation plan for variance analyses at the control account level."
+[DoD 2021][mil_di_mgmt_81861c].
 The report prescribes no format for technical measures.
 The defence guidebook on systems engineering defines them
 [DoD 2022b][mil_se_guidebook_2022].
@@ -1899,8 +2094,10 @@ TPMs are technical performance measures.
 
 The ECSS planning standard requires a periodic report from each supplier.
 "The supplier shall prepare and submit progress reports to his customer in conformance with Annex E."
+[ECSS 2009][ecss_m_st_10c_rev1].
 The annex is short enough to quote whole.
 "The progress report shall contain the following information: 1. The project manager's assessment of the current situation in relation to the forecasts and risks, at a level of detail agreed between the relevant actors. 2. The status of the progress of work being performed by the supplier. 3. Status and trends of agreed key performance and engineering data parameters. 4. Adverse trends in technical and programmatic performance and proposals for remedial actions. 5. Planning for implementation of remedial actions. 6. A consolidated report derived from the lower tier suppliers status reports. 7. Progress on all actions since the previous report."
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 The standard does not fix the period.
 The customer at the top of the chain specifies the reporting system,
@@ -1908,15 +2105,18 @@ and the parties agree the frequency of their meetings.
 A second duty runs outside the cycle.
 The supplier must notify the customer within an agreed time of any event that could seriously affect cost,
 technical performance
-or schedule.
+or schedule
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 The seventh item of the report rests on a record of actions,
 and the standard gives each action eight attributes.
 "Each action shall be allocated 1. a unique identification, 2. the identification of the origin (e.g. meeting), 3. the initiator, 4. the description of the action (clear and concise), 5. the person responsible for the action, 6. the close-out date, 7. the current status, and 8. the close-out reference (e.g. document, letter)."
+[ECSS 2009][ecss_m_st_10c_rev1].
 
 Three further documents travel with the progress report.
 The schedule progress report comes from the cost and schedule standard.
 "The schedule progress report shall provide following information: 1. baseline schedule and associated key milestones; 2. current working schedule; 3. milestone trend analysis for the key milestones; 4. clarification and justification on deviations with respect to the baseline schedule; 5. proposal of remedy actions; 6. validity assessment of defined sequences, relationships and constrains of the planned activities; 7. status of deliverable items."
+[ECSS 2008a][ecss_m_st_60c].
 The cost and manpower report applies to cost reimbursement contracts.
 Its header gives the project and the business agreement,
 the date of issue,
@@ -1931,10 +2131,12 @@ They are the planned man-hours,
 quantities
 and costs under the current baseline cost plan,
 the actual ones,
-and the deviation between the two.
+and the deviation between the two
+[ECSS 2008a][ecss_m_st_60c].
 This report is the European budget against actual statement,
 which is the author's description and not the standard's.
-The third document is the risk assessment report of the risk standard.
+The third document is the risk assessment report of the risk standard
+[ECSS 2008b][ecss_m_st_80c].
 That a complete European status package consists of these four documents is an inference,
 since no single clause assembles them.
 
@@ -1951,7 +2153,8 @@ The Circular defines the set of statements.
 In its words the term financial statements refers
 "to the balance sheet (Balance Sheet), statement of net cost (SNC), statement of changes in net position (SCNP), statement of budgetary resources (SBR), statement of custodial activity (SCA), statement of social insurance (SOSI), statement of changes in social insurance amounts, and the accompanying notes."
 The last three apply to agencies that collect revenue for others or run social insurance,
-and a space agency publishes the first four.
+and a space agency publishes the first four
+[OMB 2026][omb_a136_2026].
 
 NASA's report for fiscal year 2025 carries a transmittal dated 16 January 2026
 [NASA 2026b][agency_nasa_afr_2025].
@@ -1964,12 +2167,16 @@ and the report describes each.
 
 - **The balance sheet.**
   "Consolidated Balance Sheet provides information on assets, liabilities, and net position as of the end of the reporting period."
+  [NASA 2026b][agency_nasa_afr_2025].
 - **The statement of net cost.**
   "Consolidated Statement of Net Cost reports net cost of operations during the reporting period by theme and at the entity level."
+  [NASA 2026b][agency_nasa_afr_2025].
 - **The statement of changes in net position.**
   "Consolidated Statement of Changes in Net Position reports the beginning balances of net position, current financing sources and use of resources, unexpended resources for the reporting period, and ending net position for the current reporting period."
+  [NASA 2026b][agency_nasa_afr_2025].
 - **The statement of budgetary resources.**
   "Combined Statement of Budgetary Resources reports information on the sources and status of budgetary resources for the reporting period."
+  [NASA 2026b][agency_nasa_afr_2025].
 
 The statement of net cost is the one that states what the agency's work cost.
 The report explains the measure.
@@ -1981,7 +2188,8 @@ innovate
 and advance.
 For fiscal year 2025 the statement shows gross costs of 25,599 million dollars,
 earned revenue of 1,900 million
-and a net cost of 23,699 million.
+and a net cost of 23,699 million
+[NASA 2026b][agency_nasa_afr_2025].
 The author writes the measure in symbols,
 with $\mathrm{NC}$ the net cost of operations,
 $\mathrm{GC}$ the gross costs
@@ -1997,7 +2205,8 @@ $$
 
 The figures for fiscal year 2025 satisfy it,
 since 25,599 million less 1,900 million is 23,699 million dollars.
-The Circular requires the net cost of operations as a whole and by major programmes as the entity defines them.
+The Circular requires the net cost of operations as a whole and by major programmes as the entity defines them
+[OMB 2026][omb_a136_2026].
 NASA's chosen level is the theme.
 The statement therefore gives no cost for any single mission,
 and the Circular defines no cost per mission and no cost per launch.
@@ -2007,7 +2216,8 @@ with a qualification.
 The Circular describes it.
 "The SBR and related disclosures provide information about how budgetary resources were made available during the period and their status at the end of the period."
 Its form follows the government's report on budget execution,
-and the Circular's illustration has three blocks.
+and the Circular's illustration has three blocks
+[OMB 2026][omb_a136_2026].
 
 | Block | Leading lines | What it answers |
 |---|---|---|
@@ -2019,7 +2229,8 @@ The first two blocks must balance.
 "The total amount shown for the status of budgetary resources must equal total budgetary resources in the section above."
 NASA's statement for fiscal year 2025 shows total budgetary resources of 41,460 million dollars,
 new obligations and upward adjustments of 28,773 million
-and net agency outlays of 24,576 million.
+and net agency outlays of 24,576 million
+[NASA 2026b][agency_nasa_afr_2025].
 The author writes the rule of balance with $\mathrm{TBR}$ the total budgetary resources,
 $\mathrm{OBL}$ the new obligations and upward adjustments
 and $\mathrm{UNOB}$ the unobligated balance at the end of the year,
@@ -2043,16 +2254,22 @@ It has no column headed budget beside a column headed actual,
 it does not arrange its figures by mission,
 and it measures obligations and outlays and not the accrued cost of work.
 That reading of the Circular is the author's.
-The two views meet in the notes.
-One note of NASA's report reconciles the statement to the actual amounts in the President's Budget,
-and another reconciles net cost to net outlays.
+The two views meet in the notes of NASA's report.
+Note 13 explains the differences between the statement of budgetary resources and the Budget of the United States Government.
+The budget that presents the actual amounts for fiscal year 2025 had not appeared when NASA issued the statements,
+so the note reconciles the column for fiscal year 2024 to the President's Budget for fiscal year 2026.
+Note 15 reconciles net cost to net outlays,
+and it states the purpose of the reconciliation.
+"The reconciliation serves not only to identify costs in the past and those paid in the future, but also to assure integrity between budgetary and financial accounting."
+[NASA 2026b][agency_nasa_afr_2025].
 
 ### The Budget Request
 
 The budget request looks forward where the financial report looks back.
 NASA's request for fiscal year 2027 appeared in April 2026
 [NASA 2026c][agency_nasa_budget_2027].
-Its summary table has seven columns of years.
+Its summary table has seven columns of years
+[NASA 2026c][agency_nasa_budget_2027].
 The first two,
 for 2025 and 2026,
 carry the heading enacted.
@@ -2061,14 +2278,16 @@ for 2027,
 carries the heading request,
 and four further columns run from 2028 to 2031.
 The row for the whole agency reads 24,838.3 and 24,438.3 million dollars for the two enacted years
-and 18,829.1 million for the request year and for each year after it.
+and 18,829.1 million for the request year and for each year after it
+[NASA 2026c][agency_nasa_budget_2027].
 
 The rows follow a hierarchy.
 The appropriation account stands at the top and largely matches a mission directorate.
 Below it come the theme,
 the programme
 and the project.
-A dash stands in the enacted columns wherever the appropriation gives no breakdown below the account.
+A dash stands in the enacted columns wherever the appropriation gives no breakdown below the account
+[NASA 2026c][agency_nasa_budget_2027].
 
 A project in development receives two further tables that set a baseline beside a current value.
 The table of schedule commitments lists each milestone with its date at confirmation and its date in the present request.
@@ -2088,11 +2307,14 @@ whose requirement derives from the Near-Earth Object Survey Act,
 the request prints a base year of 2023 with an estimate of 1,228.6 million dollars at a confidence level of 86 per cent,
 a current estimate of 1,208.3 million for 2026,
 a change of 1.6 per cent downward,
-and a launch readiness date of June 2028 in both columns.
+and a launch readiness date of June 2028 in both columns
+[NASA 2026c][agency_nasa_budget_2027].
 A summary table later in the same request prints the same two estimates
-with a base year of 2022 and a change of 1.7 per cent downward.
+with a base year of 2022 and a change of 1.7 per cent downward
+[NASA 2026c][agency_nasa_budget_2027].
 The author did not resolve the difference of base year.
-A third table breaks the same two estimates down by element.
+A third table breaks the same two estimates down by element
+[NASA 2026c][agency_nasa_budget_2027].
 The author observes that its headings resemble the second level of the work breakdown structure.
 
 ### The Auditor's Annual Assessment
@@ -2112,6 +2334,7 @@ The highlights say that
 "This report also includes summaries of NASA's 36 major projects."
 The appendix of assessments says that
 "There are 20 assessments in a two-page or one-page profile format."
+[GAO 2026][gao_26_108556].
 
 Each profile follows one layout.
 It gives a description of the mission,
@@ -2128,7 +2351,8 @@ the launch location,
 the launch vehicle,
 the mission duration,
 the source of the requirement
-and the next major project event.
+and the next major project event
+[GAO 2026][gao_26_108556].
 
 The cost and schedule blocks are charts,
 which the web edition carries as images.
@@ -2150,7 +2374,8 @@ its current date,
 the original baseline life-cycle cost estimate
 and the current estimate,
 in millions of dollars.
-A further table restates the comparison against the latest approved rebaseline for projects that have had one.
+A further table restates the comparison against the latest approved rebaseline for projects that have had one
+[GAO 2026][gao_26_108556].
 
 ### The European Agency's Annual Report
 
@@ -2173,9 +2398,11 @@ and communication.
 It shows the budget by thirteen domains,
 by source of funding
 and by member state.
-The final budget for 2025 was 8.33 billion euro.
+The final budget for 2025 was 8.33 billion euro
+[ESA 2026][esa_annual_report_2025].
 A separate page reports cost on an accrual basis.
 "ESA total cost accrued in 2025 to 7,607 M€, of which 5,357 M€ related to ESA programmes and activities and 2,251 M€ to Third Party activities."
+[ESA 2026][esa_annual_report_2025].
 The report prints the budget and the accrued cost on different pages and under different groupings,
 and it gives no table of budget against actual by domain.
 A reader can set the two figures side by side only for the agency as a whole,
@@ -2187,12 +2414,15 @@ the statement of financial performance,
 the statement of changes in net assets
 and the statement of cash flows.
 The agency prepares them under the International Public Sector Accounting Standards,
-and an audit commission examines them under the Convention.
+and an audit commission examines them under the Convention
+[ESA 2026][esa_annual_report_2025]
+[ESA 2025][esa_convention_sp_1344].
 The report is inconsistent about their status.
 One page says that
 "The 2025 Financial Highlights are based on the unaudited 2025 ESA Financial Statements."
 The next says that
 "The Financial Information presented herewith was extracted from the audited ESA Financial Statements for the financial year 2025."
+[ESA 2026][esa_annual_report_2025].
 The author did not find the full statements with their notes or the auditor's report.
 
 The Convention also contains what the author takes to be the nearest European counterpart to a rebaselining threshold.
@@ -2202,7 +2432,8 @@ The Convention sets the consequence of an overrun.
 "If the cumulative cost overrun is greater than 20% of the relevant financial envelope, any participating State may withdraw from the programme."
 The rule is a right of withdrawal.
 It does not stop the programme,
-and revisions for changes in price level follow a separate procedure.
+and revisions for changes in price level follow a separate procedure
+[ESA 2025][esa_convention_sp_1344].
 The author writes the condition with $O\_{\mathrm{cum}}$ the cumulative cost overrun
 and $E\_{\mathrm{env}}$ the relevant financial envelope,
 both in euro.
@@ -2219,6 +2450,14 @@ where NASA's cost criterion for a new baseline includes its boundary.
 For an envelope of 500 million euro an overrun of exactly 100 million euro gives no right of withdrawal,
 and any larger overrun does.
 The comparison of the two boundaries is the author's.
+The European Court of Auditors restates the rule in a footnote of its special report of 2009 on the Galileo programme,
+where it calls the threshold a
+"de facto contingency allowance of"
+20 per cent.
+"20 % applies: if the cumulative cost overrun is lower than 20 % of the programme's financial envelope, no participating Member State is allowed to withdraw from the programme."
+[ECA 2009][eca_sr_2009_07].
+The Court's wording states only the case below the threshold,
+and it is consistent with the Convention's.
 The only public account that the author found of how cost at completion reaches the member states is a status report on the mandatory scientific programme for the year 2005
 [ESA 2005][esa_dsci_status_2005].
 That report states its schedule performance against the launch date held when the programme committee approved each project,
@@ -2229,6 +2468,17 @@ the variance
 and the reasons for it.
 It is twenty-one years old,
 and the author did not obtain the agency's present financial regulations.
+
+The Court's report of 2009 shows a second form in which a European space programme's cost meets a baseline.
+Its table of Galileo cost estimates covers the definition phase,
+the development and validation phase
+and deployment
+under two column headings.
+"Original cost estimate in million euro (COM(2000)750) Updated cost estimate in million euro (COM(2007)261 and ESA documents)"
+[ECA 2009][eca_sr_2009_07].
+The baseline is therefore an estimate of the European Commission named by its document number,
+and the comparison rests on a later estimate of the Commission together with documents of the agency.
+The article reports the form of the table and draws no conclusion from its figures.
 
 ### Unit Cost Reporting to the Legislature
 
@@ -2268,10 +2518,12 @@ $$
 The first denominator counts the end items that the programme is to produce
 and the second counts those that it is to procure.
 The statute's own term is procurement unit cost,
-without the word average that departmental usage adds.
+without the word average that departmental usage adds
+[United States Code 2026a][usc_10_4351].
 
 The same section required periodic reports under a fixed name.
 "Reports under this section shall be known as Selected Acquisition Reports."
+[United States Code 2026a][usc_10_4351].
 The quarterly report had to state the quantity of items,
 the programme acquisition cost,
 both unit costs,
@@ -2282,9 +2534,11 @@ and the highlights of the programme.
 The comprehensive annual report added the baseline estimates,
 the risks,
 a history
-and a full life-cycle cost analysis.
+and a full life-cycle cost analysis
+[United States Code 2026a][usc_10_4351].
 The article uses the past tense because the section ends with a termination clause.
 "The requirements under this section shall terminate after the final submission covering fiscal year 2023."
+[United States Code 2026a][usc_10_4351].
 The clause stood in the code as the author read it in November 2026.
 On the face of the statute the duty to submit these reports has therefore lapsed,
 while the definitions in the section remain in use by the chapter that follows it.
@@ -2298,7 +2552,8 @@ is significant.
 Growth of at least 25 per cent over the current estimate,
 or at least 50 per cent over the original,
 is critical.
-The statute states the percentages in constant base year dollars.
+The statute states the percentages in constant base year dollars
+[United States Code 2026b][usc_10_4371].
 The author writes the thresholds as inequalities.
 Let $U$ be the current estimate of either unit cost,
 $U\_{\mathrm{cur}}$ the same unit cost in the current baseline estimate
@@ -2338,7 +2593,8 @@ The test uses the unit cost and not the total.
 A programme that buys fewer items for the same total therefore raises its unit cost,
 and it can cross a threshold without spending more.
 The figures of the case and that consequence are the author's.
-After a critical breach the statute presumes termination unless the Secretary certifies the programme to Congress.
+After a critical breach the statute presumes termination unless the Secretary certifies the programme to Congress
+[United States Code 2026b][usc_10_4371].
 
 ## Cost per Mission and Cost per Launch
 
@@ -2368,7 +2624,8 @@ They are 1 billion dollars for the Orion capsule,
 300 million for the service module that the European Space Agency supplies,
 which the report values through a barter agreement,
 2.2 billion for the rocket
-and 568 million for the ground systems costs of the launch.
+and 568 million for the ground systems costs of the launch
+[NASA OIG 2021][agency_nasa_oig_ig_22_003].
 The four components sum to 4,068 million dollars,
 which is consistent with the report's figure of 4.1 billion.
 The figure is a projection by an auditor and not a line in NASA's accounts.
@@ -2380,13 +2637,15 @@ Its table gives an original baseline life-cycle cost estimate of 11,283.5 millio
 with the key schedule milestone moved from April 2023 to April 2026.
 A second table gives the estimate at the latest approved rebaseline,
 of August 2021,
-as 13,811.0 million.
+as 13,811.0 million
+[GAO 2026][gao_26_108556].
 The report states that the Orion programme completed its baseline for its initial capability demonstration with Artemis II.
 The auditor's baselines generally include formulation,
 development
 and operations.
 These figures are therefore not a cost of any one flight.
-For NEO Surveyor the same report shows 1,595.1 million dollars in both columns.
+For NEO Surveyor the same report shows 1,595.1 million dollars in both columns
+[GAO 2026][gao_26_108556].
 
 **The list price.**
 Space Exploration Technologies Corp.,
@@ -2399,7 +2658,8 @@ It is an image with no text layer,
 and the author read it by eye.
 On that reading the sheet gives 69.85 million dollars for a Falcon 9 launch of up to 5.5 metric tons to geosynchronous transfer orbit under a standard payment plan through 2025.
 The sheet does not say which services the price includes,
-and it gives no price per kilogram.
+and it gives no price per kilogram
+[SpaceX 2025][spacex_capabilities_2025].
 The figure is out of date and the article does not rely on its last digits.
 
 **The award value.**
@@ -2419,6 +2679,7 @@ Rocket Lab Corporation defines a cost per launch among the key metrics of its an
 "Cost per launch is calculated by taking actual costs of the launch vehicles that occur in the period, regardless of whether the costs were recognized at point-in-time or over-time method and all period costs in the period of launch."
 The report states the result.
 "For the years ended December 31, 2025, 2024 and 2023, our revenue per launch was \\$8.5 million, \\$7.8 million and \\$7.1 million, respectively. Meanwhile, cost per launch was \\$4.8 million, \\$5.7 million and \\$7.0 million for the years ended December 31, 2025, 2024 and 2023, respectively."
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 The definition does not say whether research and development expense or selling,
 general
 and administrative expense enters the figure.
@@ -2455,7 +2716,8 @@ That conclusion is the author's.
 
 A company reports to investors and not to an appropriating legislature,
 and its statements answer different questions.
-The example here is the annual report on Form 10-K of Rocket Lab Corporation for the fiscal year ended 31 December 2025.
+The example here is the annual report on Form 10-K of Rocket Lab Corporation for the fiscal year ended 31 December 2025
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 The author read an archived copy from the company's investor site.
 The article describes the form of the report and draws no conclusion about the company.
 
@@ -2468,6 +2730,7 @@ The statement of operations sets revenues against cost of revenues to give gross
 and then deducts operating expenses.
 The company defines the cost side.
 "Cost of revenues consists primarily of direct material and labor costs, manufacturing overhead, freight expense, depreciation and amortization and other personnel-related expenses, which include salaries, bonuses, benefits and stock-based compensation expense, directly associated with generating revenues."
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 
 The company reports by segment.
 "The Company has determined that it operates in two reportable segments: launch services and space systems."
@@ -2476,10 +2739,12 @@ cost of revenues
 and gross profit,
 and the report names the measure by which management judges a segment.
 "The CODM uses gross profit as the measure of segment profit or loss to assess performance and allocate resources."
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 CODM stands for chief operating decision maker.
 
 Revenue on long contracts follows the cost.
 "Over-time revenue recognition is generally based on an input measure of progress based on costs incurred compared to estimated total costs at completion."
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 The energy card defines the percentage complete of earned value management,
 written here as a fraction $\mathrm{PC}$.
 
@@ -2514,14 +2779,16 @@ The management discussion defines it as future revenue.
 The notes to the statements define it by transaction price.
 "The Company's backlog represents the estimated transaction prices on performance obligations to the Company's customers for which work remains to be performed."
 The report adds that customers may typically terminate contracts for launch services on notice and on payment of a fee,
-which bears on how firm the figure is.
+which bears on how firm the figure is
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 
 The per-launch measures are management metrics.
 The report states a count.
 "We launched ten Electron vehicles in 2023, 16 Electron vehicles in 2024 and 21 Electron vehicles in 2025."
 It defines revenue per launch as the average transaction price of the launch contracts in the period in which the launch occurs,
 and cost per launch as the previous section quotes it.
-Both appear in the management discussion and neither is a line of the audited statements.
+Both appear in the management discussion and neither is a line of the audited statements
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 
 The contrast with the agency's reports is one of purpose,
 as the author reads the two.
@@ -2536,14 +2803,16 @@ and the documents read here establish less about its form than about any other r
 
 NASA's budget request defines the term in its glossary.
 The manifest of the agency's Flight Planning Board is a list that NASA publishes periodically
-and that includes the expected launch dates of NASA missions.
+and that includes the expected launch dates of NASA missions
+[NASA 2026c][agency_nasa_budget_2027].
 The glossary stresses that the list moves.
 "A launch manifest is a dynamic schedule that is affected by real world operational activities conducted by NASA and multiple other entities."
 It warns that the dates are of two kinds.
 Missions launching within about six months carry range dates that the glossary calls confirmed,
 and missions beyond six months carry contractual or planning dates.
 It also explains that the manifest date is normally earlier than the date in the Agency Baseline Commitment,
-which leaves room for operational delays outside the project's control.
+which leaves room for operational delays outside the project's control
+[NASA 2026c][agency_nasa_budget_2027].
 A NASA policy directive on orbital space transportation services gives the board its chair,
 the Associate Administrator for the Space Operations Mission Directorate,
 and has the board assess proposals to fly two or more payloads together
@@ -2558,9 +2827,12 @@ Each entry there carries a date expression and a mission name.
 The date expression takes several forms,
 which in November 2026 included a date and time preceded by the words no earlier than,
 a bare year
-and the words under review.
-The page for a single event adds a time zone and a paragraph of description.
-The auditor's project profiles add the launch location and the launch vehicle.
+and the words under review
+[NASA 2026a][agency_nasa_launch_schedule].
+The page for a single event adds a time zone and a paragraph of description
+[NASA 2026a][agency_nasa_launch_schedule].
+The auditor's project profiles add the launch location and the launch vehicle
+[GAO 2026][gao_26_108556].
 
 The European side is thinner still.
 In November 2026 the website of Arianespace showed no table of forthcoming launches.
@@ -2575,7 +2847,8 @@ the launch site,
 the date in the form no earlier than,
 the orbit,
 the duration of the mission
-and running counts of the operator's launches.
+and running counts of the operator's launches
+[Arianespace 2026][arianespace_va271_2026].
 The author found no forward launch schedule on the website of the European Space Agency.
 
 A manifest record therefore holds,
@@ -2601,6 +2874,7 @@ effective 16 December 2019
 The Project Plan requires a knowledge management plan that covers the capture of lessons learned throughout the life cycle,
 and the directive on programmes and projects defines a lesson learned as
 "Captured knowledge or understanding gained through experience which, if shared, would benefit the work of others."
+[NASA 2024a][agency_nasa_nid_7120_148].
 
 ## What the Practices Share
 
@@ -2612,22 +2886,34 @@ and each item names the sources behind it.
 1. **Write a plan that accounts for every section, and have it approved.**
    NASA's templates require each section and a rationale for any that does not apply.
    The ECSS plan has eleven fixed sections,
-   and the customer approves it.
+   and the customer approves it
+   [NASA 2024a][agency_nasa_nid_7120_148]
+   [ECSS 2009][ecss_m_st_10c_rev1].
 2. **Fix a baseline, and change it only by a controlled act.**
    NASA rebaselines its commitment only on stated criteria.
    ECSS reaches a current baseline cost plan only by adding approved changes to the original.
    NASA's schedule handbook keeps the schedule baseline under change control,
-   and the defence performance report requires an analysis of baseline changes.
+   and the defence performance report requires an analysis of baseline changes
+   [NASA 2024a][agency_nasa_nid_7120_148]
+   [ECSS 2008a][ecss_m_st_60c]
+   [NASA 2024b][agency_nasa_schedule_handbook_2024]
+   [DoD 2021][mil_di_mgmt_81861c].
 3. **Divide all the work in one tree, and count each piece once.**
    NASA's handbook,
    the defence standard
    and the ECSS planning standard each state the rule,
    and only the defence standard calls it the 100 per cent rule.
-   The auditor's cost guide states the same rule for money.
+   The auditor's cost guide states the same rule for money
+   [NASA 2025b][agency_nasa_wbs_handbook_2025]
+   [DoD 2022a][mil_std_881f]
+   [ECSS 2009][ecss_m_st_10c_rev1]
+   [GAO 2020][gao_20_195g].
 4. **Give each element of the tree a written definition.**
    NASA's dictionary has eight items for each element.
    The ECSS work package description has eighteen,
-   including the tasks that the package excludes.
+   including the tasks that the package excludes
+   [NASA 2025b][agency_nasa_wbs_handbook_2025]
+   [ECSS 2009][ecss_m_st_10c_rev1].
 5. **Build the schedule as a network with logic and a critical path.**
    NASA's handbook,
    the auditor's ten practices,
@@ -2636,30 +2922,50 @@ and each item names the sources behind it.
    links
    and a critical path.
    Only the ECSS annex states the call as a requirement.
-   The others are guidance.
+   The others are guidance
+   [NASA 2024b][agency_nasa_schedule_handbook_2024]
+   [GAO 2015][gao_16_89g]
+   [DoD 2023b][mil_imp_ims_guide_2023]
+   [ECSS 2008a][ecss_m_st_60c].
 6. **Keep the baseline schedule apart from the current one.**
    NASA distinguishes the baseline from the current schedule.
    ECSS distinguishes the baseline schedule from the working schedule
    and says that the second need not reflect an agreed status.
-   The auditor's tenth practice is the maintenance of a baseline schedule.
+   The auditor's tenth practice is the maintenance of a baseline schedule
+   [NASA 2024b][agency_nasa_schedule_handbook_2024]
+   [ECSS 2008a][ecss_m_st_60c]
+   [GAO 2015][gao_16_89g].
 7. **Document the estimate with its assumptions and its uncertainty.**
    NASA's twelve tasks and the auditor's twelve steps both include ground rules,
    risk
    and documentation.
    The ECSS report requires the hypotheses and a confidence level.
-   NASA commits at a stated joint confidence level.
+   NASA commits at a stated joint confidence level
+   [NASA 2015a][agency_nasa_ceh_2015]
+   [GAO 2020][gao_20_195g]
+   [ECSS 2008a][ecss_m_st_60c]
+   [NASA 2024a][agency_nasa_nid_7120_148].
 8. **Report cost on the same tree, and reconcile it with the books.**
    NASA's Project Plan breaks funding down to the second level of the tree,
    and its earned value system reconciles actual costs with the financial system each month.
    ECSS requires that claimed expenditures be reconcilable with the supplier's accounts.
-   The defence report requires each control account to trace to one element of the tree.
+   The defence report requires each control account to trace to one element of the tree
+   [NASA 2024a][agency_nasa_nid_7120_148]
+   [NASA 2021c][agency_nasa_evm_system_description_2021]
+   [ECSS 2008a][ecss_m_st_60c]
+   [DoD 2021][mil_di_mgmt_81861c].
 9. **Forecast the final cost again at every report.**
    The estimate at completion appears in NASA's handbook,
    the auditor's guide,
    the energy card,
    the defence performance report
    and the ECSS standard.
-   The auditor's guide and the defence report both ask for more than one.
+   The auditor's guide and the defence report both ask for more than one
+   [NASA 2021b][agency_nasa_evm_handbook_2021]
+   [GAO 2020][gao_20_195g]
+   [DOE 2019][doe_evms_gold_card_2019]
+   [DoD 2021][mil_di_mgmt_81861c]
+   [ECSS 2008a][ecss_m_st_60c].
 10. **Explain each variance beyond a threshold by cause, effect and remedy.**
     NASA's form asks for the problem,
     the impact
@@ -2667,19 +2973,32 @@ and each item names the sources behind it.
     The defence report asks for the root cause,
     the impact
     and the mitigation plan.
-    The ECSS schedule progress report asks for the justification of deviations and for remedy actions.
+    The ECSS schedule progress report asks for the justification of deviations and for remedy actions
+    [NASA 2021c][agency_nasa_evm_system_description_2021]
+    [DoD 2021][mil_di_mgmt_81861c]
+    [ECSS 2008a][ecss_m_st_60c].
 11. **Record each risk with a statement, two scores, a decision and an owner.**
     NASA recommends a form for the statement and sets the content that each disposition requires.
-    The defence guide and the ECSS standard supply example registers.
+    The defence guide and the ECSS standard supply example registers
+    [NASA 2022a][agency_nasa_npr_8000_4c]
+    [DoD 2023a][mil_rio_guide_2023]
+    [ECSS 2008b][ecss_m_st_80c].
 12. **Report periodically, with an assessment or overview first.**
     The ECSS progress report opens with the manager's assessment.
     The defence executive summary opens with an overview of the contract and gives the manager's forecast at its end.
     NASA and defence practice report monthly,
-    and ECSS leaves the period to the customer.
+    and ECSS leaves the period to the customer
+    [ECSS 2009][ecss_m_st_10c_rev1]
+    [DoD 2021][mil_di_mgmt_81861c]
+    [NASA 2024a][agency_nasa_nid_7120_148].
 13. **Keep public accounts and programme performance reports as separate documents.**
     NASA's financial report states cost by theme.
     The cost of a project against its baseline appears in the budget request and in the auditor's assessment.
-    The European agency's annual report shows budget and accrued cost for the agency and not for a project.
+    The European agency's annual report shows budget and accrued cost for the agency and not for a project
+    [NASA 2026b][agency_nasa_afr_2025]
+    [NASA 2026c][agency_nasa_budget_2027]
+    [GAO 2026][gao_26_108556]
+    [ESA 2026][esa_annual_report_2025].
 
 The regimes differ on points that a designer of records must decide.
 
@@ -2698,15 +3017,23 @@ Four choices follow from the differences.
   The European method needs only a baseline,
   actual figures
   and an honest forecast,
-  and it yields no index.
+  and it yields no index
+  [DoD 2019b][mil_evmsig_2019]
+  [ECSS 2008a][ecss_m_st_60c].
 - **A fixed top of the tree or a derived one.**
   NASA dictates the second level,
   the defence standard supplies a template for each kind of system,
-  and ECSS derives the tree from the product tree of each project.
+  and ECSS derives the tree from the product tree of each project
+  [NASA 2025b][agency_nasa_wbs_handbook_2025]
+  [DoD 2022a][mil_std_881f]
+  [ECSS 2009][ecss_m_st_10c_rev1].
 - **Fixed scales of risk or declared ones.**
   The defence guide prints typical numerical criteria.
   ECSS requires a project to declare its scales and offers examples.
-  NASA's current handbook warns against relying on the matrix as the assessment.
+  NASA's current handbook warns against relying on the matrix as the assessment
+  [DoD 2023a][mil_rio_guide_2023]
+  [ECSS 2008b][ecss_m_st_80c]
+  [NASA 2024c][agency_nasa_rm_handbook_2024].
 - **What a cost per mission includes.**
   No document read here settles it,
   and the five examples of the earlier section settle it five ways.
@@ -2719,9 +3046,12 @@ A small programme cannot run a validated earned value system or staff a monthly 
 It can still keep the records,
 because their structure costs little and the standards themselves scale down.
 NASA makes earned value optional below its threshold for in-house work,
-though not for contracts,
-the defence regulation makes it a risk-based decision below its own,
-and ECSS leaves the period and the level of detail of reporting to agreement.
+though not for contracts
+[NASA 2021b][agency_nasa_evm_handbook_2021],
+the defence regulation makes it a risk-based decision below its own
+[DoD 2026][mil_dfars_234_2],
+and ECSS leaves the period and the level of detail of reporting to agreement
+[ECSS 2009][ecss_m_st_10c_rev1].
 The structures below are the author's consolidation for a programme of that size,
 such as a campaign of simulated flights.
 Each part names the document it comes from,
@@ -2748,23 +3078,30 @@ Five rules of use go with the table.
 - **Status and analysis stay apart.**
   The milestone and cost parts give figures.
   The variance part explains them.
-  NASA's schedule handbook draws the same line between status reporting and progress reporting.
+  NASA's schedule handbook draws the same line between status reporting and progress reporting
+  [NASA 2024b][agency_nasa_schedule_handbook_2024].
 - **Every figure is traceable to a record.**
   The actual cost in the report equals the ledger for the same period,
-  after the ECSS rule of reconcilability and NASA's monthly reconciliation.
+  after the ECSS rule of reconcilability and NASA's monthly reconciliation
+  [ECSS 2008a][ecss_m_st_60c]
+  [NASA 2021c][agency_nasa_evm_system_description_2021].
 - **The baseline changes only by a recorded decision.**
   The report lists each change with its reason,
-  after the ECSS contract change notice.
+  after the ECSS contract change notice
+  [ECSS 2008a][ecss_m_st_60c].
   A small programme should also state in advance the growth at which it will replan,
-  after NASA's thresholds.
+  after NASA's thresholds
+  [NASA 2024a][agency_nasa_nid_7120_148].
   The values of such thresholds are the programme's own choice,
   and no figure from a programme of billions transfers to a small one.
 - **More than one estimate at completion appears.**
   The report shows the index-based forms and the manager's own estimate together,
-  after the auditor's guide.
+  after the auditor's guide
+  [GAO 2020][gao_20_195g].
 - **An unknown stays marked as unknown.**
   The report states a date under review or a cost not yet estimated in those words,
-  as NASA's public schedule does with a date.
+  as NASA's public schedule does with a date
+  [NASA 2026a][agency_nasa_launch_schedule].
   This rule is the author's addition.
 
 The part on flights is the weakest in its sourcing.
@@ -2794,7 +3131,8 @@ element by element.
 The second shows what the programme had available,
 what it committed
 and what it paid.
-The federal statement balances by rule,
+The federal statement balances by rule
+[OMB 2026][omb_a136_2026],
 and the small version should balance in the same way.
 
 The cost per mission record needs the most care,
@@ -2807,7 +3145,8 @@ The examples in this survey suggest what a definition must settle.
   The record states whether development is inside the figure,
   as in a life-cycle cost,
   or outside it,
-  as in the inspector general's figure for production and operations.
+  as in the inspector general's figure for production and operations
+  [NASA OIG 2021][agency_nasa_oig_ig_22_003].
 - **Which overheads.**
   The record states whether facilities,
   management
@@ -2815,7 +3154,9 @@ The examples in this survey suggest what a definition must settle.
 - **Which denominator.**
   The record states whether the unit is a launch,
   a mission
-  or a unit of payload mass.
+  or a unit of payload mass
+  [NASA OIG 2021][agency_nasa_oig_ig_22_003]
+  [NASA OIG 2018][agency_nasa_oig_ig_18_016].
 - **Record or projection.**
   The record states whether the figure is an amount incurred or an estimate,
   and at what date.
@@ -2845,7 +3186,8 @@ Several ECSS cost reports must name their currency and their economic conditions
 namely the company price breakdown forms,
 the milestone payment plan,
 the cost and manpower report
-and the estimate at completion.
+and the estimate at completion
+[ECSS 2008a][ecss_m_st_60c].
 The author takes the reason to be that prices move.
 In a simulation prices move when the simulation changes its price tables or its rules,
 so the report should name the version of the simulation or of the price data to which its figures refer.
@@ -2881,7 +3223,16 @@ The weaknesses follow.
   The author read the two defence guides on earned value and the data item description for the contractor's report from the website of a private consultancy.
   The References give the official address where the author knows one.
   For those three defence documents the address given is the consultancy's copy.
+  The author read the inspector general's audit of the Dragonfly project from Oversight.gov,
+  the portal of the federal inspectors general,
+  and the References give that address.
   The author read the auditor's 2026 assessment in its web edition and not as a paginated file.
+- **Documents read in part.**
+  The author read the two audits of the inspector general of 2015 and 2025
+  and the special report of the European Court of Auditors of 2009 in the passages cited and not whole.
+  The text layer of the Court's report is letter-spaced in its body,
+  so the article quotes from it only a footnote and a table heading.
+  The audit of 2015 predates revision F of NASA's directive and describes the practice of its time.
 - **Sold standards.**
   The author did not read EIA-748
   or the practice standard of the Project Management Institute.
@@ -2898,7 +3249,8 @@ The weaknesses follow.
   The one figure taken from the price sheet rests on a hand transcription.
 - **The interim directive.**
   The cover of NASA's interim directive on programmes and projects prints an expiration date that has passed.
-  Its continued force rests on one line of a listing in the directives library.
+  Its continued force rests on one line of a listing in the directives library
+  [NASA 2026d][agency_nasa_nodis_opd_list].
   The author compared the passages used here with the text of revision F and found them in both.
   The figure of the eleven standard elements of the second level is an image.
   The author read it in revision F only and did not compare it with the figure in the interim directive.
@@ -2906,7 +3258,9 @@ The weaknesses follow.
   The file of the 2023 glossary forbids copying.
   The author took its definitions from the publisher's export of the defined terms of all active standards,
   dated 4 February 2026,
-  and checked the definition of risk against an image of the glossary page.
+  and checked the definition of risk against an image of the glossary page
+  [ECSS 2023][ecss_s_st_00_01c_rev1]
+  [ECSS 2026a][ecss_definitions_2026].
 - **Documents not obtained.**
   The author did not obtain NASA's supplement to the federal acquisition regulation,
   the charter or the manifest of the Flight Planning Board,
@@ -2949,16 +3303,25 @@ A reader who relies on a particular clause should check the current issue.
 **Unresolved.**
 The threshold above which a defence contractor's earned value system needs a formal determination of compliance is 50 million dollars in the regulation as displayed in November 2026
 and 100 million dollars in the department's guide of 2019.
-The author did not resolve the difference.
+The author did not resolve the difference
+[DoD 2026][mil_dfars_234_2]
+[DoD 2019a][mil_evmig_2019].
+The margin by which a to-complete index may exceed the cost index before an estimate at completion is in doubt is 5 percentage points in the auditor's cost guide
+[GAO 2020][gao_20_195g]
+and 10 in NASA's description of its earned value system
+[NASA 2021c][agency_nasa_evm_system_description_2021].
+The article reports both and applies the auditor's figure in its test.
 NASA's budget request gives NEO Surveyor two base years,
 2023 in its project table and 2022 in its summary table,
-with changes of 1.6 and 1.7 per cent on the same two estimates.
+with changes of 1.6 and 1.7 per cent on the same two estimates
+[NASA 2026c][agency_nasa_budget_2027].
 
 **Inferences.**
 The following are inferences,
 and the text names each as one where it appears.
 
-- That NASA runs each project against two nested baselines.
+- That NASA runs each project against two nested baselines,
+  which the inspector general's audit of 2015 also describes under the previous revision of the directive.
 - That NASA and ECSS answer the question of rebaselining differently.
 - That NASA's second level mixes products with functions where the defence template gathers the functions.
 - That the ECSS work package description carries no cost field.
@@ -3038,12 +3401,18 @@ NASA requires a Program Plan and a Project Plan with every section accounted for
 two nested baselines,
 a work breakdown structure whose second level it dictates,
 an integrated master schedule
-and a commitment at a stated joint confidence level.
+and a commitment at a stated joint confidence level
+[NASA 2024a][agency_nasa_nid_7120_148].
 United States defence practice adds a template of the tree for each kind of system,
 a monthly performance report from the contractor
-and unit costs defined by statute.
+and unit costs defined by statute
+[DoD 2022a][mil_std_881f]
+[DoD 2021][mil_di_mgmt_81861c]
+[United States Code 2026a][usc_10_4351].
 The European standards arrange the same records around a contract between a customer and a supplier,
-and they change a baseline only by an agreed change.
+and they change a baseline only by an agreed change
+[ECSS 2009][ecss_m_st_10c_rev1]
+[ECSS 2008a][ecss_m_st_60c].
 
 The practices part company on measurement.
 United States practice computes earned value,
@@ -3051,7 +3420,10 @@ with two variances,
 two indices,
 several estimates at completion
 and an index of the efficiency still required.
-The three European management standards read here contain none of this.
+The three European management standards read here contain none of this
+[ECSS 2009][ecss_m_st_10c_rev1]
+[ECSS 2008a][ecss_m_st_60c]
+[ECSS 2008b][ecss_m_st_80c].
 They set planned against actual cost for each control work package,
 watch the trend of each milestone
 and ask the supplier for an estimate at completion.
@@ -3059,9 +3431,14 @@ A small programme can use either method,
 and the formulas of the first cost little once the programme has written down the budget of each piece of work.
 
 The public reports answer other questions.
-An agency's financial statements show resources and net cost at the level of the agency or its themes.
-A project's cost against its baseline appears in the budget request and in the auditor's assessment.
-A company's report shows revenue against cost by segment.
+An agency's financial statements show resources and net cost at the level of the agency or its themes
+[NASA 2026b][agency_nasa_afr_2025]
+[ESA 2026][esa_annual_report_2025].
+A project's cost against its baseline appears in the budget request and in the auditor's assessment
+[NASA 2026c][agency_nasa_budget_2027]
+[GAO 2026][gao_26_108556].
+A company's report shows revenue against cost by segment
+[Rocket Lab 2026][rocketlab_10k_fy2025].
 None of them yields a cost per mission without a definition,
 and the primary examples show at least five definitions in use.
 A programme that states which one it means,
@@ -3492,12 +3869,16 @@ $$
 - [Reference, DoD 2023b, Integrated Master Plan and Integrated Master Schedule Preparation and Use Guide][mil_imp_ims_guide_2023]
 - [Reference, DoD 2026, Defense Federal Acquisition Regulation Supplement, Subpart 234.2, Earned Value Management System][mil_dfars_234_2]
 - [Reference, DOE 2019, DOE EVMS Gold Card, Version of 10 July 2019][doe_evms_gold_card_2019]
+- [Reference, ECA 2009, Special Report No 7/2009, The Management of the Galileo Programme's Development and Validation Phase][eca_sr_2009_07]
 - [Reference, ECSS 2008a, ECSS-M-ST-60C, Space Project Management, Cost and Schedule Management][ecss_m_st_60c]
 - [Reference, ECSS 2008b, ECSS-M-ST-80C, Space Project Management, Risk Management][ecss_m_st_80c]
 - [Reference, ECSS 2009, ECSS-M-ST-10C Rev.1, Space Project Management, Project Planning and Implementation][ecss_m_st_10c_rev1]
 - [Reference, ECSS 2023, ECSS-S-ST-00-01C Rev.1, ECSS System, Glossary of Terms][ecss_s_st_00_01c_rev1]
 - [Reference, ECSS 2024, ECSS-I-ST-30-10C, Industrialization, Production and Maintenance, Integrated Product Support (IPS)][ecss_i_st_30_10c]
-- [Reference, ECSS 2026, ECSS Definitions, Export of 4 February 2026][ecss_definitions_2026]
+- [Reference, ECSS 2026a, ECSS Definitions, Export of 4 February 2026][ecss_definitions_2026]
+- [Reference, ECSS 2026b, Active Standards][ecss_active_standards]
+- [Reference, ECSS 2026c, Superseded Standards][ecss_superseded_standards]
+- [Reference, ECSS 2026d, ECSS-M-70A, Integrated Logistic Support, Standard Status Page][ecss_m_70a_page]
 - [Reference, ESA 2005, Yearly Status Report on the Scientific Programme, Year 2005][esa_dsci_status_2005]
 - [Reference, ESA 2025, SP-1344, ESA Convention and Council Rules of Procedure, 9th Edition][esa_convention_sp_1344]
 - [Reference, ESA 2026, ESA Annual Report 2025][esa_annual_report_2025]
@@ -3523,8 +3904,11 @@ $$
 - [Reference, NASA 2026a, Launch Schedule][agency_nasa_launch_schedule]
 - [Reference, NASA 2026b, FY 2025 Agency Financial Report][agency_nasa_afr_2025]
 - [Reference, NASA 2026c, FY 2027 Budget Estimates][agency_nasa_budget_2027]
+- [Reference, NASA 2026d, NASA Online Directives Information System, Other Policy Documents][agency_nasa_nodis_opd_list]
+- [Reference, NASA OIG 2015, IG-15-024, Audit of NASA's Joint Cost and Schedule Confidence Level Process][agency_nasa_oig_ig_15_024]
 - [Reference, NASA OIG 2018, IG-18-016, Audit of Commercial Resupply Services to the International Space Station][agency_nasa_oig_ig_18_016]
 - [Reference, NASA OIG 2021, IG-22-003, NASA's Management of the Artemis Missions][agency_nasa_oig_ig_22_003]
+- [Reference, NASA OIG 2025, IG-25-011, NASA's Management of the Dragonfly Project][agency_nasa_oig_ig_25_011]
 - [Reference, OMB 2026, Circular A-136, Revised, Financial Reporting Requirements][omb_a136_2026]
 - [Reference, Rocket Lab 2026, Annual Report on Form 10-K for the Fiscal Year Ended December 31, 2025][rocketlab_10k_fy2025]
 - [Reference, SpaceX 2025, Capabilities and Services][spacex_capabilities_2025]
@@ -3540,12 +3924,15 @@ $$
 [agency_nasa_launch_schedule]: https://www.nasa.gov/event-type/launch-schedule/
 [agency_nasa_naii_7120_1]: https://nodis3.gsfc.nasa.gov/OPD_Docs/NAII_7120_1_.pdf
 [agency_nasa_nid_7120_148]: https://nodis3.gsfc.nasa.gov/OPD_Docs/NID_7120_148_.pdf
+[agency_nasa_nodis_opd_list]: https://nodis3.gsfc.nasa.gov/OPD/OPD_list.cfm
 [agency_nasa_npd_7120_6a]: https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=7120&s=6A
 [agency_nasa_npd_8610_12h]: https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=8610&s=12H
 [agency_nasa_npr_7120_5f]: https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPR&c=7120&s=5F
 [agency_nasa_npr_8000_4c]: https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPR&c=8000&s=4C
+[agency_nasa_oig_ig_15_024]: https://oig.nasa.gov/docs/IG-15-024.pdf
 [agency_nasa_oig_ig_18_016]: https://oig.nasa.gov/docs/IG-18-016.pdf
 [agency_nasa_oig_ig_22_003]: https://oig.nasa.gov/docs/IG-22-003.pdf
+[agency_nasa_oig_ig_25_011]: https://www.oversight.gov/sites/default/files/documents/reports/2025-09/IG-25-011.pdf
 [agency_nasa_pm_handbook_2022]: https://ntrs.nasa.gov/citations/20220009501
 [agency_nasa_release_c24_026]: https://www.nasa.gov/news-release/nasa-awards-launch-services-contract-for-space-telescope-mission/
 [agency_nasa_release_c24_042]: https://www.nasa.gov/news-release/nasa-awards-launch-services-contract-for-dragonfly-mission/
@@ -3554,12 +3941,16 @@ $$
 [agency_nasa_wbs_handbook_2025]: https://ntrs.nasa.gov/citations/20250006071
 [arianespace_va271_2026]: https://newsroom.arianespace.com/arianespace-to-launch-36-amazon-leo-satellites-on-november-23-at-the-earliest-for-10th-ariane-6-flight/?lang=eng
 [doe_evms_gold_card_2019]: https://www.energy.gov/sites/default/files/2022-06/DOE%20EVMS%20Gold%20Card%20%2820190710%29.pdf
+[eca_sr_2009_07]: https://www.eca.europa.eu/Lists/ECADocuments/SR09_07/SR09_07_EN.PDF
+[ecss_active_standards]: https://ecss.nl/standards/active-standards/
 [ecss_definitions_2026]: https://ecss.nl/wp-content/uploads/2026/02/ECSS-Definitions-(4Feb2026).xlsx
 [ecss_i_st_30_10c]: https://ecss.nl/wp-content/uploads/2024/12/ECSS-I-ST-30-10C(15November2024).pdf
+[ecss_m_70a_page]: https://ecss.nl/standard/ecss-m-70a-integrated-logistic-support-19-april-1996/
 [ecss_m_st_10c_rev1]: https://ecss.nl/wp-content/uploads/standards/ecss-m/ECSS-M-ST-10C_Rev.16March2009.pdf
 [ecss_m_st_60c]: https://ecss.nl/wp-content/uploads/standards/ecss-m/ECSS-M-ST-60C31July2008.pdf
 [ecss_m_st_80c]: https://ecss.nl/wp-content/uploads/standards/ecss-m/ECSS-M-ST-80C31July2008.pdf
 [ecss_s_st_00_01c_rev1]: https://ecss.nl/wp-content/uploads/2023/10/ECSS-S-ST-00-01C_Rev.1(11October2023).pdf
+[ecss_superseded_standards]: https://ecss.nl/standards/superseded-standards/
 [esa_annual_report_2025]: https://esamultimedia.esa.int/docs/corporate/ESA_2025_Annual_Report.pdf
 [esa_convention_sp_1344]: https://esamultimedia.esa.int/multimedia/publications/SP-1344/ESA_Convention_SP-1344_EN.pdf
 [esa_dsci_status_2005]: https://sci.esa.int/documents/33859/36320/1567254810298-dsci-report-2005.pdf
