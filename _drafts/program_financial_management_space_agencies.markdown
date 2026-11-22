@@ -272,12 +272,41 @@ Development cost has a defined span in the directive,
 from the approval to proceed to implementation at the start of Phase C
 to operational readiness at the end of Phase D.
 
+The author writes the cost criterion as an inequality.
+Let $D\_{\mathrm{ABC}}$ be the development cost in the Agency Baseline Commitment
+and $D\_{\mathrm{est}}$ the current estimate of development cost,
+both in dollars.
+The cost criterion holds when the following inequality holds.
+
+$$
+D_{\mathrm{est}} - D_{\mathrm{ABC}} \ge 0.30 \times D_{\mathrm{ABC}}
+\tag{1}
+$$
+
+[NASA 2024a][agency_nasa_nid_7120_148]
+
+The formalisation is the author's.
+The directive's words or more make the boundary itself a trigger,
+so the inequality is not strict.
+The inequality captures the cost criterion alone.
+It leaves out the condition of reauthorisation for a project above 250 million dollars
+and the two judgements of the Associate Administrator,
+which are separate triggers.
+
 Growth below that threshold leads to a replan and not to a new baseline.
 The Government Accountability Office,
 GAO,
 describes the replan in its annual assessment of NASA's major projects.
 "It is driven by changes in program or project cost parameters, such as if development cost growth is 15 percent or more of the estimate in the baseline report or a major milestone is delayed by 6 months or more from the baseline's date."
 [GAO 2026][gao_26_108556].
+The auditor's words such as mark the figure of 15 per cent as an example and not as a rule.
+
+Consider a project whose commitment carries a development cost of 600 million dollars.
+The cost criterion for a new baseline holds from an estimate of 780 million dollars upward.
+An estimate of 720 million dollars is a growth of 20 per cent.
+That growth leaves the commitment in place,
+and it exceeds the growth of 15 per cent that the auditor gives as an example of a reason to replan.
+The figures of the case are the author's illustration.
 
 ### The European Project Management Plan
 
@@ -727,6 +756,61 @@ The handbook adds a fourth technique for a project already under way,
 which is extrapolation from actual costs by means of earned value.
 It states the weakness of the parametric method plainly.
 "The implicit assumption in parametric cost estimating is that the same forces that affected cost in the past will affect cost in the future."
+
+An appendix of the handbook works through the most common nonlinear form of a parametric relation,
+which it calls the power model.
+Let $Y$ be the estimated cost in a unit of currency,
+$X$ the cost driver in its own unit,
+such as a mass in kilograms,
+$A$ a fitted coefficient
+and $B$ a fitted exponent without dimension.
+
+$$
+Y = A X^{B}
+\tag{2}
+$$
+
+[NASA 2015a][agency_nasa_ceh_2015]
+
+The handbook fits the model by least squares on the natural logarithms of both variables,
+since the logarithm of the power model is a straight line with slope $B$.
+Each doubling of the driver multiplies the cost by $2^{B}$.
+In the handbook's example five observations fall by roughly a fifth at each doubling of the driver.
+The fit returns an exponent of about negative 0.3222
+and a coefficient of about 99.98.
+The factor for one doubling is then 0.80,
+and the fitted cost at a driver of 8 is about 51.2 against an observed 51.
+
+The auditor's cost guide applies the same form to repeated production,
+where it calls the relation a learning curve
+[GAO 2020][gao_20_195g].
+There $Y$ is the cost of unit number $X$
+and $A$ is the cost of the first unit.
+The exponent follows from the slope of the curve.
+Let $L$ be that slope,
+the fraction of its cost that a unit retains each time the cumulative quantity doubles.
+The guide writes the exponent in lower case.
+
+$$
+B = \ln L / \ln 2
+\tag{3}
+$$
+
+[GAO 2020][gao_20_195g]
+
+At a slope of 90 per cent the exponent is about negative 0.152.
+If a first unit costs 100 units of a programme's currency,
+the curve gives a second unit at 90,
+a fourth at 81
+and a tenth at about 70.5.
+The guide also describes a cumulative average formulation of the same form,
+in which $Y$ is the average cost of the first $X$ units,
+and it says that some space systems are better modelled that way.
+It confines learning to recurring costs.
+A slope of 80 per cent gives an exponent of about negative 0.322,
+so the handbook's example of the power model traces nearly an 80 per cent learning curve.
+That remark is the author's.
+
 The informative annex of the ECSS cost and schedule standard lists the same three families under the names parametric,
 analogy based
 and bottom-up.
@@ -862,6 +946,45 @@ The handbook numbers its steps from zero.
 - Step 4 conducts an uncertainty analysis.
 - Step 5 calculates and views the results.
 
+The author writes the definition in symbols.
+Let $C$ be the cost at completion in dollars
+and $T$ the completion date,
+both uncertain quantities in the analysis,
+and let $C\_{\mathrm{T}}$ and $T\_{\mathrm{T}}$ be the targeted cost and the targeted date.
+
+$$
+\mathrm{JCL} = \Pr ( C \le C_{\mathrm{T}} \ \mathrm{and} \ T \le T_{\mathrm{T}} )
+\tag{4}
+$$
+
+[NASA 2024a][agency_nasa_nid_7120_148]
+
+Let $\mathrm{CL}\_{\mathrm{cost}}$ be the probability that the cost alone meets its target
+and $\mathrm{CL}\_{\mathrm{sched}}$ the probability that the date alone meets its target.
+The joint event occurs only when both single events occur,
+so the joint probability cannot exceed either of them.
+
+$$
+\mathrm{JCL} \le \min ( \mathrm{CL}_{\mathrm{cost}} , \mathrm{CL}_{\mathrm{sched}} )
+\tag{5}
+$$
+
+The formalisation and the bound are the author's.
+The handbook's appendix on the method gives an example.
+A project's point estimate of 600 million dollars has a cost confidence of 29.7 per cent,
+its planned completion date has a schedule confidence of 31.6 per cent,
+and the joint confidence of meeting both is 19.6 per cent.
+The joint figure lies below the smaller of the two,
+as the bound requires.
+Were cost and schedule independent,
+the joint figure would be their product,
+about 9.4 per cent.
+The handbook's figure is higher,
+which the author reads as a sign that cost and schedule outcomes move together in that simulation.
+Within one analysis,
+a confidence level for cost alone is therefore at least as high as the joint level at the same targets,
+and the note of the budget request quoted below keeps the two apart.
+
 The requirement applies at KDP C to every single-project programme and to every project whose estimated life-cycle cost exceeds 250 million dollars.
 The directive sets two levels.
 Mission directorates plan and budget such projects
@@ -995,12 +1118,12 @@ NASA's glossary prints the two variances as follows.
 
 $$
 \mathrm{CV} = \mathrm{BCWP} - \mathrm{ACWP}
-\tag{1}
+\tag{6}
 $$
 
 $$
 \mathrm{SV} = \mathrm{BCWP} - \mathrm{BCWS}
-\tag{2}
+\tag{7}
 $$
 
 The energy card prints the same pair and also writes each in the newer names,
@@ -1010,8 +1133,25 @@ which the defence report gives in both dollars and hours,
 including the schedule variance,
 which measures the budget of the work that is late and not the number of days.
 A positive value is favourable.
-The card adds percentage forms,
-dividing the cost variance by the earned value and the schedule variance by the planned value.
+The card adds percentage forms.
+Let $\mathrm{CV}\_{\mathrm{pct}}$ and $\mathrm{SV}\_{\mathrm{pct}}$ be the cost and schedule variances as fractions,
+which a report multiplies by one hundred to state in per cent.
+
+$$
+\mathrm{CV}_{\mathrm{pct}} = ( \mathrm{BCWP} - \mathrm{ACWP} ) / \mathrm{BCWP}
+\tag{8}
+$$
+
+$$
+\mathrm{SV}_{\mathrm{pct}} = ( \mathrm{BCWP} - \mathrm{BCWS} ) / \mathrm{BCWS}
+\tag{9}
+$$
+
+[DOE 2019][doe_evms_gold_card_2019]
+
+The cost variance is thus taken against the earned value
+and the schedule variance against the planned value,
+so the two percentages have different denominators.
 
 With $\mathrm{CPI}$ the cost performance index
 and $\mathrm{SPI}$ the schedule performance index,
@@ -1021,12 +1161,12 @@ and the energy card all print the two ratios in the same form.
 
 $$
 \mathrm{CPI} = \mathrm{BCWP} / \mathrm{ACWP}
-\tag{3}
+\tag{10}
 $$
 
 $$
 \mathrm{SPI} = \mathrm{BCWP} / \mathrm{BCWS}
-\tag{4}
+\tag{11}
 $$
 
 The auditor's guide explains the reading.
@@ -1049,7 +1189,7 @@ which is the cumulative budgeted cost for work performed.
 
 $$
 \mathrm{WR} = \mathrm{BAC} - \mathrm{EV}_{\mathrm{cum}}
-\tag{5}
+\tag{12}
 $$
 
 The card then prints four forms of the estimate.
@@ -1061,14 +1201,14 @@ The card labels the first form general.
 
 $$
 \mathrm{EAC} = \mathrm{BAC} / \mathrm{CPI}_{\mathrm{cum}}
-\tag{6}
+\tag{13}
 $$
 
 It labels the second by the index that it uses.
 
 $$
 \mathrm{EAC}_{\mathrm{CPIcum}} = \mathrm{AC}_{\mathrm{cum}} + \mathrm{WR} / \mathrm{CPI}_{\mathrm{cum}}
-\tag{7}
+\tag{14}
 $$
 
 The third it calls composite,
@@ -1076,18 +1216,31 @@ because it divides the work remaining by the product of both indices.
 
 $$
 \mathrm{EAC}_{\mathrm{composite}} = \mathrm{AC}_{\mathrm{cum}} + \mathrm{WR} / ( \mathrm{CPI}_{\mathrm{cum}} \times \mathrm{SPI}_{\mathrm{cum}} )
-\tag{8}
+\tag{15}
 $$
 
 The fourth replaces the cumulative index by the recent one.
 
 $$
 \mathrm{EAC}_{\mathrm{CPI3mo}} = \mathrm{AC}_{\mathrm{cum}} + \mathrm{WR} / \mathrm{CPI}_{\mathrm{3mo}}
-\tag{9}
+\tag{16}
 $$
 
 The card prints an asterisk where the third equation here sets a multiplication sign.
-It defines the recent index as the earned value of the last three periods divided by their actual cost.
+It defines the recent index from the incremental values of the last three periods.
+Let $\mathrm{EV}\_{n}$ and $\mathrm{AC}\_{n}$ be the earned value and the actual cost of period $n$ alone,
+with $n$ the most recent period.
+
+$$
+\mathrm{CPI}_{\mathrm{3mo}} = \frac{ \mathrm{EV}_{n} + \mathrm{EV}_{n-1} + \mathrm{EV}_{n-2} }{ \mathrm{AC}_{n} + \mathrm{AC}_{n-1} + \mathrm{AC}_{n-2} }
+\tag{17}
+$$
+
+[DOE 2019][doe_evms_gold_card_2019]
+
+The index is a ratio of sums and not the mean of three monthly ratios,
+so a month of heavy spending weighs more in it than a quiet month.
+That reading of the formula is the author's.
 The first two forms give the same number whenever both use cumulative values,
 since the actual cost equals the earned value divided by the cost index.
 The card does not say so,
@@ -1101,7 +1254,7 @@ and an efficiency index that the estimator chooses.
 
 $$
 \mathrm{EAC} = \mathrm{ACWP}\ (\mathrm{cumulative}) + ( \mathrm{BAC} - \mathrm{BCWP}\ (\mathrm{cumulative}) ) / \mathrm{efficiency\ index}
-\tag{10}
+\tag{18}
 $$
 
 The guide says that the index may be the cost index,
@@ -1117,7 +1270,7 @@ the card defines the estimate at completion as the cost to date plus a fresh est
 
 $$
 \mathrm{EAC} = \mathrm{ACWP} + \mathrm{ETC}
-\tag{11}
+\tag{19}
 $$
 
 This is the form that a manager's own bottom-up forecast takes.
@@ -1130,7 +1283,7 @@ the card and the glossary of the defence implementation guide print the final di
 
 $$
 \mathrm{VAC} = \mathrm{BAC} - \mathrm{EAC}
-\tag{12}
+\tag{20}
 $$
 
 A negative value forecasts an overrun.
@@ -1145,7 +1298,7 @@ The energy card prints the form that takes the estimate at completion as the goa
 
 $$
 \mathrm{TCPI}_{\mathrm{EAC}} = \mathrm{WR} / ( \mathrm{EAC} - \mathrm{AC}_{\mathrm{cum}} )
-\tag{13}
+\tag{21}
 $$
 
 The auditor's guide prints the same relation in the older names,
@@ -1154,7 +1307,7 @@ which a footnote defines as the budget at completion less the budgeted cost for 
 
 $$
 \mathrm{TCPI} = \mathrm{BCWR} / ( \mathrm{EAC} - \mathrm{ACWP} )
-\tag{14}
+\tag{22}
 $$
 
 The guide credits its table of indices to the Department of Defense and to the Project Management Institute.
@@ -1166,18 +1319,32 @@ with $\mathrm{BCWP}\_{\mathrm{cum}}$ and $\mathrm{ACWP}\_{\mathrm{cum}}$ the cum
 
 $$
 \mathrm{TCPI}_{\mathrm{BAC}} = ( \mathrm{BAC} - \mathrm{BCWP}_{\mathrm{cum}} ) / ( \mathrm{BAC} - \mathrm{ACWP}_{\mathrm{cum}} )
-\tag{15}
+\tag{23}
 $$
 
 $$
 \mathrm{TCPI}_{\mathrm{EAC}} = ( \mathrm{BAC} - \mathrm{BCWP}_{\mathrm{cum}} ) / ( \mathrm{EAC} - \mathrm{ACWP}_{\mathrm{cum}} )
-\tag{16}
+\tag{24}
 $$
 
 Neither the energy card nor the auditor's guide prints the form against the budget,
 although the guide names it in a later table.
 The auditor's guide gives the index its use.
 "A rule of thumb is that if the TCPI is more than 5 percentage points higher than the CPI, the EAC is too optimistic."
+The author writes the rule as a test,
+with $\mathrm{TCPI}$ the to-complete index against the estimate at completion
+and $\mathrm{CPI}$ the cumulative cost index,
+and reads a percentage point as one hundredth of the index.
+
+$$
+\mathrm{TCPI} - \mathrm{CPI} > 0.05
+\tag{25}
+$$
+
+[GAO 2020][gao_20_195g]
+
+When the test holds,
+the guide's rule judges the estimate at completion too optimistic.
 
 ### A Worked Example
 
@@ -1188,6 +1355,8 @@ and it cost 450 units.
 
 The cost variance is negative 90 units,
 and the schedule variance is negative 40 units.
+As fractions of their own denominators they are negative 25 per cent of the earned value
+and negative 10 per cent of the planned value.
 The programme has overspent on the work it did,
 and it has done less work than it planned.
 The cost performance index is 0.80
@@ -1205,8 +1374,10 @@ Against the general estimate the variance at completion is negative 250 units.
 The to-complete index against the budget is about 1.16.
 To finish within the original 1,000 units the programme would have to earn 116 hundredths of a unit for every unit it spends from now on,
 after earning 80 hundredths so far.
-The gap is far wider than the five percentage points of the rule of thumb.
+The gap from the cost index is 36 hundredths,
+far wider than the 5 hundredths of the test.
 By the reasoning of that rule,
+with the budget standing in for the estimate,
 a forecast that the programme will finish on its budget would be too optimistic.
 The to-complete index against the general estimate is 0.80,
 which equals the cost index,
@@ -1299,11 +1470,25 @@ and $S\_{0}$ and $M\_{0}$ the values of those indices at the reference condition
 
 $$
 P = P_{0} \times ( a + b \times S / S_{0} + c \times M / M_{0} )
-\tag{17}
+\tag{26}
 $$
 
 The standard explains that the indices generally reflect the prices of raw materials and the pay of the labour categories that the project uses.
 The standard requires suppliers to express cost information in the economic conditions that the customer specifies.
+
+A worked case shows the role of the fixed weight.
+Take a basis amount of 1,000 units,
+weights $a$,
+$b$
+and $c$ of 0.15,
+0.55
+and 0.30,
+an index $S$ that has risen by 6 per cent
+and an index $M$ that has risen by 10 per cent since the reference conditions.
+The revised amount is 1,063 units.
+Only 85 per cent of the price moves with the indices,
+because the weight $a$ multiplies no index.
+The weights and indices of the case are the author's illustration.
 
 ## Risk
 
@@ -1797,6 +1982,21 @@ and advance.
 For fiscal year 2025 the statement shows gross costs of 25,599 million dollars,
 earned revenue of 1,900 million
 and a net cost of 23,699 million.
+The author writes the measure in symbols,
+with $\mathrm{NC}$ the net cost of operations,
+$\mathrm{GC}$ the gross costs
+and $\mathrm{ER}$ the earned revenue,
+all in dollars for the reporting period.
+
+$$
+\mathrm{NC} = \mathrm{GC} - \mathrm{ER}
+\tag{27}
+$$
+
+[NASA 2026b][agency_nasa_afr_2025]
+
+The figures for fiscal year 2025 satisfy it,
+since 25,599 million less 1,900 million is 23,699 million dollars.
 The Circular requires the net cost of operations as a whole and by major programmes as the entity defines them.
 NASA's chosen level is the theme.
 The statement therefore gives no cost for any single mission,
@@ -1820,6 +2020,23 @@ The first two blocks must balance.
 NASA's statement for fiscal year 2025 shows total budgetary resources of 41,460 million dollars,
 new obligations and upward adjustments of 28,773 million
 and net agency outlays of 24,576 million.
+The author writes the rule of balance with $\mathrm{TBR}$ the total budgetary resources,
+$\mathrm{OBL}$ the new obligations and upward adjustments
+and $\mathrm{UNOB}$ the unobligated balance at the end of the year,
+all in dollars.
+
+$$
+\mathrm{TBR} = \mathrm{OBL} + \mathrm{UNOB}
+\tag{28}
+$$
+
+[OMB 2026][omb_a136_2026]
+[NASA 2026b][agency_nasa_afr_2025]
+
+NASA's statement prints an unobligated balance of 12,687 million dollars at the end of the year,
+and 28,773 million plus 12,687 million is 41,460 million,
+as the rule requires.
+Net outlays do not enter the identity.
 The qualification is this.
 The statement sets resources against their use.
 It has no column headed budget beside a column headed actual,
@@ -1872,6 +2089,9 @@ the request prints a base year of 2023 with an estimate of 1,228.6 million dolla
 a current estimate of 1,208.3 million for 2026,
 a change of 1.6 per cent downward,
 and a launch readiness date of June 2028 in both columns.
+A summary table later in the same request prints the same two estimates
+with a base year of 2022 and a change of 1.7 per cent downward.
+The author did not resolve the difference of base year.
 A third table breaks the same two estimates down by element.
 The author observes that its headings resemble the second level of the work breakdown structure.
 
@@ -1983,6 +2203,22 @@ The Convention sets the consequence of an overrun.
 The rule is a right of withdrawal.
 It does not stop the programme,
 and revisions for changes in price level follow a separate procedure.
+The author writes the condition with $O\_{\mathrm{cum}}$ the cumulative cost overrun
+and $E\_{\mathrm{env}}$ the relevant financial envelope,
+both in euro.
+
+$$
+O_{\mathrm{cum}} > 0.20 \times E_{\mathrm{env}}
+\tag{29}
+$$
+
+[ESA 2025][esa_convention_sp_1344]
+
+The inequality is strict,
+where NASA's cost criterion for a new baseline includes its boundary.
+For an envelope of 500 million euro an overrun of exactly 100 million euro gives no right of withdrawal,
+and any larger overrun does.
+The comparison of the two boundaries is the author's.
 The only public account that the author found of how cost at completion reaches the member states is a status report on the mandatory scientific programme for the year 2005
 [ESA 2005][esa_dsci_status_2005].
 That report states its schedule performance against the launch date held when the programme committee approved each project,
@@ -2005,6 +2241,32 @@ and system-specific military construction,
 divided by the number of fully configured end items that the programme is to produce.
 The procurement unit cost is the total of all funds programmed to be available for obligation for procurement,
 divided by the number of fully configured end items that the programme is to procure.
+The author writes the two definitions in symbols.
+Let $U\_{\mathrm{acq}}$ be the programme acquisition unit cost,
+$C\_{\mathrm{dev}}$,
+$C\_{\mathrm{proc}}$
+and $C\_{\mathrm{con}}$ the total costs of development,
+procurement
+and system-specific military construction,
+and $N\_{\mathrm{prod}}$ the number of fully configured end items that the programme is to produce.
+Let $U\_{\mathrm{proc}}$ be the procurement unit cost,
+$F\_{\mathrm{proc}}$ the funds programmed to be available for obligation for procurement
+and $N\_{\mathrm{proc}}$ the number of fully configured end items that the programme is to procure.
+Costs and funds are in dollars,
+and each unit cost is in dollars per end item.
+
+$$
+\begin{aligned}
+U_{\mathrm{acq}} &= ( C_{\mathrm{dev}} + C_{\mathrm{proc}} + C_{\mathrm{con}} ) / N_{\mathrm{prod}} \\
+U_{\mathrm{proc}} &= F_{\mathrm{proc}} / N_{\mathrm{proc}}
+\end{aligned}
+\tag{30}
+$$
+
+[United States Code 2026a][usc_10_4351]
+
+The first denominator counts the end items that the programme is to produce
+and the second counts those that it is to procure.
 The statute's own term is procurement unit cost,
 without the word average that departmental usage adds.
 
@@ -2037,6 +2299,45 @@ Growth of at least 25 per cent over the current estimate,
 or at least 50 per cent over the original,
 is critical.
 The statute states the percentages in constant base year dollars.
+The author writes the thresholds as inequalities.
+Let $U$ be the current estimate of either unit cost,
+$U\_{\mathrm{cur}}$ the same unit cost in the current baseline estimate
+and $U\_{\mathrm{orig}}$ the same unit cost in the original baseline estimate,
+all in constant base year dollars per end item.
+Growth is significant when either line of the first pair holds.
+
+$$
+\begin{aligned}
+U / U_{\mathrm{cur}} - 1 &\ge 0.15 \\
+U / U_{\mathrm{orig}} - 1 &\ge 0.30
+\end{aligned}
+\tag{31}
+$$
+
+Growth is critical when either line of the second pair holds.
+
+$$
+\begin{aligned}
+U / U_{\mathrm{cur}} - 1 &\ge 0.25 \\
+U / U_{\mathrm{orig}} - 1 &\ge 0.50
+\end{aligned}
+\tag{32}
+$$
+
+[United States Code 2026b][usc_10_4371]
+
+Consider a unit cost of 50 million dollars in the original baseline,
+60 million in the current baseline
+and a current estimate of 70 million,
+all in constant dollars of the base year.
+The growth is about 16.7 per cent over the current baseline
+and 40 per cent over the original.
+Both figures cross the significant threshold of their line,
+and neither reaches the critical threshold.
+The test uses the unit cost and not the total.
+A programme that buys fewer items for the same total therefore raises its unit cost,
+and it can cross a threshold without spending more.
+The figures of the case and that consequence are the author's.
 After a critical breach the statute presumes termination unless the Secretary certifies the programme to Congress.
 
 ## Cost per Mission and Cost per Launch
@@ -2179,9 +2480,33 @@ CODM stands for chief operating decision maker.
 
 Revenue on long contracts follows the cost.
 "Over-time revenue recognition is generally based on an input measure of progress based on costs incurred compared to estimated total costs at completion."
-The measure resembles the percentage complete of earned value management,
+The energy card defines the percentage complete of earned value management,
+written here as a fraction $\mathrm{PC}$.
+
+$$
+\mathrm{PC} = \mathrm{EV}_{\mathrm{cum}} / \mathrm{BAC}
+\tag{33}
+$$
+
+[DOE 2019][doe_evms_gold_card_2019]
+
+The author writes the company's measure of progress in the same notation,
+with $\mathrm{PC}\_{\mathrm{cost}}$ the fraction of progress,
+$\mathrm{AC}\_{\mathrm{cum}}$ the costs incurred
+and $\mathrm{EAC}$ the estimated total costs at completion.
+
+$$
+\mathrm{PC}_{\mathrm{cost}} = \mathrm{AC}_{\mathrm{cum}} / \mathrm{EAC}
+\tag{34}
+$$
+
+The company's measure resembles the percentage complete of earned value management,
 with the difference that it recognises revenue and does not price work at its budget.
-That comparison is the author's.
+The two fractions agree whenever the estimate at completion takes the general form of the energy card,
+since that estimate equals the budget multiplied by the actual cost and divided by the earned value.
+In the worked example of earned value both fractions are 0.36.
+They part when the estimate rests on a fresh estimate to complete.
+The comparison and the algebra are the author's.
 
 The report defines backlog twice.
 The management discussion defines it as future revenue.
@@ -2625,6 +2950,9 @@ A reader who relies on a particular clause should check the current issue.
 The threshold above which a defence contractor's earned value system needs a formal determination of compliance is 50 million dollars in the regulation as displayed in November 2026
 and 100 million dollars in the department's guide of 2019.
 The author did not resolve the difference.
+NASA's budget request gives NEO Surveyor two base years,
+2023 in its project table and 2022 in its summary table,
+with changes of 1.6 and 1.7 per cent on the same two estimates.
 
 **Inferences.**
 The following are inferences,
@@ -2636,6 +2964,8 @@ and the text names each as one where it appears.
 - That the ECSS work package description carries no cost field.
 - That the ECSS traffic light thresholds are an illustration.
 - That the first two forms of the estimate at completion on the energy card are algebraically equal.
+- That cost and schedule outcomes move together in the cost handbook's example of a joint confidence level.
+- That the company's measure of progress equals the percentage complete of earned value under the general estimate at completion.
 - That the European estimate at completion treats physical progress as a judgement,
   and that payment by milestone is a coarse measure of earned value.
 - That a minimum NASA risk record holds the fields listed.
@@ -2658,7 +2988,16 @@ the set of financial records,
 the five points that a definition of cost per mission must settle
 and the three remarks on a simulated currency are the author's.
 The worked example of earned value is the author's,
-and the author recomputed its figures independently of the text.
+and so are the worked cases of rebaselining,
+the learning curve,
+price variation,
+withdrawal
+and unit cost growth.
+The figures of the power model and of the joint confidence level come from the cost handbook's own examples.
+The author recomputed every worked figure independently of the text.
+The equations that the Equations section marks as bespoke formalise rules and definitions that their sources state in words,
+or in one case derive a bound from such a definition,
+and those formalisations are the author's.
 The author offers all of these as a reading of the documents,
 open to disagreement on the evidence.
 None of them is a requirement of any standard.
@@ -2734,34 +3073,97 @@ whatever its size and whatever its currency.
 
 <!-- Equations generated by _lib/equations.py from _sources/equations/. Edit the data file and regenerate. Do not edit this section by hand. -->
 
-This section collects the 17 display equations of the article in the order they appear,
+This section collects the 34 display equations of the article in the order they appear,
 each under its number and reproduced exactly as it stands in the text.
 A title in bold names an established result,
 and a title in italics beginning with the word Bespoke names a construction made for this analysis.
-Of the 17, 17 are established and 0 are bespoke.
-The earned value equations take every quantity in one unit of account, money or hours, at one status date, and their subscripts restore what the sources print. The price variation equation takes dimensionless weights and indices.
+Of the 34, 23 are established and 11 are bespoke.
+The earned value equations take every quantity in one unit of account, money or hours, at one status date, and their subscripts restore what the sources print. The price variation equation takes dimensionless weights and indices. The growth thresholds and confidence levels are dimensionless fractions, and the unit cost thresholds take every unit cost in constant base year dollars. The letters Y, A, X and B serve both the power model and the learning curve, and the capital B and C of those equations and of the confidence level are distinct from the lower-case weights b and c of the price variation equation.
 
-**Equation 1, Cost Variance.**
+*Equation 1, Bespoke Cost Criterion for a New Baseline.*
+The directive's cost trigger for rebaselining written as an inclusive inequality, leaving out its other triggers and the condition of reauthorisation.
+[NASA 2024a][agency_nasa_nid_7120_148]
+
+$$
+D_{\mathrm{est}} - D_{\mathrm{ABC}} \ge 0.30 \times D_{\mathrm{ABC}}
+\tag{1}
+$$
+
+**Equation 2, Power Model of a Cost Estimating Relationship.**
+Cost as a coefficient times a cost driver raised to a fitted exponent, the form the auditor's guide also uses for the learning curve.
+[NASA 2015a][agency_nasa_ceh_2015]
+[GAO 2020][gao_20_195g]
+
+$$
+Y = A X^{B}
+\tag{2}
+$$
+
+**Equation 3, Learning Curve Exponent From Its Slope.**
+The exponent of the learning curve from the fraction of cost a unit retains at each doubling of quantity.
+[GAO 2020][gao_20_195g]
+
+$$
+B = \ln L / \ln 2
+\tag{3}
+$$
+
+*Equation 4, Bespoke Joint Cost and Schedule Confidence Level.*
+The directive's definition written as a joint probability, treating cost at completion and completion date as uncertain quantities of one analysis.
+[NASA 2024a][agency_nasa_nid_7120_148]
+
+$$
+\mathrm{JCL} = \Pr ( C \le C_{\mathrm{T}} \ \mathrm{and} \ T \le T_{\mathrm{T}} )
+\tag{4}
+$$
+
+*Equation 5, Bespoke Bound on the Joint Confidence Level.*
+The joint probability cannot exceed either single probability, assuming all three come from one analysis at the same targets.
+
+$$
+\mathrm{JCL} \le \min ( \mathrm{CL}_{\mathrm{cost}} , \mathrm{CL}_{\mathrm{sched}} )
+\tag{5}
+$$
+
+**Equation 6, Cost Variance.**
 The budget of the work done less what that work cost, so that a negative value is an overspend.
 [NASA 2021b][agency_nasa_evm_handbook_2021]
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{CV} = \mathrm{BCWP} - \mathrm{ACWP}
-\tag{1}
+\tag{6}
 $$
 
-**Equation 2, Schedule Variance.**
+**Equation 7, Schedule Variance.**
 The budget of the work done less the budget of the work planned to date, in units of money and not of time.
 [NASA 2021b][agency_nasa_evm_handbook_2021]
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{SV} = \mathrm{BCWP} - \mathrm{BCWS}
-\tag{2}
+\tag{7}
 $$
 
-**Equation 3, Cost Performance Index.**
+**Equation 8, Cost Variance as a Fraction.**
+The cost variance divided by the earned value.
+[DOE 2019][doe_evms_gold_card_2019]
+
+$$
+\mathrm{CV}_{\mathrm{pct}} = ( \mathrm{BCWP} - \mathrm{ACWP} ) / \mathrm{BCWP}
+\tag{8}
+$$
+
+**Equation 9, Schedule Variance as a Fraction.**
+The schedule variance divided by the planned value.
+[DOE 2019][doe_evms_gold_card_2019]
+
+$$
+\mathrm{SV}_{\mathrm{pct}} = ( \mathrm{BCWP} - \mathrm{BCWS} ) / \mathrm{BCWS}
+\tag{9}
+$$
+
+**Equation 10, Cost Performance Index.**
 The budget of the work done divided by its actual cost, favourable above one.
 [NASA 2021b][agency_nasa_evm_handbook_2021]
 [GAO 2020][gao_20_195g]
@@ -2769,10 +3171,10 @@ The budget of the work done divided by its actual cost, favourable above one.
 
 $$
 \mathrm{CPI} = \mathrm{BCWP} / \mathrm{ACWP}
-\tag{3}
+\tag{10}
 $$
 
-**Equation 4, Schedule Performance Index.**
+**Equation 11, Schedule Performance Index.**
 The budget of the work done divided by the budget of the work planned to date, favourable above one.
 [NASA 2021b][agency_nasa_evm_handbook_2021]
 [GAO 2020][gao_20_195g]
@@ -2780,131 +3182,247 @@ The budget of the work done divided by the budget of the work planned to date, f
 
 $$
 \mathrm{SPI} = \mathrm{BCWP} / \mathrm{BCWS}
-\tag{4}
+\tag{11}
 $$
 
-**Equation 5, Work Remaining.**
+**Equation 12, Work Remaining.**
 The budget at completion less the cumulative earned value.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{WR} = \mathrm{BAC} - \mathrm{EV}_{\mathrm{cum}}
-\tag{5}
+\tag{12}
 $$
 
-**Equation 6, Estimate at Completion, General Form.**
+**Equation 13, Estimate at Completion, General Form.**
 The budget at completion divided by the cumulative cost performance index.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{EAC} = \mathrm{BAC} / \mathrm{CPI}_{\mathrm{cum}}
-\tag{6}
+\tag{13}
 $$
 
-**Equation 7, Estimate at Completion by the Cumulative Cost Index.**
+**Equation 14, Estimate at Completion by the Cumulative Cost Index.**
 The actual cost to date plus the work remaining at the cumulative cost efficiency.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{EAC}_{\mathrm{CPIcum}} = \mathrm{AC}_{\mathrm{cum}} + \mathrm{WR} / \mathrm{CPI}_{\mathrm{cum}}
-\tag{7}
+\tag{14}
 $$
 
-**Equation 8, Estimate at Completion, Composite Form.**
+**Equation 15, Estimate at Completion, Composite Form.**
 The actual cost to date plus the work remaining at the product of the cumulative cost and schedule indices.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{EAC}_{\mathrm{composite}} = \mathrm{AC}_{\mathrm{cum}} + \mathrm{WR} / ( \mathrm{CPI}_{\mathrm{cum}} \times \mathrm{SPI}_{\mathrm{cum}} )
-\tag{8}
+\tag{15}
 $$
 
-**Equation 9, Estimate at Completion by the Three-Month Cost Index.**
+**Equation 16, Estimate at Completion by the Three-Month Cost Index.**
 The actual cost to date plus the work remaining at the cost efficiency of the three most recent periods.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{EAC}_{\mathrm{CPI3mo}} = \mathrm{AC}_{\mathrm{cum}} + \mathrm{WR} / \mathrm{CPI}_{\mathrm{3mo}}
-\tag{9}
+\tag{16}
 $$
 
-**Equation 10, Estimate at Completion With a Chosen Efficiency Index.**
+**Equation 17, Three-Month Cost Performance Index.**
+The earned value of the three most recent periods divided by their actual cost, a ratio of sums.
+[DOE 2019][doe_evms_gold_card_2019]
+
+$$
+\mathrm{CPI}_{\mathrm{3mo}} = \frac{ \mathrm{EV}_{n} + \mathrm{EV}_{n-1} + \mathrm{EV}_{n-2} }{ \mathrm{AC}_{n} + \mathrm{AC}_{n-1} + \mathrm{AC}_{n-2} }
+\tag{17}
+$$
+
+**Equation 18, Estimate at Completion With a Chosen Efficiency Index.**
 The general form of the auditor's guide, in which the estimator chooses the index that divides the remaining budgeted work.
 [GAO 2020][gao_20_195g]
 
 $$
 \mathrm{EAC} = \mathrm{ACWP}\ (\mathrm{cumulative}) + ( \mathrm{BAC} - \mathrm{BCWP}\ (\mathrm{cumulative}) ) / \mathrm{efficiency\ index}
-\tag{10}
+\tag{18}
 $$
 
-**Equation 11, Estimate at Completion From an Estimate to Complete.**
+**Equation 19, Estimate at Completion From an Estimate to Complete.**
 The actual cost to date plus a fresh estimate of the cost of the remaining work.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{EAC} = \mathrm{ACWP} + \mathrm{ETC}
-\tag{11}
+\tag{19}
 $$
 
-**Equation 12, Variance at Completion.**
+**Equation 20, Variance at Completion.**
 The budget at completion less the estimate at completion, so that a negative value forecasts an overrun.
 [DOE 2019][doe_evms_gold_card_2019]
 [DoD 2019a][mil_evmig_2019]
 
 $$
 \mathrm{VAC} = \mathrm{BAC} - \mathrm{EAC}
-\tag{12}
+\tag{20}
 $$
 
-**Equation 13, To-Complete Performance Index Against the Estimate, Energy Card Form.**
+**Equation 21, To-Complete Performance Index Against the Estimate, Energy Card Form.**
 The work remaining divided by the money remaining under the estimate at completion.
 [DOE 2019][doe_evms_gold_card_2019]
 
 $$
 \mathrm{TCPI}_{\mathrm{EAC}} = \mathrm{WR} / ( \mathrm{EAC} - \mathrm{AC}_{\mathrm{cum}} )
-\tag{13}
+\tag{21}
 $$
 
-**Equation 14, To-Complete Performance Index, Auditor's Form.**
+**Equation 22, To-Complete Performance Index, Auditor's Form.**
 The budgeted cost of work remaining divided by the estimate at completion less the actual cost.
 [GAO 2020][gao_20_195g]
 
 $$
 \mathrm{TCPI} = \mathrm{BCWR} / ( \mathrm{EAC} - \mathrm{ACWP} )
-\tag{14}
+\tag{22}
 $$
 
-**Equation 15, To-Complete Performance Index Against the Budget.**
+**Equation 23, To-Complete Performance Index Against the Budget.**
 The cost efficiency needed on the remaining work to finish at the budget at completion.
 [NASA 2021b][agency_nasa_evm_handbook_2021]
 
 $$
 \mathrm{TCPI}_{\mathrm{BAC}} = ( \mathrm{BAC} - \mathrm{BCWP}_{\mathrm{cum}} ) / ( \mathrm{BAC} - \mathrm{ACWP}_{\mathrm{cum}} )
-\tag{15}
+\tag{23}
 $$
 
-**Equation 16, To-Complete Performance Index Against the Estimate, NASA Form.**
+**Equation 24, To-Complete Performance Index Against the Estimate, NASA Form.**
 The cost efficiency needed on the remaining work to finish at the estimate at completion.
 [NASA 2021b][agency_nasa_evm_handbook_2021]
 
 $$
 \mathrm{TCPI}_{\mathrm{EAC}} = ( \mathrm{BAC} - \mathrm{BCWP}_{\mathrm{cum}} ) / ( \mathrm{EAC} - \mathrm{ACWP}_{\mathrm{cum}} )
-\tag{16}
+\tag{24}
 $$
 
-**Equation 17, Price Variation Formula.**
+*Equation 25, Bespoke Optimism Test on the Estimate at Completion.*
+The auditor's rule of thumb written as a strict inequality, reading a percentage point as one hundredth of the index.
+[GAO 2020][gao_20_195g]
+
+$$
+\mathrm{TCPI} - \mathrm{CPI} > 0.05
+\tag{25}
+$$
+
+**Equation 26, Price Variation Formula.**
 A basis amount restated from reference to current economic conditions by weighted agreed indices.
 [ECSS 2008a][ecss_m_st_60c]
 
 $$
 P = P_{0} \times ( a + b \times S / S_{0} + c \times M / M_{0} )
-\tag{17}
+\tag{26}
+$$
+
+*Equation 27, Bespoke Net Cost of Operations.*
+The financial report's description of net cost written as a difference for one reporting period.
+[NASA 2026b][agency_nasa_afr_2025]
+
+$$
+\mathrm{NC} = \mathrm{GC} - \mathrm{ER}
+\tag{27}
+$$
+
+*Equation 28, Bespoke Balance of Budgetary Resources.*
+The Circular's rule that the status of resources equals the resources available, with the status split into its two lines.
+[OMB 2026][omb_a136_2026]
+[NASA 2026b][agency_nasa_afr_2025]
+
+$$
+\mathrm{TBR} = \mathrm{OBL} + \mathrm{UNOB}
+\tag{28}
+$$
+
+*Equation 29, Bespoke Condition for a Right of Withdrawal.*
+The Convention's overrun condition written as a strict inequality against the relevant envelope.
+[ESA 2025][esa_convention_sp_1344]
+
+$$
+O_{\mathrm{cum}} > 0.20 \times E_{\mathrm{env}}
+\tag{29}
+$$
+
+*Equation 30, Bespoke Statutory Unit Costs.*
+The two statutory definitions of unit cost written as quotients, with costs and counts as the statute names them.
+[United States Code 2026a][usc_10_4351]
+
+$$
+\begin{aligned}
+U_{\mathrm{acq}} &= ( C_{\mathrm{dev}} + C_{\mathrm{proc}} + C_{\mathrm{con}} ) / N_{\mathrm{prod}} \\
+U_{\mathrm{proc}} &= F_{\mathrm{proc}} / N_{\mathrm{proc}}
+\end{aligned}
+\tag{30}
+$$
+
+*Equation 31, Bespoke Significant Unit Cost Growth.*
+Either inequality marks significant growth, with every unit cost in constant base year dollars.
+[United States Code 2026b][usc_10_4371]
+
+$$
+\begin{aligned}
+U / U_{\mathrm{cur}} - 1 &\ge 0.15 \\
+U / U_{\mathrm{orig}} - 1 &\ge 0.30
+\end{aligned}
+\tag{31}
+$$
+
+*Equation 32, Bespoke Critical Unit Cost Growth.*
+Either inequality marks critical growth, with every unit cost in constant base year dollars.
+[United States Code 2026b][usc_10_4371]
+
+$$
+\begin{aligned}
+U / U_{\mathrm{cur}} - 1 &\ge 0.25 \\
+U / U_{\mathrm{orig}} - 1 &\ge 0.50
+\end{aligned}
+\tag{32}
+$$
+
+**Equation 33, Percentage Complete.**
+The cumulative earned value divided by the budget at completion, written as a fraction.
+[DOE 2019][doe_evms_gold_card_2019]
+
+$$
+\mathrm{PC} = \mathrm{EV}_{\mathrm{cum}} / \mathrm{BAC}
+\tag{33}
+$$
+
+*Equation 34, Bespoke Cost-to-Cost Measure of Progress.*
+The company's input measure of progress written as costs incurred over estimated total costs at completion.
+[Rocket Lab 2026][rocketlab_10k_fy2025]
+
+$$
+\mathrm{PC}_{\mathrm{cost}} = \mathrm{AC}_{\mathrm{cum}} / \mathrm{EAC}
+\tag{34}
 $$
 
 ### Notation
 
 - $\mathrm{CV}$, the cost variance
 - $\mathrm{SV}$, the schedule variance
+- $D_{\mathrm{ABC}}$, the development cost in the Agency Baseline Commitment
+- $D_{\mathrm{est}}$, the current estimate of development cost
+- $Y$, the estimated cost, or in the learning curve the cost of unit number X
+- $X$, the cost driver, or in the learning curve the unit number
+- $A$, a fitted coefficient, or in the learning curve the cost of the first unit
+- $B$, the fitted exponent of the power model or the learning curve
+- $L$, the slope of the learning curve, the fraction of cost a unit retains at each doubling of quantity
+- $\mathrm{JCL}$, the joint cost and schedule confidence level
+- $C$, the cost at completion, an uncertain quantity
+- $T$, the completion date, an uncertain quantity
+- $C_{\mathrm{T}}$, the targeted cost
+- $T_{\mathrm{T}}$, the targeted date
+- $\mathrm{CL}_{\mathrm{cost}}$, the probability that the cost alone meets its target
+- $\mathrm{CL}_{\mathrm{sched}}$, the probability that the date alone meets its target
+- $\mathrm{CV}_{\mathrm{pct}}$, the cost variance as a fraction of the earned value
+- $\mathrm{SV}_{\mathrm{pct}}$, the schedule variance as a fraction of the planned value
 - $\mathrm{BCWP}$, the budgeted cost for work performed, also called the earned value
 - $\mathrm{ACWP}$, the actual cost of work performed, also called the actual cost
 - $\mathrm{BCWS}$, the budgeted cost for work scheduled, also called the planned value
@@ -2921,6 +3439,8 @@ $$
 - $\mathrm{EAC}_{\mathrm{CPIcum}}$, the estimate at completion by the cumulative cost index
 - $\mathrm{EAC}_{\mathrm{composite}}$, the estimate at completion by the product of both indices
 - $\mathrm{EAC}_{\mathrm{CPI3mo}}$, the estimate at completion by the three-month cost index
+- $\mathrm{EV}_{n}$, the earned value of period n alone, with n the most recent period
+- $\mathrm{AC}_{n}$, the actual cost of period n alone
 - $\mathrm{ETC}$, the estimate to complete
 - $\mathrm{VAC}$, the variance at completion
 - $\mathrm{TCPI}_{\mathrm{EAC}}$, the to-complete performance index against the estimate at completion
@@ -2938,6 +3458,27 @@ $$
 - $M$, a second agreed index at current economic conditions
 - $S_{0}$, the value of $S$ at the reference economic conditions
 - $M_{0}$, the value of $M$ at the reference economic conditions
+- $\mathrm{NC}$, the net cost of operations
+- $\mathrm{GC}$, the gross costs
+- $\mathrm{ER}$, the earned revenue
+- $\mathrm{TBR}$, the total budgetary resources
+- $\mathrm{OBL}$, the new obligations and upward adjustments
+- $\mathrm{UNOB}$, the unobligated balance at the end of the year
+- $O_{\mathrm{cum}}$, the cumulative cost overrun
+- $E_{\mathrm{env}}$, the relevant financial envelope
+- $U_{\mathrm{acq}}$, the programme acquisition unit cost
+- $C_{\mathrm{dev}}$, the total cost of development
+- $C_{\mathrm{proc}}$, the total cost of procurement
+- $C_{\mathrm{con}}$, the total cost of system-specific military construction
+- $N_{\mathrm{prod}}$, the number of fully configured end items to be produced
+- $U_{\mathrm{proc}}$, the procurement unit cost
+- $F_{\mathrm{proc}}$, the funds programmed to be available for obligation for procurement
+- $N_{\mathrm{proc}}$, the number of fully configured end items to be procured
+- $U$, the current estimate of either unit cost
+- $U_{\mathrm{cur}}$, the same unit cost in the current baseline estimate
+- $U_{\mathrm{orig}}$, the same unit cost in the original baseline estimate
+- $\mathrm{PC}$, the percentage complete as a fraction
+- $\mathrm{PC}_{\mathrm{cost}}$, the cost-to-cost measure of progress as a fraction
 
 ## References
 

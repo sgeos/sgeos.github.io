@@ -1,9 +1,49 @@
 # Equation classification for A394. Read by `python3 _lib/equations.py`.
 
-caution = "The earned value equations take every quantity in one unit of account, money or hours, at one status date, and their subscripts restore what the sources print. The price variation equation takes dimensionless weights and indices."
+caution = "The earned value equations take every quantity in one unit of account, money or hours, at one status date, and their subscripts restore what the sources print. The price variation equation takes dimensionless weights and indices. The growth thresholds and confidence levels are dimensionless fractions, and the unit cost thresholds take every unit cost in constant base year dollars. The letters Y, A, X and B serve both the power model and the learning curve, and the capital B and C of those equations and of the confidence level are distinct from the lower-case weights b and c of the price variation equation."
 
 [[equation]]
 tag = 1
+class = "bespoke"
+title = "Bespoke Cost Criterion for a New Baseline"
+gloss = "The directive's cost trigger for rebaselining written as an inclusive inequality, leaving out its other triggers and the condition of reauthorisation."
+cite = ["agency_nasa_nid_7120_148"]
+digest = "d19d94a1c0dcefec"
+
+[[equation]]
+tag = 2
+class = "standard"
+title = "Power Model of a Cost Estimating Relationship"
+gloss = "Cost as a coefficient times a cost driver raised to a fitted exponent, the form the auditor's guide also uses for the learning curve."
+cite = ["agency_nasa_ceh_2015", "gao_20_195g"]
+digest = "aa7c34a9884ad949"
+
+[[equation]]
+tag = 3
+class = "standard"
+title = "Learning Curve Exponent From Its Slope"
+gloss = "The exponent of the learning curve from the fraction of cost a unit retains at each doubling of quantity."
+cite = ["gao_20_195g"]
+digest = "c9a636a7417445c4"
+
+[[equation]]
+tag = 4
+class = "bespoke"
+title = "Bespoke Joint Cost and Schedule Confidence Level"
+gloss = "The directive's definition written as a joint probability, treating cost at completion and completion date as uncertain quantities of one analysis."
+cite = ["agency_nasa_nid_7120_148"]
+digest = "cf19f2c1ffe253fa"
+
+[[equation]]
+tag = 5
+class = "bespoke"
+title = "Bespoke Bound on the Joint Confidence Level"
+gloss = "The joint probability cannot exceed either single probability, assuming all three come from one analysis at the same targets."
+cite = []
+digest = "9f2392c4ff451b63"
+
+[[equation]]
+tag = 6
 class = "standard"
 title = "Cost Variance"
 gloss = "The budget of the work done less what that work cost, so that a negative value is an overspend."
@@ -11,7 +51,7 @@ cite = ["agency_nasa_evm_handbook_2021", "doe_evms_gold_card_2019"]
 digest = "c35a5ee259bbd034"
 
 [[equation]]
-tag = 2
+tag = 7
 class = "standard"
 title = "Schedule Variance"
 gloss = "The budget of the work done less the budget of the work planned to date, in units of money and not of time."
@@ -19,7 +59,23 @@ cite = ["agency_nasa_evm_handbook_2021", "doe_evms_gold_card_2019"]
 digest = "e3febf21edbbdfc6"
 
 [[equation]]
-tag = 3
+tag = 8
+class = "standard"
+title = "Cost Variance as a Fraction"
+gloss = "The cost variance divided by the earned value."
+cite = ["doe_evms_gold_card_2019"]
+digest = "5e10f6e20c2b48d5"
+
+[[equation]]
+tag = 9
+class = "standard"
+title = "Schedule Variance as a Fraction"
+gloss = "The schedule variance divided by the planned value."
+cite = ["doe_evms_gold_card_2019"]
+digest = "4b9d2895d903be7d"
+
+[[equation]]
+tag = 10
 class = "standard"
 title = "Cost Performance Index"
 gloss = "The budget of the work done divided by its actual cost, favourable above one."
@@ -27,7 +83,7 @@ cite = ["agency_nasa_evm_handbook_2021", "gao_20_195g", "doe_evms_gold_card_2019
 digest = "fb11100479f90048"
 
 [[equation]]
-tag = 4
+tag = 11
 class = "standard"
 title = "Schedule Performance Index"
 gloss = "The budget of the work done divided by the budget of the work planned to date, favourable above one."
@@ -35,7 +91,7 @@ cite = ["agency_nasa_evm_handbook_2021", "gao_20_195g", "doe_evms_gold_card_2019
 digest = "5ea9c38a04e713e5"
 
 [[equation]]
-tag = 5
+tag = 12
 class = "standard"
 title = "Work Remaining"
 gloss = "The budget at completion less the cumulative earned value."
@@ -43,7 +99,7 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "26ab6577821f7ebd"
 
 [[equation]]
-tag = 6
+tag = 13
 class = "standard"
 title = "Estimate at Completion, General Form"
 gloss = "The budget at completion divided by the cumulative cost performance index."
@@ -51,7 +107,7 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "f576b7c69418a5e8"
 
 [[equation]]
-tag = 7
+tag = 14
 class = "standard"
 title = "Estimate at Completion by the Cumulative Cost Index"
 gloss = "The actual cost to date plus the work remaining at the cumulative cost efficiency."
@@ -59,7 +115,7 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "43155b375d1e37ae"
 
 [[equation]]
-tag = 8
+tag = 15
 class = "standard"
 title = "Estimate at Completion, Composite Form"
 gloss = "The actual cost to date plus the work remaining at the product of the cumulative cost and schedule indices."
@@ -67,7 +123,7 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "2219813b820b0bed"
 
 [[equation]]
-tag = 9
+tag = 16
 class = "standard"
 title = "Estimate at Completion by the Three-Month Cost Index"
 gloss = "The actual cost to date plus the work remaining at the cost efficiency of the three most recent periods."
@@ -75,7 +131,15 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "d39b1c3d043b7bef"
 
 [[equation]]
-tag = 10
+tag = 17
+class = "standard"
+title = "Three-Month Cost Performance Index"
+gloss = "The earned value of the three most recent periods divided by their actual cost, a ratio of sums."
+cite = ["doe_evms_gold_card_2019"]
+digest = "4f49525f622cda6f"
+
+[[equation]]
+tag = 18
 class = "standard"
 title = "Estimate at Completion With a Chosen Efficiency Index"
 gloss = "The general form of the auditor's guide, in which the estimator chooses the index that divides the remaining budgeted work."
@@ -83,7 +147,7 @@ cite = ["gao_20_195g"]
 digest = "7895d254ce021844"
 
 [[equation]]
-tag = 11
+tag = 19
 class = "standard"
 title = "Estimate at Completion From an Estimate to Complete"
 gloss = "The actual cost to date plus a fresh estimate of the cost of the remaining work."
@@ -91,7 +155,7 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "c8973c3367b5386d"
 
 [[equation]]
-tag = 12
+tag = 20
 class = "standard"
 title = "Variance at Completion"
 gloss = "The budget at completion less the estimate at completion, so that a negative value forecasts an overrun."
@@ -99,7 +163,7 @@ cite = ["doe_evms_gold_card_2019", "mil_evmig_2019"]
 digest = "7806264fe0cf73e7"
 
 [[equation]]
-tag = 13
+tag = 21
 class = "standard"
 title = "To-Complete Performance Index Against the Estimate, Energy Card Form"
 gloss = "The work remaining divided by the money remaining under the estimate at completion."
@@ -107,7 +171,7 @@ cite = ["doe_evms_gold_card_2019"]
 digest = "54b200fb82fb3383"
 
 [[equation]]
-tag = 14
+tag = 22
 class = "standard"
 title = "To-Complete Performance Index, Auditor's Form"
 gloss = "The budgeted cost of work remaining divided by the estimate at completion less the actual cost."
@@ -115,7 +179,7 @@ cite = ["gao_20_195g"]
 digest = "904f85376c70163d"
 
 [[equation]]
-tag = 15
+tag = 23
 class = "standard"
 title = "To-Complete Performance Index Against the Budget"
 gloss = "The cost efficiency needed on the remaining work to finish at the budget at completion."
@@ -123,7 +187,7 @@ cite = ["agency_nasa_evm_handbook_2021"]
 digest = "e471b80d5772cf38"
 
 [[equation]]
-tag = 16
+tag = 24
 class = "standard"
 title = "To-Complete Performance Index Against the Estimate, NASA Form"
 gloss = "The cost efficiency needed on the remaining work to finish at the estimate at completion."
@@ -131,12 +195,84 @@ cite = ["agency_nasa_evm_handbook_2021"]
 digest = "8f9b7dc79364669f"
 
 [[equation]]
-tag = 17
+tag = 25
+class = "bespoke"
+title = "Bespoke Optimism Test on the Estimate at Completion"
+gloss = "The auditor's rule of thumb written as a strict inequality, reading a percentage point as one hundredth of the index."
+cite = ["gao_20_195g"]
+digest = "0977c2068219e032"
+
+[[equation]]
+tag = 26
 class = "standard"
 title = "Price Variation Formula"
 gloss = "A basis amount restated from reference to current economic conditions by weighted agreed indices."
 cite = ["ecss_m_st_60c"]
 digest = "8fe6ad97d7f86b32"
+
+[[equation]]
+tag = 27
+class = "bespoke"
+title = "Bespoke Net Cost of Operations"
+gloss = "The financial report's description of net cost written as a difference for one reporting period."
+cite = ["agency_nasa_afr_2025"]
+digest = "10ac663e8703e660"
+
+[[equation]]
+tag = 28
+class = "bespoke"
+title = "Bespoke Balance of Budgetary Resources"
+gloss = "The Circular's rule that the status of resources equals the resources available, with the status split into its two lines."
+cite = ["omb_a136_2026", "agency_nasa_afr_2025"]
+digest = "0ec050612bf926ed"
+
+[[equation]]
+tag = 29
+class = "bespoke"
+title = "Bespoke Condition for a Right of Withdrawal"
+gloss = "The Convention's overrun condition written as a strict inequality against the relevant envelope."
+cite = ["esa_convention_sp_1344"]
+digest = "4f07c44d05da3e42"
+
+[[equation]]
+tag = 30
+class = "bespoke"
+title = "Bespoke Statutory Unit Costs"
+gloss = "The two statutory definitions of unit cost written as quotients, with costs and counts as the statute names them."
+cite = ["usc_10_4351"]
+digest = "2849fb14efbcd1a8"
+
+[[equation]]
+tag = 31
+class = "bespoke"
+title = "Bespoke Significant Unit Cost Growth"
+gloss = "Either inequality marks significant growth, with every unit cost in constant base year dollars."
+cite = ["usc_10_4371"]
+digest = "11195e8ce577e147"
+
+[[equation]]
+tag = 32
+class = "bespoke"
+title = "Bespoke Critical Unit Cost Growth"
+gloss = "Either inequality marks critical growth, with every unit cost in constant base year dollars."
+cite = ["usc_10_4371"]
+digest = "d36f9d3d788703aa"
+
+[[equation]]
+tag = 33
+class = "standard"
+title = "Percentage Complete"
+gloss = "The cumulative earned value divided by the budget at completion, written as a fraction."
+cite = ["doe_evms_gold_card_2019"]
+digest = "2ae6213bb3585590"
+
+[[equation]]
+tag = 34
+class = "bespoke"
+title = "Bespoke Cost-to-Cost Measure of Progress"
+gloss = "The company's input measure of progress written as costs incurred over estimated total costs at completion."
+cite = ["rocketlab_10k_fy2025"]
+digest = "69c47c516fb6c709"
 
 [[symbol]]
 tex = '\mathrm{CV}'
@@ -145,6 +281,70 @@ meaning = "the cost variance"
 [[symbol]]
 tex = '\mathrm{SV}'
 meaning = "the schedule variance"
+
+[[symbol]]
+tex = 'D_{\mathrm{ABC}}'
+meaning = "the development cost in the Agency Baseline Commitment"
+
+[[symbol]]
+tex = 'D_{\mathrm{est}}'
+meaning = "the current estimate of development cost"
+
+[[symbol]]
+tex = 'Y'
+meaning = "the estimated cost, or in the learning curve the cost of unit number X"
+
+[[symbol]]
+tex = 'X'
+meaning = "the cost driver, or in the learning curve the unit number"
+
+[[symbol]]
+tex = 'A'
+meaning = "a fitted coefficient, or in the learning curve the cost of the first unit"
+
+[[symbol]]
+tex = 'B'
+meaning = "the fitted exponent of the power model or the learning curve"
+
+[[symbol]]
+tex = 'L'
+meaning = "the slope of the learning curve, the fraction of cost a unit retains at each doubling of quantity"
+
+[[symbol]]
+tex = '\mathrm{JCL}'
+meaning = "the joint cost and schedule confidence level"
+
+[[symbol]]
+tex = 'C'
+meaning = "the cost at completion, an uncertain quantity"
+
+[[symbol]]
+tex = 'T'
+meaning = "the completion date, an uncertain quantity"
+
+[[symbol]]
+tex = 'C_{\mathrm{T}}'
+meaning = "the targeted cost"
+
+[[symbol]]
+tex = 'T_{\mathrm{T}}'
+meaning = "the targeted date"
+
+[[symbol]]
+tex = '\mathrm{CL}_{\mathrm{cost}}'
+meaning = "the probability that the cost alone meets its target"
+
+[[symbol]]
+tex = '\mathrm{CL}_{\mathrm{sched}}'
+meaning = "the probability that the date alone meets its target"
+
+[[symbol]]
+tex = '\mathrm{CV}_{\mathrm{pct}}'
+meaning = "the cost variance as a fraction of the earned value"
+
+[[symbol]]
+tex = '\mathrm{SV}_{\mathrm{pct}}'
+meaning = "the schedule variance as a fraction of the planned value"
 
 [[symbol]]
 tex = '\mathrm{BCWP}'
@@ -209,6 +409,14 @@ meaning = "the estimate at completion by the product of both indices"
 [[symbol]]
 tex = '\mathrm{EAC}_{\mathrm{CPI3mo}}'
 meaning = "the estimate at completion by the three-month cost index"
+
+[[symbol]]
+tex = '\mathrm{EV}_{n}'
+meaning = "the earned value of period n alone, with n the most recent period"
+
+[[symbol]]
+tex = '\mathrm{AC}_{n}'
+meaning = "the actual cost of period n alone"
 
 [[symbol]]
 tex = '\mathrm{ETC}'
@@ -277,3 +485,87 @@ meaning = "the value of $S$ at the reference economic conditions"
 [[symbol]]
 tex = 'M_{0}'
 meaning = "the value of $M$ at the reference economic conditions"
+
+[[symbol]]
+tex = '\mathrm{NC}'
+meaning = "the net cost of operations"
+
+[[symbol]]
+tex = '\mathrm{GC}'
+meaning = "the gross costs"
+
+[[symbol]]
+tex = '\mathrm{ER}'
+meaning = "the earned revenue"
+
+[[symbol]]
+tex = '\mathrm{TBR}'
+meaning = "the total budgetary resources"
+
+[[symbol]]
+tex = '\mathrm{OBL}'
+meaning = "the new obligations and upward adjustments"
+
+[[symbol]]
+tex = '\mathrm{UNOB}'
+meaning = "the unobligated balance at the end of the year"
+
+[[symbol]]
+tex = 'O_{\mathrm{cum}}'
+meaning = "the cumulative cost overrun"
+
+[[symbol]]
+tex = 'E_{\mathrm{env}}'
+meaning = "the relevant financial envelope"
+
+[[symbol]]
+tex = 'U_{\mathrm{acq}}'
+meaning = "the programme acquisition unit cost"
+
+[[symbol]]
+tex = 'C_{\mathrm{dev}}'
+meaning = "the total cost of development"
+
+[[symbol]]
+tex = 'C_{\mathrm{proc}}'
+meaning = "the total cost of procurement"
+
+[[symbol]]
+tex = 'C_{\mathrm{con}}'
+meaning = "the total cost of system-specific military construction"
+
+[[symbol]]
+tex = 'N_{\mathrm{prod}}'
+meaning = "the number of fully configured end items to be produced"
+
+[[symbol]]
+tex = 'U_{\mathrm{proc}}'
+meaning = "the procurement unit cost"
+
+[[symbol]]
+tex = 'F_{\mathrm{proc}}'
+meaning = "the funds programmed to be available for obligation for procurement"
+
+[[symbol]]
+tex = 'N_{\mathrm{proc}}'
+meaning = "the number of fully configured end items to be procured"
+
+[[symbol]]
+tex = 'U'
+meaning = "the current estimate of either unit cost"
+
+[[symbol]]
+tex = 'U_{\mathrm{cur}}'
+meaning = "the same unit cost in the current baseline estimate"
+
+[[symbol]]
+tex = 'U_{\mathrm{orig}}'
+meaning = "the same unit cost in the original baseline estimate"
+
+[[symbol]]
+tex = '\mathrm{PC}'
+meaning = "the percentage complete as a fraction"
+
+[[symbol]]
+tex = '\mathrm{PC}_{\mathrm{cost}}'
+meaning = "the cost-to-cost measure of progress as a fraction"
