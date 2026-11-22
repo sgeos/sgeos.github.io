@@ -157,6 +157,85 @@ In the directive's words,
 | Type D | 20,000 to 50,000 dollars | Any other recordable injury or illness |
 | Close call | Less than 20,000 dollars, with the potential for a mishap | First aid or less, with the potential for a mishap |
 
+The directive also says how to reach the dollar figure.
+The director of the center or the manager of the programme computes the direct cost,
+with the concurrence of the safety office,
+"by adding all of the actual or estimated costs of damaged or destroyed property, mission failure, lost commodity"
+and resultant costs such as decontamination,
+cleanup
+and restoration.
+A note excludes twelve indirect costs,
+among them medical treatment,
+the cost of the investigation,
+schedule delays
+and the cost of corrective action.
+
+The author writes the sum and the rule of the worse measure as equations.
+The formalisation is the author's and not the directive's.
+Let $D$ be the direct cost,
+$C\_{\mathrm{p}}$ the cost of damaged or destroyed property,
+$C\_{\mathrm{m}}$ the cost of mission failure,
+$C\_{\mathrm{l}}$ the cost of lost commodity
+and $C\_{\mathrm{r}}$ the resultant costs,
+each in dollars.
+
+$$
+D = C_{\mathrm{p}} + C_{\mathrm{m}} + C_{\mathrm{l}} + C_{\mathrm{r}}
+\tag{1}
+$$
+
+[NASA 2026][agency_nasa_nid_8621_157].
+Let the classes carry ranks,
+with 0 for a close call,
+1 for Type D,
+2 for Type C,
+3 for Type B
+and 4 for Type A.
+Let $k\_{\mathrm{c}}$ be the rank that the cost column of the table assigns to $D$,
+$k\_{\mathrm{i}}$ the rank that the injury column assigns,
+and $k$ the rank of the mishap.
+The cost column then reads as follows,
+with each lower bound included and each upper bound excluded,
+as the directive's definitions state.
+
+$$
+k_{\mathrm{c}} =
+\begin{cases}
+4, & D \ge 2 \times 10^{6} \\
+3, & 5 \times 10^{5} \le D < 2 \times 10^{6} \\
+2, & 5 \times 10^{4} \le D < 5 \times 10^{5} \\
+1, & 2 \times 10^{4} \le D < 5 \times 10^{4} \\
+0, & D < 2 \times 10^{4}
+\end{cases}
+\tag{2}
+$$
+
+The worse of the two measures governs.
+
+$$
+k = \max \left( k_{\mathrm{c}}, k_{\mathrm{i}} \right)
+\tag{3}
+$$
+
+Suppose a fire on a test stand destroys property worth 400,000 dollars,
+burns propellant worth 30,000 dollars
+and leaves cleanup costing 80,000 dollars,
+with no mission failure,
+and sends one worker to hospital for inpatient care.
+The direct cost is 510,000 dollars,
+which gives a cost rank of 3,
+and the injury gives a rank of 2.
+The worse measure governs,
+so the mishap is Type B.
+Without the cleanup the direct cost would be 430,000 dollars
+and the mishap would be Type C.
+The resultant costs therefore decide whether a single investigator may take the case.
+
+The equations leave out two rules of the table.
+A crewed hull loss is Type A at any cost,
+and a rank of 0 makes a close call only when the event had the potential for a mishap.
+They also leave out the route that the next paragraph describes.
+
 A third route bypasses both measures.
 An official may declare a mishap or close call to be of high visibility,
 whatever its cost,
@@ -1309,7 +1388,7 @@ and $\alpha$ the growth rate.
 
 $$
 \lambda_{\Sigma} = \frac{F}{H} = K H^{-\alpha}
-\tag{1}
+\tag{4}
 $$
 
 [DoD 1998][mil_hdbk_338b].
@@ -1319,7 +1398,7 @@ Differentiating the number of failures with respect to time gives the instantane
 
 $$
 \lambda_{\mathrm{I}} = \frac{dF}{dH} = \left( 1 - \alpha \right) K H^{-\alpha}
-\tag{2}
+\tag{5}
 $$
 
 The mean time between failures is the reciprocal of each rate.
@@ -1328,7 +1407,7 @@ and $M\_{\mathrm{I}}$ the instantaneous one,
 
 $$
 M_{\mathrm{I}} = \frac{M_{\mathrm{C}}}{1 - \alpha}
-\tag{3}
+\tag{6}
 $$
 
 The handbook explains the instantaneous value as
@@ -1353,6 +1432,92 @@ The later handbook on reliability growth warns against treating the model as exa
 It notes that Duane's plots impute zero reliability at the start of test,
 and that the method
 "makes no allowance for variation."
+
+The same handbook offers a statistical form of the curve,
+which it credits to Crow.
+Failures arrive as a nonhomogeneous Poisson process,
+and the expected number of failures grows as a power of test time.
+The handbook obtains the model from Duane's form by substituting $\beta$ for $1 - \alpha$.
+Let $t$ be the cumulative test time in hours,
+$\theta(t)$ the expected number of failures by that time,
+$\rho(t)$ the failure intensity in failures per hour,
+$\lambda$ a scale parameter
+and $\beta$ the growth parameter.
+
+$$
+\theta(t) = \lambda t^{\beta}
+\tag{7}
+$$
+
+Differentiating gives the intensity.
+
+$$
+\rho(t) = \frac{d\theta}{dt} = \lambda \beta t^{\beta - 1}
+\tag{8}
+$$
+
+[DoD 2011][mil_hdbk_189c].
+The reciprocal of the intensity is the instantaneous mean time between failures.
+At the end of a test of $H$ hours with $F$ failures,
+the handbook equates the observed count with the expected one,
+so that $F = \lambda H^{\beta}$,
+and the demonstrated value $m(H)$ follows in hours.
+
+$$
+m(H) = \frac{1}{\rho(H)} = \frac{H}{\beta F}
+\tag{9}
+$$
+
+For the programme above,
+with 12 failures in 1,000 hours and a growth parameter of 0.6,
+the intensity at the end of test is 0.0072 failures per hour
+and the demonstrated mean time between failures is again about 139 hours.
+The two models agree when $\beta$ equals $1 - \alpha$.
+They differ in how they estimate the parameters,
+since Duane fitted a line by least squares
+and the later handbook uses maximum likelihood.
+Let $X\_{i}$ be the cumulative test time in hours at the $i$th of the $F$ failures
+in a test that ends at $H$ hours.
+
+$$
+\hat{\beta} = \frac{F}{F \ln H - \sum_{i=1}^{F} \ln X_{i}}
+\tag{10}
+$$
+
+[DoD 2011][mil_hdbk_189c].
+The estimator is where the reporting system meets the arithmetic.
+It needs the operating time at each failure,
+which is one of the items that the failure reporting handbook asks every failure report to carry.
+A programme whose reports omit that time cannot estimate its growth.
+Suppose a programme records four failures at 50,
+200,
+450
+and 800 hours of a test that ends at 1,000 hours.
+The estimate of the growth parameter is about 0.71,
+which corresponds to a Duane growth rate of about 0.29.
+The demonstrated mean time between failures is about 352 hours,
+against a cumulative value of 250 hours.
+Four failures make a loose estimate,
+and the handbook tabulates coefficients for a confidence interval on the demonstrated value.
+
+The demonstrated value has a direct use.
+If the programme stops changing the design,
+the failure rate stays constant,
+and the probability that a mission passes with no failure follows the exponential law.
+Let $M$ be a constant mean time between failures in hours
+and $R(\tau)$ the probability of no failure in a mission of $\tau$ hours.
+
+$$
+R(\tau) = e^{-\tau / M}
+\tag{11}
+$$
+
+[DoD 1998][mil_hdbk_338b]
+[Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002].
+A configuration frozen at a demonstrated value of 139 hours completes a mission of 10 hours without failure
+with a probability of about 0.93.
+The figure holds only while the design stays fixed,
+since every further correction changes the rate.
 
 ### Quality Systems and Structured Problem Solving
 
@@ -1483,7 +1648,7 @@ and $P(Q)$ the probability of the output,
 
 $$
 P(Q) = P(A) + P(B) - P(A)\,P(B)
-\tag{4}
+\tag{12}
 $$
 
 An AND gate passes a fault only when both inputs occur.
@@ -1491,7 +1656,7 @@ For independent inputs,
 
 $$
 P(Q) = P(A)\,P(B)
-\tag{5}
+\tag{13}
 $$
 
 Two independent faults with probabilities of 0.01 and 0.02
@@ -1514,7 +1679,7 @@ the probability of the top event is close to the sum over the cut sets.
 
 $$
 P(T) \approx \sum_{i} \prod_{j \in C_{i}} P(b_{j})
-\tag{6}
+\tag{14}
 $$
 
 The handbook calls that sum the rare event approximation
@@ -1726,6 +1891,38 @@ The second is harder,
 because the proof that a rare failure will not recur is the absence of an event.
 The Japanese standard asks for proof by test,
 and the reliability handbooks offer a statistical answer in the growth of the mean time between failures.
+
+The arithmetic of a failure-free run shows how little the absence of an event proves.
+Let $p$ be the probability that the failure occurs on one trial,
+the same on every trial and independent between trials,
+and let $n$ be the number of trials.
+The probability $P\_{n}$ of at least one failure in the $n$ trials is
+
+$$
+P_{n} = 1 - \left( 1 - p \right)^{n}
+\tag{15}
+$$
+
+[Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002].
+Suppose a fix did nothing and the failure still occurs on one flight in ten.
+The chance of at least one failure in the next ten flights is then only about 0.65,
+so all ten pass with a probability of about 0.35.
+A clean run of ten flights would occur about one time in three even if the fix had failed.
+
+The author rearranges the relation to give the length of run that makes such luck improbable.
+The rearrangement is the author's and assumes the same independent trials.
+Let $\delta$ be the largest probability that the programme accepts
+of a clean run when the fix is in fact ineffective.
+
+$$
+n \ge \frac{\ln \delta}{\ln \left( 1 - p \right)}
+\tag{16}
+$$
+
+With a failure on one flight in ten and a $\delta$ of 0.1,
+the run must last at least 22 flights.
+A rarer failure demands a longer run.
+That is the formal sense in which effectiveness is harder to show than implementation.
 
 ## A Report Structure for a Small Programme
 
@@ -1980,65 +2177,163 @@ and its closing rule before the first event that tests them.
 
 <!-- Equations generated by _lib/equations.py from _sources/equations/. Edit the data file and regenerate. Do not edit this section by hand. -->
 
-This section collects the 6 display equations of the article in the order they appear,
+This section collects the 16 display equations of the article in the order they appear,
 each under its number and reproduced exactly as it stands in the text.
 A title in bold names an established result,
 and a title in italics beginning with the word Bespoke names a construction made for this analysis.
-Of the 6, 6 are established and 0 are bespoke.
-The reliability equations take test time in hours and failure rates in failures per hour. The fault tree equations take dimensionless probabilities, and the two gate equations hold only for independent input events.
+Of the 16, 12 are established and 4 are bespoke.
+The cost equations take dollars, and the ranks are dimensionless integers that the author assigned to the classes. The reliability equations take test time in hours and failure rates in failures per hour. In the Crow equations the unsubscripted lambda is a scale parameter, distinct from the two subscripted failure rates of the Duane equations, and H and F keep their Duane meanings. The fault tree and trial equations take dimensionless probabilities, and the gate and trial equations hold only for independent events.
 
-**Equation 1, Duane Cumulative Failure Rate.**
+*Equation 1, Bespoke Direct Cost of a Mishap.*
+The direct cost as the sum of the cost categories that the directive lists, grouped by the author into four terms, with the indirect costs the directive excludes left out.
+[NASA 2026][agency_nasa_nid_8621_157]
+
+$$
+D = C_{\mathrm{p}} + C_{\mathrm{m}} + C_{\mathrm{l}} + C_{\mathrm{r}}
+\tag{1}
+$$
+
+*Equation 2, Bespoke Cost Rank of a Mishap.*
+The cost column of the classification table as a step function of direct cost, with ranks 0 for a close call to 4 for Type A assigned by the author, lower bounds included and upper bounds excluded.
+[NASA 2026][agency_nasa_nid_8621_157]
+
+$$
+k_{\mathrm{c}} =
+\begin{cases}
+4, & D \ge 2 \times 10^{6} \\
+3, & 5 \times 10^{5} \le D < 2 \times 10^{6} \\
+2, & 5 \times 10^{4} \le D < 5 \times 10^{5} \\
+1, & 2 \times 10^{4} \le D < 5 \times 10^{4} \\
+0, & D < 2 \times 10^{4}
+\end{cases}
+\tag{2}
+$$
+
+*Equation 3, Bespoke Classification as the Worse of Two Measures.*
+The rank of a mishap as the larger of the cost rank and the injury rank, which omits the hull loss rule, the condition of mishap potential for a close call and the high-visibility route.
+[NASA 2026][agency_nasa_nid_8621_157]
+
+$$
+k = \max \left( k_{\mathrm{c}}, k_{\mathrm{i}} \right)
+\tag{3}
+$$
+
+**Equation 4, Duane Cumulative Failure Rate.**
 The cumulative failure rate of a system under development falls as a power of total test time when fixes are incorporated.
 [DoD 1998][mil_hdbk_338b]
 
 $$
 \lambda_{\Sigma} = \frac{F}{H} = K H^{-\alpha}
-\tag{1}
+\tag{4}
 $$
 
-**Equation 2, Instantaneous Failure Rate Under the Duane Model.**
+**Equation 5, Instantaneous Failure Rate Under the Duane Model.**
 The failure rate the system shows now, found by differentiating the number of failures with respect to test time.
 [DoD 1998][mil_hdbk_338b]
 
 $$
 \lambda_{\mathrm{I}} = \frac{dF}{dH} = \left( 1 - \alpha \right) K H^{-\alpha}
-\tag{2}
+\tag{5}
 $$
 
-**Equation 3, Instantaneous Mean Time Between Failures.**
+**Equation 6, Instantaneous Mean Time Between Failures.**
 The current mean time between failures exceeds the cumulative value by a factor set by the growth rate.
 [DoD 1998][mil_hdbk_338b]
 
 $$
 M_{\mathrm{I}} = \frac{M_{\mathrm{C}}}{1 - \alpha}
-\tag{3}
+\tag{6}
 $$
 
-**Equation 4, Probability of an OR Gate With Independent Inputs.**
+**Equation 7, Crow Mean Value Function.**
+The expected number of failures by cumulative test time under the power law model of reliability growth.
+[DoD 2011][mil_hdbk_189c]
+
+$$
+\theta(t) = \lambda t^{\beta}
+\tag{7}
+$$
+
+**Equation 8, Crow Failure Intensity.**
+The rate of occurrence of failures, found by differentiating the expected number of failures with respect to test time.
+[DoD 2011][mil_hdbk_189c]
+
+$$
+\rho(t) = \frac{d\theta}{dt} = \lambda \beta t^{\beta - 1}
+\tag{8}
+$$
+
+**Equation 9, Demonstrated Mean Time Between Failures at the End of Test.**
+The reciprocal of the failure intensity at the end of test, with the scale parameter eliminated by equating observed and expected failures.
+[DoD 2011][mil_hdbk_189c]
+
+$$
+m(H) = \frac{1}{\rho(H)} = \frac{H}{\beta F}
+\tag{9}
+$$
+
+**Equation 10, Maximum Likelihood Estimate of the Growth Parameter.**
+The growth parameter estimated from the cumulative test time at each failure in a time terminated test.
+[DoD 2011][mil_hdbk_189c]
+
+$$
+\hat{\beta} = \frac{F}{F \ln H - \sum_{i=1}^{F} \ln X_{i}}
+\tag{10}
+$$
+
+**Equation 11, Exponential Reliability.**
+The probability of no failure in a mission when the mean time between failures is constant, which holds only while the design stays fixed.
+[DoD 1998][mil_hdbk_338b]
+[Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002]
+
+$$
+R(\tau) = e^{-\tau / M}
+\tag{11}
+$$
+
+**Equation 12, Probability of an OR Gate With Independent Inputs.**
 The probability that at least one of two independent input events occurs.
 [Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002]
 
 $$
 P(Q) = P(A) + P(B) - P(A)\,P(B)
-\tag{4}
+\tag{12}
 $$
 
-**Equation 5, Probability of an AND Gate With Independent Inputs.**
+**Equation 13, Probability of an AND Gate With Independent Inputs.**
 The probability that two independent input events both occur.
 [Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002]
 
 $$
 P(Q) = P(A)\,P(B)
-\tag{5}
+\tag{13}
 $$
 
-**Equation 6, Rare Event Approximation for the Top Event.**
+**Equation 14, Rare Event Approximation for the Top Event.**
 The probability of the top event as the sum over minimal cut sets of the product of their basic event probabilities, accurate when those probabilities are small.
 [Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002]
 
 $$
 P(T) \approx \sum_{i} \prod_{j \in C_{i}} P(b_{j})
-\tag{6}
+\tag{14}
+$$
+
+**Equation 15, Probability of at Least One Failure in n Trials.**
+The probability of at least one occurrence among n independent trials with the same probability on each.
+[Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002]
+
+$$
+P_{n} = 1 - \left( 1 - p \right)^{n}
+\tag{15}
+$$
+
+*Equation 16, Bespoke Failure-Free Run Needed to Test a Fix.*
+The author's rearrangement of the previous equation, giving the number of independent trials whose failure-free run has a probability of at most delta when the fix did nothing and the probability on each trial is unchanged.
+[Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002]
+
+$$
+n \ge \frac{\ln \delta}{\ln \left( 1 - p \right)}
+\tag{16}
 $$
 
 ### Notation
@@ -2057,6 +2352,28 @@ $$
 - $P(T)$, the probability of the top event
 - $C_{i}$, minimal cut set $i$
 - $P(b_{j})$, the probability of basic event $j$
+- $D$, the direct cost of a mishap in dollars
+- $C_{\mathrm{p}}$, the cost of damaged or destroyed property in dollars
+- $C_{\mathrm{m}}$, the cost of mission failure in dollars
+- $C_{\mathrm{l}}$, the cost of lost commodity in dollars
+- $C_{\mathrm{r}}$, the resultant costs in dollars
+- $k_{\mathrm{c}}$, the rank that the cost column assigns
+- $k_{\mathrm{i}}$, the rank that the injury column assigns
+- $k$, the rank of the mishap, 0 for a close call to 4 for Type A
+- $t$, the cumulative test time in hours
+- $\theta(t)$, the expected number of failures by test time $t$
+- $\rho(t)$, the failure intensity in failures per hour
+- $\lambda$, the scale parameter of the Crow model
+- $\beta$, the growth parameter of the Crow model
+- $m(H)$, the demonstrated mean time between failures at the end of test
+- $X_{i}$, the cumulative test time at failure $i$
+- $\hat{\beta}$, the maximum likelihood estimate of the growth parameter
+- $M$, a constant mean time between failures in hours
+- $R(\tau)$, the probability of no failure in a mission of $\tau$ hours
+- $p$, the probability of the failure on one trial
+- $n$, the number of trials
+- $P_{n}$, the probability of at least one failure in $n$ trials
+- $\delta$, the largest accepted probability of a clean run when the fix is ineffective
 
 ## References
 

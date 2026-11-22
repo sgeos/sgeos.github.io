@@ -1,9 +1,33 @@
 # Equation classification for A391. Read by `python3 _lib/equations.py`.
 
-caution = "The reliability equations take test time in hours and failure rates in failures per hour. The fault tree equations take dimensionless probabilities, and the two gate equations hold only for independent input events."
+caution = "The cost equations take dollars, and the ranks are dimensionless integers that the author assigned to the classes. The reliability equations take test time in hours and failure rates in failures per hour. In the Crow equations the unsubscripted lambda is a scale parameter, distinct from the two subscripted failure rates of the Duane equations, and H and F keep their Duane meanings. The fault tree and trial equations take dimensionless probabilities, and the gate and trial equations hold only for independent events."
 
 [[equation]]
 tag = 1
+class = "bespoke"
+title = "Bespoke Direct Cost of a Mishap"
+gloss = "The direct cost as the sum of the cost categories that the directive lists, grouped by the author into four terms, with the indirect costs the directive excludes left out."
+cite = ["agency_nasa_nid_8621_157"]
+digest = "0101fc4bb11af22e"
+
+[[equation]]
+tag = 2
+class = "bespoke"
+title = "Bespoke Cost Rank of a Mishap"
+gloss = "The cost column of the classification table as a step function of direct cost, with ranks 0 for a close call to 4 for Type A assigned by the author, lower bounds included and upper bounds excluded."
+cite = ["agency_nasa_nid_8621_157"]
+digest = "f1012efabb54a666"
+
+[[equation]]
+tag = 3
+class = "bespoke"
+title = "Bespoke Classification as the Worse of Two Measures"
+gloss = "The rank of a mishap as the larger of the cost rank and the injury rank, which omits the hull loss rule, the condition of mishap potential for a close call and the high-visibility route."
+cite = ["agency_nasa_nid_8621_157"]
+digest = "d0553d756f5230ac"
+
+[[equation]]
+tag = 4
 class = "standard"
 title = "Duane Cumulative Failure Rate"
 gloss = "The cumulative failure rate of a system under development falls as a power of total test time when fixes are incorporated."
@@ -11,7 +35,7 @@ cite = ["mil_hdbk_338b"]
 digest = "43684ae292c4d0e0"
 
 [[equation]]
-tag = 2
+tag = 5
 class = "standard"
 title = "Instantaneous Failure Rate Under the Duane Model"
 gloss = "The failure rate the system shows now, found by differentiating the number of failures with respect to test time."
@@ -19,7 +43,7 @@ cite = ["mil_hdbk_338b"]
 digest = "55e38a7b0ef2d322"
 
 [[equation]]
-tag = 3
+tag = 6
 class = "standard"
 title = "Instantaneous Mean Time Between Failures"
 gloss = "The current mean time between failures exceeds the cumulative value by a factor set by the growth rate."
@@ -27,7 +51,47 @@ cite = ["mil_hdbk_338b"]
 digest = "433b52281bec8e4f"
 
 [[equation]]
-tag = 4
+tag = 7
+class = "standard"
+title = "Crow Mean Value Function"
+gloss = "The expected number of failures by cumulative test time under the power law model of reliability growth."
+cite = ["mil_hdbk_189c"]
+digest = "552d03d58408fff8"
+
+[[equation]]
+tag = 8
+class = "standard"
+title = "Crow Failure Intensity"
+gloss = "The rate of occurrence of failures, found by differentiating the expected number of failures with respect to test time."
+cite = ["mil_hdbk_189c"]
+digest = "30ed97a3ac2b7628"
+
+[[equation]]
+tag = 9
+class = "standard"
+title = "Demonstrated Mean Time Between Failures at the End of Test"
+gloss = "The reciprocal of the failure intensity at the end of test, with the scale parameter eliminated by equating observed and expected failures."
+cite = ["mil_hdbk_189c"]
+digest = "1e493e3fc90844fe"
+
+[[equation]]
+tag = 10
+class = "standard"
+title = "Maximum Likelihood Estimate of the Growth Parameter"
+gloss = "The growth parameter estimated from the cumulative test time at each failure in a time terminated test."
+cite = ["mil_hdbk_189c"]
+digest = "f244a83dc9177a46"
+
+[[equation]]
+tag = 11
+class = "standard"
+title = "Exponential Reliability"
+gloss = "The probability of no failure in a mission when the mean time between failures is constant, which holds only while the design stays fixed."
+cite = ["mil_hdbk_338b", "agency_nasa_fault_tree_handbook_2002"]
+digest = "2afd58a863f9fbc9"
+
+[[equation]]
+tag = 12
 class = "standard"
 title = "Probability of an OR Gate With Independent Inputs"
 gloss = "The probability that at least one of two independent input events occurs."
@@ -35,7 +99,7 @@ cite = ["agency_nasa_fault_tree_handbook_2002"]
 digest = "e03b44397998f5b2"
 
 [[equation]]
-tag = 5
+tag = 13
 class = "standard"
 title = "Probability of an AND Gate With Independent Inputs"
 gloss = "The probability that two independent input events both occur."
@@ -43,12 +107,28 @@ cite = ["agency_nasa_fault_tree_handbook_2002"]
 digest = "1bff81efed1788b8"
 
 [[equation]]
-tag = 6
+tag = 14
 class = "standard"
 title = "Rare Event Approximation for the Top Event"
 gloss = "The probability of the top event as the sum over minimal cut sets of the product of their basic event probabilities, accurate when those probabilities are small."
 cite = ["agency_nasa_fault_tree_handbook_2002"]
 digest = "b860249453db213b"
+
+[[equation]]
+tag = 15
+class = "standard"
+title = "Probability of at Least One Failure in n Trials"
+gloss = "The probability of at least one occurrence among n independent trials with the same probability on each."
+cite = ["agency_nasa_fault_tree_handbook_2002"]
+digest = "9d5f9b5601755f62"
+
+[[equation]]
+tag = 16
+class = "bespoke"
+title = "Bespoke Failure-Free Run Needed to Test a Fix"
+gloss = "The author's rearrangement of the previous equation, giving the number of independent trials whose failure-free run has a probability of at most delta when the fix did nothing and the probability on each trial is unchanged."
+cite = ["agency_nasa_fault_tree_handbook_2002"]
+digest = "1b8d0f6b944a0dad"
 
 [[symbol]]
 tex = '\lambda_{\Sigma}'
@@ -105,3 +185,91 @@ meaning = "minimal cut set $i$"
 [[symbol]]
 tex = 'P(b_{j})'
 meaning = "the probability of basic event $j$"
+
+[[symbol]]
+tex = 'D'
+meaning = "the direct cost of a mishap in dollars"
+
+[[symbol]]
+tex = 'C_{\mathrm{p}}'
+meaning = "the cost of damaged or destroyed property in dollars"
+
+[[symbol]]
+tex = 'C_{\mathrm{m}}'
+meaning = "the cost of mission failure in dollars"
+
+[[symbol]]
+tex = 'C_{\mathrm{l}}'
+meaning = "the cost of lost commodity in dollars"
+
+[[symbol]]
+tex = 'C_{\mathrm{r}}'
+meaning = "the resultant costs in dollars"
+
+[[symbol]]
+tex = 'k_{\mathrm{c}}'
+meaning = "the rank that the cost column assigns"
+
+[[symbol]]
+tex = 'k_{\mathrm{i}}'
+meaning = "the rank that the injury column assigns"
+
+[[symbol]]
+tex = 'k'
+meaning = "the rank of the mishap, 0 for a close call to 4 for Type A"
+
+[[symbol]]
+tex = 't'
+meaning = "the cumulative test time in hours"
+
+[[symbol]]
+tex = '\theta(t)'
+meaning = "the expected number of failures by test time $t$"
+
+[[symbol]]
+tex = '\rho(t)'
+meaning = "the failure intensity in failures per hour"
+
+[[symbol]]
+tex = '\lambda'
+meaning = "the scale parameter of the Crow model"
+
+[[symbol]]
+tex = '\beta'
+meaning = "the growth parameter of the Crow model"
+
+[[symbol]]
+tex = 'm(H)'
+meaning = "the demonstrated mean time between failures at the end of test"
+
+[[symbol]]
+tex = 'X_{i}'
+meaning = "the cumulative test time at failure $i$"
+
+[[symbol]]
+tex = '\hat{\beta}'
+meaning = "the maximum likelihood estimate of the growth parameter"
+
+[[symbol]]
+tex = 'M'
+meaning = "a constant mean time between failures in hours"
+
+[[symbol]]
+tex = 'R(\tau)'
+meaning = "the probability of no failure in a mission of $\\tau$ hours"
+
+[[symbol]]
+tex = 'p'
+meaning = "the probability of the failure on one trial"
+
+[[symbol]]
+tex = 'n'
+meaning = "the number of trials"
+
+[[symbol]]
+tex = 'P_{n}'
+meaning = "the probability of at least one failure in $n$ trials"
+
+[[symbol]]
+tex = '\delta'
+meaning = "the largest accepted probability of a clean run when the fix is ineffective"
