@@ -4,6 +4,40 @@
 
 ## Last Updated
 
+**Date**: 2026-11-22 (first entry)
+**Task**: **Reference density pass on A391 to A394. Done, committed locally, not pushed, not published.**
+
+| Article | References | Thinly cited sections | Commit |
+|---|---|---|---|
+| A391, incident reporting | 61 to 70 | 17 to 2 | `dc3d668` |
+| A392, vehicle specification documents | 70 to 78 | 22 to 2 | `e767777` |
+| A393, mission planning and reporting | 63 to 66 | 35 to 3 | `3070664` |
+| A394, programme and financial management | 48 to 55 | 25 to 1 | `9142bda` |
+
+**What the pass did.**
+- **Citations in place.** Every quotation, figure, date and stated requirement now carries the citation of its document in its own paragraph. About 1,100 citations were added across the four, most of them to existing sources.
+- **Remaining thin sections.** Those still counted as thin are the generated notation sections, plus a few with nothing sourced to cite, such as an opening or a table that names its sources in a column.
+- **The audit's numbers count.** Its count of sections naming numbers rose, because the years inside citation labels count as numbers. No equation changed.
+
+**New sources, mostly worked instances of the document types described.**
+- **A391.** The NTSB report on SpaceShipTwo, the redacted Starliner Crewed Flight Test investigation report with NASA's release and a 2020 advisory, Peerally et al. 2017 on the limits of the five whys, ESA's alert system pages, and the ISO catalogue pages for the 2026 withdrawals.
+- **A392.** Mankins 1995 on technology readiness levels, from an archived NASA address, which the article had not read before. Also GAO-20-48G, the International Docking System Standard interface definition document, version 8.0 of the Electron guide, and three NASA software handbook pages.
+- **A393.** The minutes of the STS-100 Flight Readiness Review, read from page images and paraphrased only, NASA-STD-7009A, and the NASA standards catalogue page.
+- **A394.** NASA OIG audits IG-15-024 and IG-25-011, the European Court of Auditors report on Galileo, the NODIS listing that extends the interim directive to 1 August 2027, and three ECSS status pages.
+
+**Corrections forced by sources.**
+- **A391.** The Annex 13 subheading numbers can shift when a report omits a heading. The claim that most failures have several causes now has a source.
+- **A394.** The Agency Financial Report reconciles its prior-year column to a later budget, not the year reported. A disagreement is now stated: the GAO guide and NASA's EVM system description set the to-complete index threshold at 5 and 10 points.
+- **None removed.** No claim was removed.
+
+**Verification.** Lint, references, quotations, worked numbers and equations pass on all four. The quotation checks show no new unmatched or hand-transcription-only quotation. A full deploy gate ran on a scratch copy of the committed tree with all four as posts: 390 posts, 0 verifier warnings, the build, and a rendered audit of 558 pages with no findings.
+
+**Gaps that remain, disclosed in the articles.** These were not found publicly: Sadin 1989, NASA programme-level requirements with minimum success criteria, a NASA flight plan, the Shuttle launch commit criteria, an as-built parts list, and the ESA alert operating procedure.
+
+**Next in the usual order.** Publication readiness, then pathological language, the source-database import and the full URL check. Not started.
+
+## Previous Report (2026-11-21, second entry)
+
 **Date**: 2026-11-21 (second entry)
 **Task**: **Equation density pass on A391 to A394. Done, committed locally, not pushed, not published.** A386 is live, confirmed below.
 
