@@ -1,6 +1,6 @@
 # Equation classification for A392. Read by `python3 _lib/equations.py`.
 
-caution = "All four equations take masses in one consistent unit. The first three apply to dry mass only, and the percentage margin of the second is defined with the basic mass in the denominator. The fourth applies to the early study phases that its source governs."
+caution = "Equations 1 to 4 take masses in one consistent unit. The first three apply to dry mass only, and the percentage margin of the second is defined with the basic mass in the denominator. The fourth and the ninth apply to the early study phases that their source governs, and the ninth covers one manoeuvre at one specific impulse. Equations 6, 7, 8 and 11 hold in any consistent set of units, with the standard acceleration of gravity of 9.80665 metres per second squared. The symbol g of Equation 3 is a growth fraction and differs from the standard acceleration of gravity, and the masses of Equation 8 differ from the equipment masses of Equation 4. Equation 10 assumes a normal dispersion guarded on one side, and Equation 12 assumes independent flights of equal reliability."
 
 [[equation]]
 tag = 1
@@ -33,6 +33,70 @@ title = "Bespoke Total Dry Mass Under Two Layers of Margin"
 gloss = "The author's expression of the ESA rules, in which a system margin applies to the sum of the equipment masses after each has received its own maturity margin."
 cite = []
 digest = "6ea606e52e0576a3"
+
+[[equation]]
+tag = 5
+class = "standard"
+title = "Unit Conversion"
+gloss = "A value in a United States customary unit, multiplied by the tabulated factor, gives the value in the corresponding SI unit."
+cite = ["nist_sp_811_2008"]
+digest = "57dd7a66bc5d8d06"
+
+[[equation]]
+tag = 6
+class = "standard"
+title = "Rocket Thrust Equation"
+gloss = "The thrust of a rocket is the momentum flux of its exhaust plus the exit area times the excess of the exit pressure over the ambient pressure."
+cite = ["agency_nasa_rocket_thrust_equation"]
+digest = "597a4bd32626db6e"
+
+[[equation]]
+tag = 7
+class = "standard"
+title = "Specific Impulse"
+gloss = "Specific impulse is the thrust divided by the weight flow of propellant, with the standard acceleration of gravity converting mass flow to weight flow."
+cite = ["agency_nasa_specific_impulse", "nist_sp_811_2008"]
+digest = "e9e2eee4196b2086"
+
+[[equation]]
+tag = 8
+class = "standard"
+title = "Ideal Rocket Equation"
+gloss = "The ideal change of velocity is the effective exhaust velocity times the natural logarithm of the mass ratio, neglecting drag and gravity."
+cite = ["agency_nasa_rocket_equation"]
+digest = "f5aa75713f957cd3"
+
+[[equation]]
+tag = 9
+class = "bespoke"
+title = "Bespoke Propellant Load Under the ESA Study Margins"
+gloss = "The author's expression of the ESA rules for one manoeuvre at one specific impulse, in which the rocket equation runs from the total dry mass at launch, the velocity change carries its margin and the residuals are added after the calculation."
+cite = []
+digest = "2f58bd9ce6df76cb"
+
+[[equation]]
+tag = 10
+class = "bespoke"
+title = "Bespoke Performance Confidence Under a Normal Dispersion"
+gloss = "The author's reading of a reserve of z standard deviations, which assumes a normal dispersion of performance guarded on the side of shortfall only."
+cite = []
+digest = "97366297c3a6578f"
+
+[[equation]]
+tag = 11
+class = "standard"
+title = "Thrust to Weight Ratio"
+gloss = "The ratio of thrust to weight equals the acceleration that the thrust alone gives, in units of the standard acceleration of gravity."
+cite = ["agency_nasa_thrust_to_weight"]
+digest = "2065fea528d1fda8"
+
+[[equation]]
+tag = 12
+class = "bespoke"
+title = "Bespoke Lower Bound on Reliability from a Run of Successes"
+gloss = "The author's bound on the reliability that a run of n successes demonstrates at confidence C, which assumes independent flights of equal reliability."
+cite = []
+digest = "ba8de213de42f84f"
 
 [[symbol]]
 tex = 'M_{\mathrm{B}}'
@@ -73,3 +137,103 @@ meaning = "the estimated mass of equipment $i$ before any margin"
 [[symbol]]
 tex = 'k_{i}'
 meaning = "the design maturity margin of equipment $i$ as a fraction"
+
+[[symbol]]
+tex = 'x_{\mathrm{US}}'
+meaning = "the numerical value of a quantity in a United States customary unit"
+
+[[symbol]]
+tex = 'c'
+meaning = "the conversion factor to the corresponding SI unit"
+
+[[symbol]]
+tex = 'x_{\mathrm{SI}}'
+meaning = "the converted numerical value in the SI unit"
+
+[[symbol]]
+tex = 'F'
+meaning = "the thrust"
+
+[[symbol]]
+tex = '\dot{m}'
+meaning = "the mass flow rate of propellant"
+
+[[symbol]]
+tex = 'V_{e}'
+meaning = "the velocity of the exhaust at the nozzle exit"
+
+[[symbol]]
+tex = 'A_{e}'
+meaning = "the area of the nozzle exit"
+
+[[symbol]]
+tex = 'p_{e}'
+meaning = "the pressure of the exhaust at the nozzle exit"
+
+[[symbol]]
+tex = 'p_{0}'
+meaning = "the pressure of the surrounding air"
+
+[[symbol]]
+tex = 'I_{\mathrm{sp}}'
+meaning = "the specific impulse in seconds"
+
+[[symbol]]
+tex = 'g_{0}'
+meaning = "the standard acceleration of gravity, 9.80665 metres per second squared"
+
+[[symbol]]
+tex = '\Delta u'
+meaning = "the change of velocity"
+
+[[symbol]]
+tex = 'm_{0}'
+meaning = "the mass at ignition"
+
+[[symbol]]
+tex = 'm_{1}'
+meaning = "the mass at the end of the burn"
+
+[[symbol]]
+tex = 'm_{\mathrm{p}}'
+meaning = "the propellant mass to load"
+
+[[symbol]]
+tex = 'r'
+meaning = "the propellant residual as a fraction of the calculated propellant"
+
+[[symbol]]
+tex = '\delta'
+meaning = "the margin on velocity change as a fraction"
+
+[[symbol]]
+tex = 'P'
+meaning = "the probability of reaching the target orbit"
+
+[[symbol]]
+tex = '\Phi'
+meaning = "the cumulative distribution function of the standard normal distribution"
+
+[[symbol]]
+tex = 'z'
+meaning = "the number of standard deviations that the reserve covers"
+
+[[symbol]]
+tex = 'W'
+meaning = "the weight of the vehicle"
+
+[[symbol]]
+tex = 'a'
+meaning = "the acceleration that the thrust alone would give the vehicle"
+
+[[symbol]]
+tex = 'R_{\mathrm{L}}'
+meaning = "the lower bound on reliability"
+
+[[symbol]]
+tex = 'C'
+meaning = "the level of confidence as a fraction"
+
+[[symbol]]
+tex = 'n'
+meaning = "the number of consecutive successful flights"

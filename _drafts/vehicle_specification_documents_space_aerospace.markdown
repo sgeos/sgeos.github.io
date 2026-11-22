@@ -2046,9 +2046,11 @@ The block for the Atlas V booster reads as follows in Revision 11.
 "Propellant: 284,089-kg (626,309 lbs) LO2 & RP-1"
 "Inert Mass: 21,054 kg (46,416 lbs)"
 "SL 100% Thrust = 3,827 kN (860,309 lbf), ISP = 311.3 s"
+"Vac 100% Thrust = 4,152 kN, (933,369 lbf) ISP = 337.8 s"
 In that block LO2 is liquid oxygen,
 RP-1 is the kerosene fuel,
-SL is sea level
+SL is sea level,
+Vac is vacuum
 and ISP is specific impulse.
 Each thrust carries its condition,
 and inert mass and propellant mass stand apart.
@@ -2079,11 +2081,193 @@ and nine times those values is 7,605 kilonewtons and 1,710,000 pounds of force.
 The prose is therefore consistent with the engine figure and the table is the odd one.
 Which value is correct the author cannot say.
 
+A unit conversion sharpens the comparison.
+Let $x\_{\mathrm{US}}$ be the numerical value of a quantity in a United States customary unit,
+$c$ the factor from that unit to the corresponding unit of the International System of Units,
+SI,
+and $x\_{\mathrm{SI}}$ the converted value.
+The guide to the SI of the National Institute of Standards and Technology,
+NIST,
+sets out the procedure and tabulates the factors.
+
+$$
+x_{\mathrm{SI}} = c \, x_{\mathrm{US}}
+\tag{5}
+$$
+
+[NIST 2008][nist_sp_811_2008]
+
+The NIST guide gives 4.448222 newtons for one pound of force
+and exactly 0.3048 metres for one foot.
+At that factor the 1,710,000 pounds of force that the prose and the table share convert to 7,606 kilonewtons,
+which matches the prose to within the rounding of the engine figure.
+The 7,686 kilonewtons of the table convert back to about 1.728 million pounds of force,
+a figure that the guide prints nowhere.
+The table therefore disagrees with itself,
+since its two figures cannot both describe one thrust.
+The same factor takes the 220,500 pounds of force of the second stage to 981 kilonewtons,
+as the table states.
+The Electron guide shows a smaller drift of the same kind.
+It gives its sea-level engine as 5,600 pounds of force and 24 kilonewtons,
+where the conversion gives 24.9 kilonewtons.
+
 The lesson does not depend on the answer.
 A document that states a quantity in two places can come to state two quantities.
 A sheet should give each value once,
 with its condition and its source,
 and should refer to that one place from everywhere else.
+
+### How the Parameters Relate
+
+The parameters of a vehicle description are not independent.
+Three standard relations of rocket propulsion tie them together,
+and a reader can use them to check one value of a sheet against another
+or to recover a value that the sheet omits.
+The educational pages of NASA's Glenn Research Center state all three,
+and the forms below follow their notation with small changes.
+
+The first is the thrust equation.
+Let $F$ be the thrust,
+$\dot{m}$ the mass flow rate of propellant,
+$V\_{e}$ the velocity of the exhaust at the exit of the nozzle,
+$A\_{e}$ the area of that exit,
+$p\_{e}$ the pressure of the exhaust at the exit
+and $p\_{0}$ the pressure of the surrounding air.
+In SI units these are newtons,
+kilograms per second,
+metres per second,
+square metres
+and pascals,
+and any consistent set of units serves.
+
+$$
+F = \dot{m} \, V_{e} + A_{e} \left( p_{e} - p_{0} \right)
+\tag{6}
+$$
+
+[NASA Glenn Thrust][agency_nasa_rocket_thrust_equation]
+
+The equation explains why a thrust needs its condition.
+At one operating point the flow,
+the exhaust velocity
+and the exit pressure stay fixed,
+and only the pressure of the air changes.
+The thrust in vacuum therefore exceeds the thrust at sea level by the exit area times the sea-level pressure,
+which the same NASA pages give as 14.7 pounds per square inch
+[NASA Glenn Air Properties][agency_nasa_air_properties].
+The maker's sheet for the RS-25,
+described below,
+gives 418,000 pounds of force at sea level and 512,300 in vacuum,
+both at the 109 percent power level.
+The difference of 94,300 pounds of force implies an exit area of 6,415 square inches,
+which is the area of a circle 90.4 inches across.
+The sheet gives the engine a width of 96 inches,
+and an exit of that size fits within it.
+The author takes the width to be the largest dimension across the engine,
+which the sheet does not say.
+
+The second relation defines specific impulse.
+Let $I\_{\mathrm{sp}}$ be the specific impulse in seconds
+and $g\_{0}$ the standard acceleration of gravity,
+which the NIST guide gives as exactly 9.80665 metres per second squared.
+
+$$
+I_{\mathrm{sp}} = \frac{F}{\dot{m} \, g_{0}}
+\tag{7}
+$$
+
+[NASA Glenn Specific Impulse][agency_nasa_specific_impulse]
+[NIST 2008][nist_sp_811_2008]
+
+Specific impulse is the ratio of the thrust to the weight flow of propellant,
+so at a fixed flow it varies in proportion to the thrust.
+The Atlas V block passes that test.
+Its vacuum thrust exceeds its sea-level thrust by a factor of 1.0849,
+and its vacuum specific impulse exceeds its sea-level value by a factor of 1.0851.
+The same proportion recovers a value that the RS-25 sheet omits.
+The sheet states a specific impulse only in vacuum,
+at 452.3 seconds,
+and its two thrusts at one power level imply a sea-level specific impulse of 369.0 seconds.
+The relation also tests a burn time.
+The Electron guide gives its second-stage engine 5,800 pounds of force in vacuum and a specific impulse of 343 seconds,
+and it gives the stage about 2,000 kilograms of propellant and a burn of about five minutes.
+At full thrust the flow is 7.67 kilograms per second,
+which exhausts 2,000 kilograms in 261 seconds,
+or about four and a third minutes.
+All of these inputs are approximate,
+and the guide does not say whether the engine throttles,
+so the gap of some 40 seconds is not by itself an error.
+It shows that the four values constrain one another,
+and that a reader can check a sheet which states all four against itself.
+
+The third relation is the ideal rocket equation,
+which neglects drag and gravity.
+Let $\Delta u$ be the change of velocity in metres per second,
+$m\_{0}$ the mass at ignition
+and $m\_{1}$ the mass at the end of the burn,
+both in kilograms.
+NASA's page calls the ratio of the two the mass ratio.
+
+$$
+\Delta u = I_{\mathrm{sp}} \, g_{0} \ln \frac{m_{0}}{m_{1}}
+\tag{8}
+$$
+
+[NASA Glenn Rocket Equation][agency_nasa_rocket_equation]
+
+The equation needs the inert mass and the propellant mass separately,
+together with a specific impulse at a stated condition.
+The Atlas V block supplies all three for the booster.
+Its inert mass of 21,054 kilograms and its propellant of 284,089 kilograms give a mass ratio of 14.49,
+and propellant makes up 93.1 percent of the loaded stage.
+At the sea-level specific impulse of 311.3 seconds,
+the booster alone would gain an ideal 8,162 metres per second.
+The figure describes no flight,
+since the real booster carries an upper stage and a payload,
+loses velocity to gravity and drag,
+and gains specific impulse as it climbs.
+It shows only that the block holds the inputs of the equation.
+The Electron card gives a lift-off mass for the whole vehicle and no inert mass for either of its two main stages,
+so a reader cannot apply the equation to either stage,
+and a guide that omits specific impulse leaves the equation without its other input.
+
+The same equation carries the margins of the ESA study rules described under mass properties.
+The rules base the propellant on the total dry mass at launch,
+apply a margin to the effective velocity change of each manoeuvre
+and add 2 percent of the calculated propellant as residuals.
+Let $m\_{\mathrm{p}}$ be the propellant to load,
+$\delta$ the margin on velocity change as a fraction
+and $r$ the residual fraction.
+The document prints no formula.
+For one manoeuvre at one specific impulse,
+the author writes its rules as one expression
+and takes the total dry mass at launch as the mass at the end of the burn.
+
+$$
+\begin{aligned}
+m_{\mathrm{p}} &= \left( 1 + r \right) M_{\mathrm{D}} \\
+&\quad \times \left[ \exp \left( \frac{\left( 1 + \delta \right) \Delta u}{I_{\mathrm{sp}} \, g_{0}} \right) - 1 \right]
+\end{aligned}
+\tag{9}
+$$
+
+[ESA 2012][esa_margin_philosophy_2012]
+
+Consider the spacecraft of the earlier example,
+whose total dry mass at launch came to 480 kilograms,
+with one accurately calculated manoeuvre of 1,000 metres per second
+that takes the margin of 5 percent.
+At an assumed specific impulse of 300 seconds,
+the calculated propellant is 205.9 kilograms,
+the residuals add 4.1 kilograms
+and the load comes to 210.0 kilograms.
+Without the margin on velocity change the calculated propellant would be 194.3 kilograms.
+The rules then size the tanks for at least 10 percent more than the total propellant.
+The expression follows the order of the rules,
+which add the residuals after the calculation,
+although the residuals in fact remain aboard at the end of the burn.
+A real budget also sums several manoeuvres,
+each with its own margin.
 
 ### How Performance Is Stated
 
@@ -2122,6 +2306,30 @@ The Vulcan guide defines its mass in the same inclusive way and then states its 
 "Propellant reserves are held back to cover estimated 2.33-sigma Vulcan Centaur performance dispersions."
 The legacy Atlas V guide explains the figure.
 "Historically, commercial Atlas missions have been designed with a 2.33-sigma performance confidence level (99% probability of achieving target orbit elements within guidance injection accuracy)."
+The two figures agree if the dispersion of performance follows a normal distribution
+and the reserve guards against a shortfall only.
+That reading is the author's,
+and neither guide states a distribution.
+Let $z$ be the number of standard deviations that the reserve covers,
+$\Phi$ the cumulative distribution function of the standard normal distribution
+and $P$ the probability of reaching the target orbit.
+The author writes the reading as follows.
+
+$$
+P = \Phi \left( z \right)
+\tag{10}
+$$
+
+[NIST e-Handbook][nist_ehandbook_normal_cdf]
+
+The table of the standard normal distribution in the NIST statistical handbook gives 0.49010 for the area between zero and 2.33,
+so that $\Phi\left( 2.33 \right)$ is 0.99010,
+which matches the 99 percent of the Atlas V guide.
+The same table puts the one-sided point for 99 percent at 2.326.
+A reserve that guarded against a shortfall and an excess alike would need 2.576 standard deviations for the same probability.
+The 2.33 of the two guides therefore marks a one-sided level of confidence,
+and a sheet that states a confidence level should say which side it covers.
+
 The Electron guide states no margin,
 no confidence level
 and no definition of what its payload mass includes.
@@ -2219,6 +2427,28 @@ approximate value in prose.
 The manual does not reconcile them,
 and it does not say whether they describe different conditions or differ only by rounding.
 
+The choice among them carries into any quantity derived from the thrust.
+Let $W$ be the weight of the vehicle
+and $a$ the acceleration that the thrust alone would give it,
+with $F$ and $W$ in the same unit.
+NASA's page on the ratio of thrust to weight relates the two,
+and it notes that a rocket must develop more thrust than its weight in order to lift off.
+
+$$
+\frac{F}{W} = \frac{a}{g_{0}}
+\tag{11}
+$$
+
+[NASA Glenn Thrust to Weight][agency_nasa_thrust_to_weight]
+
+The manual gives a gross weight before launch of about 6,094,073 pounds.
+Against it the 7,610,000 pounds of the figure give a ratio of 1.249,
+and the 7,650,000 pounds of the performance section give 1.255.
+The difference is small,
+but a sheet that states the ratio should name the thrust behind it.
+The weight should carry its event as well,
+because the manual's own category of buildup and holddown propellant shows that the vehicle burns propellant before it rises.
+
 Three other forms in the manual are worth copying.
 The propellant of each stage has its own table,
 and the text explains that the tables
@@ -2282,10 +2512,16 @@ Specific impulse is absent,
 as it is from most of the user's guides.
 
 The guide also shows how converted values drift.
-The edition of 2022 prints the same height with a different conversion
+The edition of 2022 prints the same height with a different metric value
 [NASA 2022b][agency_nasa_sls_reference_guide_2022].
 "Height: 322.4 ft. (98.3 m)"
 The customary value did not change between the editions and the metric value did.
+The exact factor for the foot gives 98.2675 metres,
+so both editions round one conversion,
+and they differ only in how many digits they keep.
+The NIST guide asks that a converted value keep a rounding error consistent with that of the original.
+By that rule the four significant digits of 322.4 feet call for 98.27 metres,
+and the 98.3 metres of 2022 discards one.
 A sheet should state which unit is the source and which is the conversion.
 
 ### Engine Data Sheets
@@ -2413,6 +2649,30 @@ namely a prediction from the design,
 a prediction updated with flight history
 and a record computed from flights.
 A sheet that states reliability should say which of the three it means.
+
+A run of successes,
+such as the 74 consecutive flights of Ariane 4,
+demonstrates less than its length suggests.
+If each flight succeeds independently with the same probability $R$,
+a run of $n$ successes has probability $R^{n}$.
+Let $C$ be a level of confidence as a fraction
+and $R\_{\mathrm{L}}$ the lowest reliability under which a run of $n$ successes keeps a probability of at least $1 - C$.
+None of the guides states such a bound.
+The author writes it as follows,
+under the assumption of independent flights of equal reliability.
+
+$$
+R_{\mathrm{L}} = \left( 1 - C \right)^{1/n}
+\tag{12}
+$$
+
+At a confidence of 90 percent,
+the 74 flights demonstrate a reliability of at least 0.969.
+At 50 percent the bound is 0.991.
+Even these bounds flatter the record,
+because a run chosen by its own end points excludes failures by construction.
+A sheet that gives a record should therefore give the count of flights and of failures,
+from which a reader can compute a bound of this kind.
 
 ### The Interface Control Document and the Questionnaire
 
@@ -2790,7 +3050,10 @@ and the text names each as one where it appears.
 - That the three bases of a mass value in the defence handbook match the letters of the AIAA table.
 - That the two regimes both layer an item allowance beneath a system margin and differ in the base of the second layer.
 - That the formula for total dry mass expresses the ESA rules,
-  which the document states in words.
+  which the document states in words,
+  and that the expression for the propellant load does so for one manoeuvre at one specific impulse.
+- That the 2.33 standard deviations of the Vulcan and Atlas V guides describe a normal dispersion guarded on one side,
+  and that a run of successes bounds reliability as the author's expression states under independent flights of equal reliability.
 - That the European review of design has no counterpart by name in the defence list of methods,
   and that a change of supplier alone moves a product to category C.
 - That level 6 on NASA's scale corresponds to level 7 on the ISO scale.
@@ -2801,6 +3064,7 @@ and the text names each as one where it appears.
   and that the bus table is a catalogue template.
 - That the thrust in the Saturn figure is in pounds,
   and that the Falcon table and not the Falcon prose holds the odd value.
+- That the width on the RS-25 sheet is the largest dimension across the engine.
 
 **The author's view.**
 The list of twelve shared elements with its thirteenth,
@@ -2832,8 +3096,8 @@ None of them is a requirement of any standard.
   It does not teach requirements analysis,
   mass estimation,
   trajectory design
-  or the calculation of propellant,
-  and it prints no equation of propulsion.
+  or the calculation of propellant.
+  It states the standard relations of propulsion only to show how the values of a sheet constrain one another.
 - **Structural margins.**
   Factors of safety and margins of safety in the structural sense are a separate subject.
 - **Test levels.**
@@ -2905,12 +3169,12 @@ and its writer does best to borrow the discipline of the two practices nearest t
 
 <!-- Equations generated by _lib/equations.py from _sources/equations/. Edit the data file and regenerate. Do not edit this section by hand. -->
 
-This section collects the 4 display equations of the article in the order they appear,
+This section collects the 12 display equations of the article in the order they appear,
 each under its number and reproduced exactly as it stands in the text.
 A title in bold names an established result,
 and a title in italics beginning with the word Bespoke names a construction made for this analysis.
-Of the 4, 3 are established and 1 are bespoke.
-All four equations take masses in one consistent unit. The first three apply to dry mass only, and the percentage margin of the second is defined with the basic mass in the denominator. The fourth applies to the early study phases that its source governs.
+Of the 12, 8 are established and 4 are bespoke.
+Equations 1 to 4 take masses in one consistent unit. The first three apply to dry mass only, and the percentage margin of the second is defined with the basic mass in the denominator. The fourth and the ninth apply to the early study phases that their source governs, and the ninth covers one manoeuvre at one specific impulse. Equations 6, 7, 8 and 11 hold in any consistent set of units, with the standard acceleration of gravity of 9.80665 metres per second squared. The symbol g of Equation 3 is a growth fraction and differs from the standard acceleration of gravity, and the masses of Equation 8 differ from the equipment masses of Equation 4. Equation 10 assumes a normal dispersion guarded on one side, and Equation 12 assumes independent flights of equal reliability.
 
 **Equation 1, Predicted Mass.**
 The predicted mass of an item is its basic mass plus its mass growth allowance.
@@ -2947,6 +3211,79 @@ M_{\mathrm{D}} = \left( 1 + s \right) \sum_{i} m_{i} \left( 1 + k_{i} \right)
 \tag{4}
 $$
 
+**Equation 5, Unit Conversion.**
+A value in a United States customary unit, multiplied by the tabulated factor, gives the value in the corresponding SI unit.
+[NIST 2008][nist_sp_811_2008]
+
+$$
+x_{\mathrm{SI}} = c \, x_{\mathrm{US}}
+\tag{5}
+$$
+
+**Equation 6, Rocket Thrust Equation.**
+The thrust of a rocket is the momentum flux of its exhaust plus the exit area times the excess of the exit pressure over the ambient pressure.
+[NASA Glenn Thrust][agency_nasa_rocket_thrust_equation]
+
+$$
+F = \dot{m} \, V_{e} + A_{e} \left( p_{e} - p_{0} \right)
+\tag{6}
+$$
+
+**Equation 7, Specific Impulse.**
+Specific impulse is the thrust divided by the weight flow of propellant, with the standard acceleration of gravity converting mass flow to weight flow.
+[NASA Glenn Specific Impulse][agency_nasa_specific_impulse]
+[NIST 2008][nist_sp_811_2008]
+
+$$
+I_{\mathrm{sp}} = \frac{F}{\dot{m} \, g_{0}}
+\tag{7}
+$$
+
+**Equation 8, Ideal Rocket Equation.**
+The ideal change of velocity is the effective exhaust velocity times the natural logarithm of the mass ratio, neglecting drag and gravity.
+[NASA Glenn Rocket Equation][agency_nasa_rocket_equation]
+
+$$
+\Delta u = I_{\mathrm{sp}} \, g_{0} \ln \frac{m_{0}}{m_{1}}
+\tag{8}
+$$
+
+*Equation 9, Bespoke Propellant Load Under the ESA Study Margins.*
+The author's expression of the ESA rules for one manoeuvre at one specific impulse, in which the rocket equation runs from the total dry mass at launch, the velocity change carries its margin and the residuals are added after the calculation.
+
+$$
+\begin{aligned}
+m_{\mathrm{p}} &= \left( 1 + r \right) M_{\mathrm{D}} \\
+&\quad \times \left[ \exp \left( \frac{\left( 1 + \delta \right) \Delta u}{I_{\mathrm{sp}} \, g_{0}} \right) - 1 \right]
+\end{aligned}
+\tag{9}
+$$
+
+*Equation 10, Bespoke Performance Confidence Under a Normal Dispersion.*
+The author's reading of a reserve of z standard deviations, which assumes a normal dispersion of performance guarded on the side of shortfall only.
+
+$$
+P = \Phi \left( z \right)
+\tag{10}
+$$
+
+**Equation 11, Thrust to Weight Ratio.**
+The ratio of thrust to weight equals the acceleration that the thrust alone gives, in units of the standard acceleration of gravity.
+[NASA Glenn Thrust to Weight][agency_nasa_thrust_to_weight]
+
+$$
+\frac{F}{W} = \frac{a}{g_{0}}
+\tag{11}
+$$
+
+*Equation 12, Bespoke Lower Bound on Reliability from a Run of Successes.*
+The author's bound on the reliability that a run of n successes demonstrates at confidence C, which assumes independent flights of equal reliability.
+
+$$
+R_{\mathrm{L}} = \left( 1 - C \right)^{1/n}
+\tag{12}
+$$
+
 ### Notation
 
 - $M_{\mathrm{B}}$, the basic mass
@@ -2959,6 +3296,31 @@ $$
 - $s$, the system level mass margin as a fraction
 - $m_{i}$, the estimated mass of equipment $i$ before any margin
 - $k_{i}$, the design maturity margin of equipment $i$ as a fraction
+- $x_{\mathrm{US}}$, the numerical value of a quantity in a United States customary unit
+- $c$, the conversion factor to the corresponding SI unit
+- $x_{\mathrm{SI}}$, the converted numerical value in the SI unit
+- $F$, the thrust
+- $\dot{m}$, the mass flow rate of propellant
+- $V_{e}$, the velocity of the exhaust at the nozzle exit
+- $A_{e}$, the area of the nozzle exit
+- $p_{e}$, the pressure of the exhaust at the nozzle exit
+- $p_{0}$, the pressure of the surrounding air
+- $I_{\mathrm{sp}}$, the specific impulse in seconds
+- $g_{0}$, the standard acceleration of gravity, 9.80665 metres per second squared
+- $\Delta u$, the change of velocity
+- $m_{0}$, the mass at ignition
+- $m_{1}$, the mass at the end of the burn
+- $m_{\mathrm{p}}$, the propellant mass to load
+- $r$, the propellant residual as a fraction of the calculated propellant
+- $\delta$, the margin on velocity change as a fraction
+- $P$, the probability of reaching the target orbit
+- $\Phi$, the cumulative distribution function of the standard normal distribution
+- $z$, the number of standard deviations that the reserve covers
+- $W$, the weight of the vehicle
+- $a$, the acceleration that the thrust alone would give the vehicle
+- $R_{\mathrm{L}}$, the lower bound on reliability
+- $C$, the level of confidence as a fraction
+- $n$, the number of consecutive successful flights
 
 ## References
 
@@ -3018,6 +3380,13 @@ $$
 - [Reference, NASA 2023b, NASA-STD-6016C with Change 1, Standard Materials and Processes Requirements for Spacecraft][agency_nasa_std_6016c]
 - [Reference, NASA 2025a, GSFC-STD-1000 Revision I, Rules for the Design, Development, Verification, and Operation of Flight Systems][agency_nasa_gsfc_std_1000i]
 - [Reference, NASA 2025b, Space Launch System Reference Guide for Artemis II, October 2025][agency_nasa_sls_reference_guide_2025]
+- [Reference, NASA Glenn Air Properties, Air Properties Definitions, Beginners Guide to Aeronautics][agency_nasa_air_properties]
+- [Reference, NASA Glenn Rocket Equation, Ideal Rocket Equation, Beginners Guide to Aeronautics][agency_nasa_rocket_equation]
+- [Reference, NASA Glenn Specific Impulse, Specific Impulse, Beginners Guide to Aeronautics][agency_nasa_specific_impulse]
+- [Reference, NASA Glenn Thrust, Rocket Thrust Equation, Beginners Guide to Aeronautics][agency_nasa_rocket_thrust_equation]
+- [Reference, NASA Glenn Thrust to Weight, Thrust to Weight Ratio, Beginners Guide to Aeronautics][agency_nasa_thrust_to_weight]
+- [Reference, NIST 2008, NIST Special Publication 811, Guide for the Use of the International System of Units (SI), 2008 Edition][nist_sp_811_2008]
+- [Reference, NIST e-Handbook, NIST/SEMATECH e-Handbook of Statistical Methods, Section 1.3.6.7.1, Cumulative Distribution Function of the Standard Normal Distribution][nist_ehandbook_normal_cdf]
 - [Reference, Rocket Lab 2022, Electron Payload User's Guide, Version 7.0][rocket_lab_electron_pug_7]
 - [Reference, SAE 2019, SAE EIA-649C, Configuration Management Standard, Publisher's Page][sae_eia_649c]
 - [Reference, SpaceX 2025, Falcon User's Guide, Version 8][spacex_falcon_users_guide_v8]
@@ -3026,6 +3395,7 @@ $$
 - [Related Post, Safety-Critical Software, Aerospace, Programming Languages, and Information Technology Co-Development: Safety-Critical Software][related_post_safety_critical_software]
 - [Research, Sadin, Povinelli and Rosen 1989, The NASA Technology Push Towards Future Space Mission Systems][research_sadin_1989]
 
+[agency_nasa_air_properties]: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/air-properties-definitions/
 [agency_nasa_apollo_11_mission_report]: https://ntrs.nasa.gov/api/citations/19710015566/downloads/19710015566.pdf
 [agency_nasa_apollo_4_press_kit]: https://ntrs.nasa.gov/api/citations/19670031260/downloads/19670031260.pdf
 [agency_nasa_banke_2010]: https://www.nasa.gov/aeronautics/technology-readiness-levels-demystified/
@@ -3033,6 +3403,8 @@ $$
 [agency_nasa_hdbk_2203]: https://swehb.nasa.gov/display/SWEHBVD/5.16+-+VDD+-+Version+Description+Document
 [agency_nasa_npr_7123_1d]: https://nodis3.gsfc.nasa.gov/npg_img/N_PR_7123_001D_/N_PR_7123_001D_.pdf
 [agency_nasa_npr_7150_2d]: https://nodis3.gsfc.nasa.gov/npg_img/N_PR_7150_002D_/N_PR_7150_002D_.pdf
+[agency_nasa_rocket_equation]: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/ideal-rocket-equation/
+[agency_nasa_rocket_thrust_equation]: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust-equation/
 [agency_nasa_rs25_fact_sheet]: https://www.nasa.gov/wp-content/uploads/2020/09/final_sls_rs25_fact_sheet_508_07312015.pdf
 [agency_nasa_saturn_v_flight_manual_sa503]: https://ntrs.nasa.gov/api/citations/19750063889/downloads/19750063889.pdf
 [agency_nasa_seh_expanded_vol1]: https://ntrs.nasa.gov/api/citations/20170007238/downloads/20170007238.pdf
@@ -3040,9 +3412,11 @@ $$
 [agency_nasa_sls_reference_guide_2022]: https://www.nasa.gov/wp-content/uploads/2022/03/sls-reference-guide-2022-v2-508-0.pdf
 [agency_nasa_sls_reference_guide_2025]: https://www.nasa.gov/wp-content/uploads/2026/01/sls-5558-artemis-ii-sls-reference-guide-final-review-508-012026.pdf
 [agency_nasa_sp_2016_6105_rev2]: https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf
+[agency_nasa_specific_impulse]: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/
 [agency_nasa_std_0005]: https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa_std_0005_inactive_for_new_design_2015_03_09.pdf
 [agency_nasa_std_6016c]: https://standards.nasa.gov/sites/default/files/standards/NASA/C-w/Change-1/1/2023-11-15-NASA-STD-6016C-w-Chg-1-Final_0.pdf
 [agency_nasa_std_8739_10]: https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-std-873910.pdf
+[agency_nasa_thrust_to_weight]: https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/thrust-to-weight-ratio/
 [agency_nasa_tis_as506]: https://ntrs.nasa.gov/api/citations/19700011707/downloads/19700011707.pdf
 [agency_nasa_tm_20240014203]: https://ntrs.nasa.gov/api/citations/20240014203/downloads/11-15-24%2020240014203.pdf
 [agency_nasa_tra_guide]: https://ntrs.nasa.gov/api/citations/20205003605/downloads/%20SP-20205003605%20TRA%20BP%20Guide%20FINAL.pdf
@@ -3082,6 +3456,8 @@ $$
 [mil_std_1374a_notice_3]: https://everyspec.com/MIL-STD/MIL-STD-1300-1399/download.php?spec=MIL-STD-1374A_NOTICE-3.029237.pdf
 [mil_std_31000b]: https://everyspec.com/MIL-STD/MIL-STD-10000-and-Up/download.php?spec=MIL-STD-31000B.055788.pdf
 [mil_std_961e]: https://everyspec.com/MIL-STD/MIL-STD-0900-1099/download.php?spec=MIL-DTD-961E_CHG-4.057000.pdf
+[nist_ehandbook_normal_cdf]: https://www.itl.nist.gov/div898/handbook/eda/section3/eda3671.htm
+[nist_sp_811_2008]: https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf
 [related_post_safety_critical_software]: {% post_url 2026-07-21-safety_critical_software %}
 [research_sadin_1989]: https://doi.org/10.1016/0094-5765(89)90054-4
 [rocket_lab_electron_pug_7]: https://rocketlabusa.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf
