@@ -11,6 +11,31 @@ resuming agent. Read it first, validate it, then read the live channels.
 ## Validity
 
 - **Branch**: `master`
+- **Parent commit** (the repository state this handoff describes): `3b95fb2`
+- **Written**: 2026-11-21, by the master blog session on Claude Opus 5.5, after the equation density pass on A391 to
+  A394. This file's own commit sits directly on top, so `git rev-parse HEAD~1` must print `3b95fb2...` for this handoff
+  to be valid. `python3 _lib/blog.py handoff` makes that comparison.
+- **Tree at write**: clean for the master session. The untracked `multi_agent_space_simulation_*` drafts and
+  `_sources/equations/A387.toml` and `A388.toml` belong to two sister sessions. **Do not edit, stage, commit, move,
+  number or date them.**
+- **PUSH STATE.** `origin/master` is `c95e535`, the A386 publication. The equation pass commits and this file's commit
+  are local and unpushed.
+- **PUBLICATION STATE.** A1 to A386 are published, and A386 is confirmed live. A391 to A394 are reviewed drafts with
+  their equation passes done.
+
+## Resume Here
+
+**Nothing is in flight.** Wait for the operator. The latest report is `REVERSE_PROMPT.md`, second entry of
+2026-11-21. Passes not yet run on A391 to A394, in the operator's usual order after equations, are reference density,
+publication readiness, pathological language, source-database import and the full URL check. Run none of them without
+the operator's word. Open decisions are in the entries of 2026-11-21 and 2026-11-18.
+
+`tmp/EQUATION_PASS_BRIEF.md` is the brief that the equation pass used. `tmp/gate_a391_a394/` is a scratch gate copy
+that the sandbox would not delete. It is ignored by git and may be removed.
+
+## Validity (superseded, written 2026-11-21 after publishing A386, parent `a4cd12e`)
+
+- **Branch**: `master`
 - **Parent commit** (the repository state this handoff describes): `a4cd12e`
 - **Written**: 2026-11-21, by the master blog session on Claude Opus 5.5, after publishing A386. This file's own commit
   sits directly on top, so `git rev-parse HEAD~1` must print `a4cd12e...` for this handoff to be valid.
@@ -25,7 +50,7 @@ resuming agent. Read it first, validate it, then read the live channels.
 - **PUBLICATION STATE.** A1 to A386 are published, A386 as
   `_posts/2026-11-12-multi_agent_space_simulation_reconstructed_thesis.markdown`. A391 to A394 are reviewed drafts.
 
-## Resume Here
+## Resume Here (superseded, written 2026-11-21 after publishing A386)
 
 **A386 is published** on the operator's instruction of 2026-11-21. The release announcement is in `REVERSE_PROMPT.md`,
 first entry of 2026-11-21, for the operator to post. **Nothing else is in flight.** Wait for the operator. Open items,
