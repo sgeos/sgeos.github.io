@@ -24,18 +24,18 @@ a programme run in a simulation can model its records on agency and industry pra
 master session's and provisional. Research is under `tmp/a392/`, `tmp/a393/` and `tmp/a394/`, three families each.
 
 - **A392**, `_drafts/vehicle_specification_documents_space_aerospace.markdown`, *Vehicle Specification Documents in
-  Space Agencies and Aerospace*, dated 2026-11-10, categories `aerospace engineering space`. About 17,800 words, 63
-  references, 4 equations. Ends with a one-vehicle specification sheet.
+  Space Agencies and Aerospace*, dated 2026-11-10, categories `aerospace engineering space`. About 17,800 words, 70
+  references, 12 equations. Ends with a one-vehicle specification sheet.
 - **A393**, `_drafts/mission_planning_reporting_space_aerospace.markdown`, *Mission Planning and Reporting Standards
-  in Space Agencies*, dated 2026-11-09, categories `aerospace engineering space`. About 21,500 words, 62 references, 6
+  in Space Agencies*, dated 2026-11-09, categories `aerospace engineering space`. About 21,500 words, 63 references, 14
   equations. Covers documenting a mission flown in a stand-in, with a worked comparison of Venus and Eve.
 - **A394**, `_drafts/program_financial_management_space_agencies.markdown`, *Programme and Financial Management
   Standards in Space Agencies*, dated 2026-11-08, categories `aerospace engineering management`. About 18,700 words, 48
-  references, 17 equations. Ends with a programme status report and a set of financial records.
+  references, 34 equations. Ends with a programme status report and a set of financial records.
 
 **Current status 2026-11-18. Drafted, independently reviewed, findings applied, committed locally, not published.**
-Each article's review findings and their dispositions are in `tmp/a39N/review/FINDINGS.md`. No build has run on them,
-and no URL check, source-database import or reference density pass has run.
+Each article's review findings and their dispositions are in `tmp/a39N/review/FINDINGS.md`. An equation density pass followed on 2026-11-21, with A391, and a scratch deploy gate passed with all four built
+as posts. No URL check, source-database import or reference density pass has run.
 
 ## Incident Reporting Standards in Space Agencies and Aerospace A391 DRAFT
 

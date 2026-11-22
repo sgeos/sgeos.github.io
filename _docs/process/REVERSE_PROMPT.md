@@ -4,6 +4,37 @@
 
 ## Last Updated
 
+**Date**: 2026-11-21 (second entry)
+**Task**: **Equation density pass on A391 to A394. Done, committed locally, not pushed, not published.** A386 is live, confirmed below.
+
+| Article | Equations before | After | Standard | Bespoke | Commit |
+|---|---|---|---|---|---|
+| A391, incident reporting | 6 | 16 | 12 | 4 | `c5c31ca` |
+| A392, vehicle specification documents | 4 | 12 | 8 | 4 | `f862314` |
+| A393, mission planning and reporting | 6 | 14 | 9 | 5 | `4d917d3` |
+| A394, programme and financial management | 17 | 34 | 23 | 11 | `6da6496` |
+
+**Rule.** An equation was added only where the article describes a quantitative relationship that a source supports. An equation is standard when a saved source prints it. It is bespoke when it is the author's formalisation of a rule that a document states in words, and the text says so. Every worked number recomputes from the article's claims file.
+
+**What was added.**
+- **A391.** The Crow reliability growth equations, exponential reliability, and the failure-free run needed to test a fix. Also NASA's classification rule written out.
+- **A392.** Specific impulse, the rocket thrust and ideal rocket equations, thrust to weight, and a reliability bound from a run of successes.
+- **A393.** The synodic period, two ESA delta-v and propellant relations, Froude scaling, and margin tests.
+- **A394.** Cost estimating relationships, the learning curve, and the joint confidence level as a probability. Also the statutory unit cost thresholds and ESA's withdrawal rule written out, and the federal statement identities checked on NASA's 2025 figures.
+
+**What the worked examples exposed.** Disclosed in the articles.
+- **A392.** The Falcon guide's two thrust figures disagree under the NIST conversion factor.
+- **A393.** The ESA delta-v guideline's own example does not reproduce two of its printed figures.
+- **A394.** NASA's budget request prints NEO Surveyor with base year 2023 and a 1.6 per cent change in one table, and with base year 2022 and 1.7 per cent in another.
+
+**Verification.** Lint, references, quotations, worked numbers and equations pass on all four. The quotation check is unchanged apart from new quotations that match saved copies. A392 and A393 gained eight new sources between them, saved under `tmp/a39N/research/equations/`. A full deploy gate ran on a scratch copy of the committed tree with all four built as posts: 390 posts, 0 verifier warnings, the build, and a rendered audit of 558 pages with no findings. The sandbox would not let me delete that scratch copy, `tmp/gate_a391_a394/`. It is ignored by git.
+
+**A386 is live.** The page answers with its title and its marker, and both the CI run and the Pages deploy succeeded on `c95e535`. The release announcement is in the first entry of today.
+
+**Still open.** As listed in the first entry of today and in the entry of 2026-11-18.
+
+## Previous Report (2026-11-21, first entry)
+
 **Date**: 2026-11-21 (first entry)
 **Task**: **A386 published on your instruction**, *Multi-Agent Space Simulation: A Reconstructed Thesis*, at editorial date 2026-11-12 09:00 UTC, in the two-commit pattern.
 
