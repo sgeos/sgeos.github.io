@@ -261,7 +261,9 @@ and insists that it is unique.
 "Only one official baseline exists for a NASA program or project, and it is the Agency Baseline Commitment."
 [NASA 2024a][agency_nasa_nid_7120_148].
 The difference between the two is money held above the project.
-The directive defines unallocated future expenses as the part of the estimated cost,
+Unallocated future expenses,
+as the directive defines them,
+are the part of the estimated cost,
 needed to meet a stated confidence level,
 that the estimate has not yet allocated to elements of the work breakdown structure.
 An advisory of May 2025 states the arithmetic.
@@ -285,7 +287,7 @@ The directive defines the performance measurement baseline as
 It excludes the unallocated future expenses
 [NASA 2024a][agency_nasa_nid_7120_148].
 
-The directive limits the occasions on which the outer baseline may change.
+The outer baseline may change only on occasions that the directive limits.
 NASA must rebaseline a programme or project when its estimated development cost exceeds the development cost in the commitment by 30 per cent or more,
 and for a project above 250 million dollars Congress must also have reauthorised it.
 Two further triggers are judgements of the NASA Associate Administrator,
@@ -298,11 +300,11 @@ from the approval to proceed to implementation at the start of Phase C
 to operational readiness at the end of Phase D
 [NASA 2024a][agency_nasa_nid_7120_148].
 
-The author writes the cost criterion as an inequality.
-Let $D\_{\mathrm{ABC}}$ be the development cost in the Agency Baseline Commitment
+The author's formalisation of the cost criterion is an inequality.
+With $D\_{\mathrm{ABC}}$ the development cost in the Agency Baseline Commitment
 and $D\_{\mathrm{est}}$ the current estimate of development cost,
-both in dollars.
-The cost criterion holds when the following inequality holds.
+both in dollars,
+the criterion holds when the following inequality holds.
 
 $$
 D_{\mathrm{est}} - D_{\mathrm{ABC}} \ge 0.30 \times D_{\mathrm{ABC}}
@@ -319,13 +321,14 @@ It leaves out the condition of reauthorisation for a project above 250 million d
 and the two judgements of the Associate Administrator,
 which are separate triggers.
 
-Growth below that threshold leads to a replan and not to a new baseline.
+Growth below that threshold leads to a replan rather than a new baseline.
 The Government Accountability Office,
 GAO,
 describes the replan in its annual assessment of NASA's major projects.
 "It is driven by changes in program or project cost parameters, such as if development cost growth is 15 percent or more of the estimate in the baseline report or a major milestone is delayed by 6 months or more from the baseline's date."
 [GAO 2026][gao_26_108556].
-The auditor's words such as mark the figure of 15 per cent as an example and not as a rule.
+The auditor's words such as mark the figure of 15 per cent as an example,
+not a rule.
 
 Consider a project whose commitment carries a development cost of 600 million dollars.
 The cost criterion for a new baseline holds from an estimate of 780 million dollars upward.
@@ -342,7 +345,7 @@ when the Agency Program Management Council
 A footnote of the same report states the standing of that figure.
 "The ABC is the official cost and schedule baseline for a program or project against which NASA's performance is measured and forms the basis for the Agency's commitments to the Office of Management and Budget and Congress."
 [NASA OIG 2025][agency_nasa_oig_ig_25_011].
-The article cites the audit for the form of the commitment and draws no conclusion about the project.
+The article cites the audit for the form of the commitment and passes no judgement on the project.
 
 ### The European Project Management Plan
 
@@ -446,7 +449,7 @@ for the work breakdown structures of defence materiel
 [DoD 2022a][mil_std_881f].
 Its definition begins with the same image,
 "A product-oriented family tree composed of hardware, software, services, data, and facilities."
-Its rule of completeness reads as follows.
+Its rule of completeness carries a name.
 "This is called the 100% rule, which states the next level of decomposition of a WBS element (child level) must represent 100% of the work applicable to the next higher level (parent level)."
 [DoD 2022a][mil_std_881f].
 
@@ -586,7 +589,7 @@ such as the spacecraft,
 with functions,
 such as systems engineering and safety.
 The defence template for a space system gathers the functions into one element and gives the rest to products.
-That observation is the author's.
+That observation comes from the author.
 
 ### The Dictionary and the Work Package Description
 
@@ -707,10 +710,10 @@ The project controls the notification milestones and must tell the sponsor of an
 and the handbook has the project compile these into a milestone registry
 [NASA 2024b][agency_nasa_schedule_handbook_2024].
 
-The handbook sorts schedule reports into three kinds.
+Schedule reports fall into three kinds in the handbook.
 "These include: Status Reporting, Progress Reporting, and Forecasting."
 Status reporting gives actual data alone.
-The handbook is strict about the boundary.
+On that boundary the handbook is strict.
 "It does not include any analysis of schedule metrics, trends, comparisons to previous versions, or forecast projections."
 Progress reporting compares the plan with the actual data,
 and forecast reporting projects forward.
@@ -783,8 +786,7 @@ the baseline schedule and the current working schedule.
 The total float of each activity against the agreed milestones must be available,
 and the standard recommends presentation as a Gantt chart.
 The supplier submits the baseline schedule for the customer's approval.
-The working schedule has a lesser standing,
-which the standard states candidly.
+The standard itself gives the working schedule a lesser standing.
 "The current schedule identifies the most realistic view of the project status given by the supplier to the customer, and hence does not necessarily reflect an agreed and accepted project status."
 [ECSS 2008a][ecss_m_st_60c].
 
@@ -807,7 +809,8 @@ The second is a traffic light.
 The standard prints thresholds of ten days for it,
 in a descriptive clause and under a figure that it labels as an example
 [ECSS 2008a][ecss_m_st_60c].
-The author therefore reads those thresholds as an illustration and not as a requirement.
+The author therefore reads those thresholds as an illustration,
+not as a requirement.
 
 ## Cost Estimating
 
@@ -832,18 +835,19 @@ It names three basic methods and describes each.
 
 The handbook adds a fourth technique for a project already under way,
 which is extrapolation from actual costs by means of earned value.
-It states the weakness of the parametric method plainly.
+It states the weakness of the parametric method.
 "The implicit assumption in parametric cost estimating is that the same forces that affected cost in the past will affect cost in the future."
 [NASA 2015a][agency_nasa_ceh_2015].
 
 An appendix of the handbook works through the most common nonlinear form of a parametric relation,
 which it calls the power model
 [NASA 2015a][agency_nasa_ceh_2015].
-Let $Y$ be the estimated cost in a unit of currency,
-$X$ the cost driver in its own unit,
+The model relates the estimated cost $Y$,
+in a unit of currency,
+to a cost driver $X$ in its own unit,
 such as a mass in kilograms,
-$A$ a fitted coefficient
-and $B$ a fitted exponent without dimension.
+through a fitted coefficient $A$
+and a fitted exponent $B$ without dimension.
 
 $$
 Y = A X^{B}
@@ -868,8 +872,7 @@ where it calls the relation a learning curve
 There $Y$ is the cost of unit number $X$
 and $A$ is the cost of the first unit.
 The exponent follows from the slope of the curve.
-Let $L$ be that slope,
-the fraction of its cost that a unit retains each time the cumulative quantity doubles.
+That slope $L$ is the fraction of its cost that a unit retains each time the cumulative quantity doubles.
 The guide writes the exponent in lower case.
 
 $$
@@ -884,9 +887,9 @@ If a first unit costs 100 units of a programme's currency,
 the curve gives a second unit at 90,
 a fourth at 81
 and a tenth at about 70.5.
-The guide also describes a cumulative average formulation of the same form,
+A cumulative average formulation of the same form also appears in the guide,
 in which $Y$ is the average cost of the first $X$ units,
-and it says that some space systems are better modelled that way.
+and the guide holds that some space systems are better modelled that way.
 It confines learning to recurring costs
 [GAO 2020][gao_20_195g].
 A slope of 80 per cent gives an exponent of about negative 0.322,
@@ -957,15 +960,14 @@ both require documentation and presentation,
 and both end with an update.
 The auditor's list separates sensitivity analysis from risk analysis,
 where NASA's has a single task for cost risk.
-That comparison is the author's.
-
+The author draws that comparison.
 NASA's directive adds a duty of record.
 "The program or project shall document the basis of estimate (BOE) for cost estimates and planned schedules in retrievable program or project records."
 [NASA 2024a][agency_nasa_nid_7120_148].
 
 ### The European Cost Estimate Report
 
-The ECSS standard defines the document and not the procedure.
+The ECSS standard defines the document but not the procedure.
 Its cost estimate report has nine sections
 [ECSS 2008a][ecss_m_st_60c].
 
@@ -1029,7 +1031,7 @@ The directive abbreviates the term to JCL
 [NASA 2024a][agency_nasa_nid_7120_148].
 The cost handbook gives the method,
 which loads cost and risk onto a summary schedule.
-The handbook numbers its steps from zero
+Its numbering of the steps starts from zero
 [NASA 2015a][agency_nasa_ceh_2015].
 
 - Step 0 identifies the goals of the analysis.
@@ -1039,7 +1041,7 @@ The handbook numbers its steps from zero
 - Step 4 conducts an uncertainty analysis.
 - Step 5 calculates and views the results.
 
-The author writes the definition in symbols.
+The author translates the definition into symbols.
 Let $C$ be the cost at completion in dollars
 and $T$ the completion date,
 both uncertain quantities in the analysis,
@@ -1052,8 +1054,10 @@ $$
 
 [NASA 2024a][agency_nasa_nid_7120_148]
 
-Let $\mathrm{CL}\_{\mathrm{cost}}$ be the probability that the cost alone meets its target
-and $\mathrm{CL}\_{\mathrm{sched}}$ the probability that the date alone meets its target.
+The single levels are $\mathrm{CL}\_{\mathrm{cost}}$,
+the probability that the cost alone meets its target,
+and $\mathrm{CL}\_{\mathrm{sched}}$,
+the probability that the date alone meets its target.
 The joint event occurs only when both single events occur,
 so the joint probability cannot exceed either of them.
 
@@ -1103,7 +1107,7 @@ with a note on what the number means.
 ### The Cost Analysis Data Requirement
 
 NASA also requires each project to leave its cost history behind for later estimators.
-The directive defines the cost analysis data requirement as a document in three parts
+In the directive the cost analysis data requirement is a document in three parts
 [NASA 2024a][agency_nasa_nid_7120_148].
 The first is a narrative,
 the second is technical data in tables,
@@ -1175,23 +1179,23 @@ The cost guide of the Government Accountability Office defines the three measure
   "The sum of the budgets for all work packages and planning packages scheduled to be accomplished within a given time period."
   [GAO 2020][gao_20_195g].
 - **Budgeted cost for work performed.**
-  The abbreviation is BCWP,
-  and the newer name is earned value,
+  Its abbreviation is BCWP,
+  and it now also goes by earned value,
   EV.
   "The sum of the budgets for completed work and completed portions of ongoing work within a given time period."
   [GAO 2020][gao_20_195g].
 - **Actual cost of work performed.**
-  The abbreviation is ACWP,
+  The short form is ACWP,
   and the newer name is actual cost,
   AC.
   "The costs actually incurred and recorded in the earned value management system for accomplishing the work performed within a given time period."
   [GAO 2020][gao_20_195g].
 - **Budget at completion.**
-  The abbreviation is BAC.
+  Its abbreviation is BAC.
   "The sum of the estimated budgets for all cost elements."
   [GAO 2020][gao_20_195g].
 - **Estimate at completion.**
-  The abbreviation is EAC.
+  The short form is EAC.
   NASA's handbook defines it as
   "A value (expressed in dollars and/or hours) developed to represent a realistic projection of the final cost of a task (or group of tasks) when completed."
   [NASA 2021b][agency_nasa_evm_handbook_2021].
@@ -1246,10 +1250,11 @@ Both variances are in the unit of the budget,
 which the defence report gives in both dollars and hours
 [DoD 2021][mil_di_mgmt_81861c],
 including the schedule variance,
-which measures the budget of the work that is late and not the number of days.
+which measures the budget of the work that is late rather than the number of days.
 A positive value is favourable.
 The card adds percentage forms.
-Let $\mathrm{CV}\_{\mathrm{pct}}$ and $\mathrm{SV}\_{\mathrm{pct}}$ be the cost and schedule variances as fractions,
+They give the cost and schedule variances as fractions,
+$\mathrm{CV}\_{\mathrm{pct}}$ and $\mathrm{SV}\_{\mathrm{pct}}$,
 which a report multiplies by one hundred to state in per cent.
 
 $$
@@ -1313,10 +1318,10 @@ $$
 $$
 
 The card then prints four forms of the estimate.
-Let $\mathrm{EAC}$ be the estimate at completion,
-$\mathrm{AC}\_{\mathrm{cum}}$ the cumulative actual cost,
-$\mathrm{CPI}\_{\mathrm{cum}}$ and $\mathrm{SPI}\_{\mathrm{cum}}$ the two indices computed from cumulative values,
-and $\mathrm{CPI}\_{\mathrm{3mo}}$ the cost performance index of the three most recent reporting periods.
+They use $\mathrm{EAC}$ for the estimate at completion,
+$\mathrm{AC}\_{\mathrm{cum}}$ for the cumulative actual cost,
+$\mathrm{CPI}\_{\mathrm{cum}}$ and $\mathrm{SPI}\_{\mathrm{cum}}$ for the two indices computed from cumulative values,
+and $\mathrm{CPI}\_{\mathrm{3mo}}$ for the cost performance index of the three most recent reporting periods.
 The card labels the first form general.
 
 $$
@@ -1346,10 +1351,11 @@ $$
 \tag{16}
 $$
 
-The card prints an asterisk where the third equation here sets a multiplication sign.
+Where the third equation here sets a multiplication sign,
+the card prints an asterisk.
 It defines the recent index from the incremental values of the last three periods.
-Let $\mathrm{EV}\_{n}$ and $\mathrm{AC}\_{n}$ be the earned value and the actual cost of period $n$ alone,
-with $n$ the most recent period.
+Here $\mathrm{EV}\_{n}$ and $\mathrm{AC}\_{n}$ are the earned value and the actual cost of period $n$ alone,
+and $n$ is the most recent period.
 
 $$
 \mathrm{CPI}_{\mathrm{3mo}} = \frac{ \mathrm{EV}_{n} + \mathrm{EV}_{n-1} + \mathrm{EV}_{n-2} }{ \mathrm{AC}_{n} + \mathrm{AC}_{n-1} + \mathrm{AC}_{n-2} }
@@ -1358,7 +1364,8 @@ $$
 
 [DOE 2019][doe_evms_gold_card_2019]
 
-The index is a ratio of sums and not the mean of three monthly ratios,
+The index is a ratio of sums,
+not the mean of three monthly ratios,
 so a month of heavy spending weighs more in it than a quiet month.
 That reading of the formula is the author's.
 The first two forms give the same number whenever both use cumulative values,
@@ -1416,7 +1423,7 @@ A negative value forecasts an overrun.
 The last index looks forward.
 NASA's glossary defines it in words before it gives the formulas.
 "The future cost efficiency needed to accomplish the remaining work within a financial goal such as the Budget at Completion (BAC) or the Estimate at Completion (EAC)."
-The abbreviation is TCPI
+NASA abbreviates it to TCPI
 [NASA 2021b][agency_nasa_evm_handbook_2021].
 The energy card prints the form that takes the estimate at completion as the goal.
 
@@ -1425,7 +1432,7 @@ $$
 \tag{21}
 $$
 
-The auditor's guide prints the same relation in the older names,
+In the older names the auditor's guide prints the same relation,
 with $\mathrm{BCWR}$ the budgeted cost of work remaining,
 which a footnote defines as the budget at completion less the budgeted cost for work performed
 [GAO 2020][gao_20_195g].
@@ -1456,7 +1463,7 @@ $$
 Neither the energy card nor the auditor's guide prints the form against the budget,
 although the guide names it in a later table
 [GAO 2020][gao_20_195g].
-The auditor's guide gives the index its use.
+The auditor's guide supplies its use.
 "A rule of thumb is that if the TCPI is more than 5 percentage points higher than the CPI, the EAC is too optimistic."
 [GAO 2020][gao_20_195g].
 NASA's description of its own earned value system states a wider margin.
@@ -1466,10 +1473,9 @@ The two documents therefore disagree on the margin,
 which is 5 percentage points in the auditor's guide and 10 in NASA's system description.
 NASA's text also speaks of a variation in either direction,
 where the auditor's rule concerns only a to-complete index above the cost index.
-The author writes the rule as a test,
-with $\mathrm{TCPI}$ the to-complete index against the estimate at completion
-and $\mathrm{CPI}$ the cumulative cost index,
-and reads a percentage point as one hundredth of the index.
+The author's test of the rule takes $\mathrm{TCPI}$ as the to-complete index against the estimate at completion
+and $\mathrm{CPI}$ as the cumulative cost index,
+and it reads a percentage point as one hundredth of the index.
 
 $$
 \mathrm{TCPI} - \mathrm{CPI} > 0.05
@@ -1553,7 +1559,7 @@ Below it the application of the method
 "is optional and is a risk-based decision"
 and for firm-fixed-price contracts of any value the regulation discourages it.
 The second threshold is the one at which the government must formally determine that the contractor's system complies.
-The regulation states it as follows.
+The regulation sets it at a higher value.
 "For cost or incentive contracts and subcontracts valued at \\$50,000,000 or more, the contractor shall have an earned value management system that has been determined by the cognizant Federal agency to be in compliance with the guidelines in ANSI/EIA-748."
 [DoD 2026][mil_dfars_234_2].
 The department's own implementation guide of 18 January 2019 gives a different figure for the same determination.
@@ -1591,7 +1597,8 @@ which the standard defines together with the estimate to completion.
 "The EAC gives an estimate of the total expenses of the project upon its completion."
 The second term follows.
 "The ETC is a part of the EAC. The ETC is the total expenses estimated for work to be performed from the defined cut-off date and until the work is completed."
-The supplier must build the estimate from the facts of the project and not from an index.
+The supplier must build the estimate from the facts of the project,
+without an index.
 The requirement asks for an estimate
 "showing commitments and payments, taking account of the schedule, physical progress of the work, including all agreed, submitted or known potential changes."
 [ECSS 2008a][ecss_m_st_60c].
@@ -1629,7 +1636,7 @@ P = P_{0} \times ( a + b \times S / S_{0} + c \times M / M_{0} )
 $$
 
 The standard explains that the indices generally reflect the prices of raw materials and the pay of the labour categories that the project uses.
-The standard requires suppliers to express cost information in the economic conditions that the customer specifies
+Suppliers must express cost information in the economic conditions that the customer specifies
 [ECSS 2008a][ecss_m_st_60c].
 
 A worked case shows the role of the fixed weight.
@@ -1684,8 +1691,8 @@ The guide allows a programme to keep the three in one register
 ### The Risk Statement
 
 NASA recommends a sentence form.
-The directive gives it in a note,
-which attributes the form to NASA's risk management handbook of 2011.
+NASA's risk directive gives it in a note
+and attributes the form to NASA's risk management handbook of 2011.
 "Given that [CONDITION], there is a possibility of [DEPARTURE] from the baseline adversely impacting [ASSET], thereby leading to [CONSEQUENCE]."
 [NASA 2022a][agency_nasa_npr_8000_4c].
 The second version of NASA's risk management handbook,
@@ -1705,7 +1712,7 @@ The same note adds a narrative to the sentence.
 [NASA 2022a][agency_nasa_npr_8000_4c].
 
 The other two regimes are looser.
-The defence guide says that a programme may describe the risk event as an if-then statement
+In the defence guide a programme may describe the risk event as an if-then statement
 [DoD 2023a][mil_rio_guide_2023].
 The ECSS standard speaks of a risk scenario,
 which it defines as a
@@ -1965,7 +1972,8 @@ and the mission directorate to one agency forum.
 "Baseline Performance Review. A monthly Agency-level independent assessment to inform senior leadership of performance and progress toward the Agency's mission and program/project performance."
 [NASA 2024a][agency_nasa_nid_7120_148].
 NASA's handbook on programme and project management,
-which is guidance and not requirement,
+which is guidance,
+not requirement,
 describes what the forum looks at
 [NASA 2022b][agency_nasa_pm_handbook_2022].
 "A typical BPR agenda includes an assessment of each Mission Directorate's project performance against Management Agreements and ABCs, with rotating in-depth reviews of specific mission areas."
@@ -2051,7 +2059,7 @@ All parts must reflect the same accounting period,
 and the contractor must deliver them no later than sixteen business days after that period ends
 [DoD 2021][mil_di_mgmt_81861c].
 
-The narrative is the nearest thing in the documents read here to a prescribed status report.
+The narrative is the nearest thing in this survey's sources to a prescribed status report.
 Its executive summary has five headings.
 
 1. Programme and contract overview,
@@ -2190,7 +2198,7 @@ For fiscal year 2025 the statement shows gross costs of 25,599 million dollars,
 earned revenue of 1,900 million
 and a net cost of 23,699 million
 [NASA 2026b][agency_nasa_afr_2025].
-The author writes the measure in symbols,
+The author expresses the measure as a difference,
 with $\mathrm{NC}$ the net cost of operations,
 $\mathrm{GC}$ the gross costs
 and $\mathrm{ER}$ the earned revenue,
@@ -2231,7 +2239,9 @@ NASA's statement for fiscal year 2025 shows total budgetary resources of 41,460 
 new obligations and upward adjustments of 28,773 million
 and net agency outlays of 24,576 million
 [NASA 2026b][agency_nasa_afr_2025].
-The author writes the rule of balance with $\mathrm{TBR}$ the total budgetary resources,
+As the author formalises it,
+the rule of balance is an identity,
+with $\mathrm{TBR}$ the total budgetary resources,
 $\mathrm{OBL}$ the new obligations and upward adjustments
 and $\mathrm{UNOB}$ the unobligated balance at the end of the year,
 all in dollars.
@@ -2333,9 +2343,9 @@ on method,
 on estimated life-cycle costs and launch dates,
 on completed projects
 and on cumulative performance.
-The highlights say that
+The highlights give the number of projects summarised.
 "This report also includes summaries of NASA's 36 major projects."
-The appendix of assessments says that
+The appendix of assessments counts its profiles.
 "There are 20 assessments in a two-page or one-page profile format."
 [GAO 2026][gao_26_108556].
 
@@ -2406,12 +2416,12 @@ The final budget for 2025 was 8.33 billion euro
 A separate page reports cost on an accrual basis.
 "ESA total cost accrued in 2025 to 7,607 M€, of which 5,357 M€ related to ESA programmes and activities and 2,251 M€ to Third Party activities."
 [ESA 2026][esa_annual_report_2025].
-The report prints the budget and the accrued cost on different pages and under different groupings,
+Budget and accrued cost appear on different pages and under different groupings,
 and it gives no table of budget against actual by domain.
 A reader can set the two figures side by side only for the agency as a whole,
 and they rest on different bases.
 
-The report prints four financial statements without their notes.
+Its pages print four financial statements without their notes.
 They are the statement of financial position,
 the statement of financial performance,
 the statement of changes in net assets
@@ -2452,7 +2462,7 @@ The inequality is strict,
 where NASA's cost criterion for a new baseline includes its boundary.
 For an envelope of 500 million euro an overrun of exactly 100 million euro gives no right of withdrawal,
 and any larger overrun does.
-The comparison of the two boundaries is the author's.
+The author supplies the comparison of the two boundaries.
 The European Court of Auditors restates the rule in a footnote of its special report of 2009 on the Galileo programme,
 where it calls the threshold a
 "de facto contingency allowance of"
@@ -2481,7 +2491,7 @@ under two column headings.
 [ECA 2009][eca_sr_2009_07].
 The baseline is therefore an estimate of the European Commission named by its document number,
 and the comparison rests on a later estimate of the Commission together with documents of the agency.
-The article reports the form of the table and draws no conclusion from its figures.
+The article reports the form of the table and infers nothing from its figures.
 
 ### Unit Cost Reporting to the Legislature
 
@@ -2494,7 +2504,7 @@ and system-specific military construction,
 divided by the number of fully configured end items that the programme is to produce.
 The procurement unit cost is the total of all funds programmed to be available for obligation for procurement,
 divided by the number of fully configured end items that the programme is to procure.
-The author writes the two definitions in symbols.
+The author's formalisation of the two definitions follows.
 Let $U\_{\mathrm{acq}}$ be the programme acquisition unit cost,
 $C\_{\mathrm{dev}}$,
 $C\_{\mathrm{proc}}$
@@ -2502,7 +2512,8 @@ and $C\_{\mathrm{con}}$ the total costs of development,
 procurement
 and system-specific military construction,
 and $N\_{\mathrm{prod}}$ the number of fully configured end items that the programme is to produce.
-Let $U\_{\mathrm{proc}}$ be the procurement unit cost,
+For the second definition,
+$U\_{\mathrm{proc}}$ is the procurement unit cost,
 $F\_{\mathrm{proc}}$ the funds programmed to be available for obligation for procurement
 and $N\_{\mathrm{proc}}$ the number of fully configured end items that the programme is to procure.
 Costs and funds are in dollars,
@@ -2558,7 +2569,7 @@ or at least 50 per cent over the original,
 is critical.
 The statute states the percentages in constant base year dollars
 [United States Code 2026b][usc_10_4371].
-The author writes the thresholds as inequalities.
+The author states each threshold as an inequality.
 Let $U$ be the current estimate of either unit cost,
 $U\_{\mathrm{cur}}$ the same unit cost in the current baseline estimate
 and $U\_{\mathrm{orig}}$ the same unit cost in the original baseline estimate,
@@ -2593,7 +2604,8 @@ The growth is about 16.7 per cent over the current baseline
 and 40 per cent over the original.
 Both figures cross the significant threshold of their line,
 and neither reaches the critical threshold.
-The test uses the unit cost and not the total.
+The test uses the unit cost,
+not the total.
 A programme that buys fewer items for the same total therefore raises its unit cost,
 and it can cross a threshold without spending more.
 The figures of the case and that consequence are the author's.
@@ -2602,7 +2614,7 @@ After a critical breach the statute presumes termination unless the Secretary ce
 
 ## Cost per Mission and Cost per Launch
 
-The phrase cost per mission has no single meaning in the documents read here.
+The phrase cost per mission has no single meaning in the sources surveyed.
 Five examples show five quantities of different kinds.
 Each appears below with its date and with what its source says it includes.
 
@@ -2633,7 +2645,7 @@ and 568 million for the ground systems costs of the launch
 The four components sum to 4,068 million dollars,
 which is consistent with the report's figure of 4.1 billion.
 The figure is a projection by an auditor and not a line in NASA's accounts.
-One of its components is the value of a barter and not a payment.
+One of its components is not a payment but the value of a barter.
 
 **The life-cycle cost.**
 The Government Accountability Office reports the cost of the same Orion spacecraft as a different quantity.
@@ -2723,7 +2735,7 @@ and its statements answer different questions.
 The example here is the annual report on Form 10-K of Rocket Lab Corporation for the fiscal year ended 31 December 2025
 [Rocket Lab 2026][rocketlab_10k_fy2025].
 The author read an archived copy from the company's investor site.
-The article describes the form of the report and draws no conclusion about the company.
+The article describes the form of the report and passes no judgement on the company.
 
 The report contains four consolidated statements,
 namely balance sheets,
@@ -2782,7 +2794,9 @@ The management discussion defines it as future revenue.
 "Backlog represents future revenues that we would recognize in connection with the completion of all contracts and purchase orders that have been entered into by our customers but have not yet been fulfilled, excluding any customer options for future products or services that have not yet been exercised."
 The notes to the statements define it by transaction price.
 "The Company's backlog represents the estimated transaction prices on performance obligations to the Company's customers for which work remains to be performed."
-The report adds that customers may typically terminate contracts for launch services on notice and on payment of a fee,
+Customers,
+the report adds,
+may typically terminate contracts for launch services on notice and on payment of a fee,
 which bears on how firm the figure is
 [Rocket Lab 2026][rocketlab_10k_fy2025].
 
@@ -2823,8 +2837,8 @@ and has the board assess proposals to fly two or more payloads together
 [NASA 2015b][agency_nasa_npd_8610_12h].
 
 The author could not verify the fields of the board's manifest.
-The author found neither the board's charter nor the manifest itself in public form,
-and no NASA source that lists its columns.
+Neither the board's charter nor the manifest itself turned up in public form,
+nor did any NASA source that lists its columns.
 What the author could verify is the public launch schedule on NASA's website
 [NASA 2026a][agency_nasa_launch_schedule].
 Each entry there carries a date expression and a mission name.
@@ -3224,16 +3238,17 @@ The weaknesses follow.
   and on systems engineering,
   the Rocket Lab annual report
   and the SpaceX price sheet from captures in the Wayback Machine of the Internet Archive.
-  The author read the two defence guides on earned value and the data item description for the contractor's report from the website of a private consultancy.
+  The two defence guides on earned value and the data item description for the contractor's report came from the website of a private consultancy.
   The References give the official address where the author knows one.
   For those three defence documents the address given is the consultancy's copy.
-  The author read the inspector general's audit of the Dragonfly project from Oversight.gov,
+  The copy of the inspector general's audit of the Dragonfly project is from Oversight.gov,
   the portal of the federal inspectors general,
   and the References give that address.
-  The author read the auditor's 2026 assessment in its web edition and not as a paginated file.
+  For the auditor's 2026 assessment the source is its web edition rather than a paginated file.
 - **Documents read in part.**
   The author read the two audits of the inspector general of 2015 and 2025
-  and the special report of the European Court of Auditors of 2009 in the passages cited and not whole.
+  and the special report of the European Court of Auditors of 2009 in the passages cited,
+  not in full.
   The text layer of the Court's report is letter-spaced in its body,
   so the article quotes from it only a footnote and a table heading.
   The audit of 2015 predates revision F of NASA's directive and describes the practice of its time.
@@ -3258,7 +3273,8 @@ The weaknesses follow.
   [NASA 2026d][agency_nasa_nodis_opd_list].
   The author compared the passages used here with the text of revision F and found them in both.
   The figure of the eleven standard elements of the second level is an image.
-  The author read it in revision F only and did not compare it with the figure in the interim directive.
+  The reading of it rests on revision F alone,
+  without a comparison against the figure in the interim directive.
 - **The ECSS glossary.**
   The file of the 2023 glossary forbids copying.
   The author took its definitions from the publisher's export of the defined terms of all active standards,
@@ -3296,7 +3312,7 @@ The weaknesses follow.
   The list of the auditor's ten practices and the two lists of twelve steps give the sources' own titles.
 
 **Dates.**
-The author read the documents in November 2026.
+Every reading of the documents dates from November 2026.
 NASA's directive on programmes and projects expires in February 2027
 and its risk directive in April 2027.
 The three ECSS management standards date from 2008 and 2009.
