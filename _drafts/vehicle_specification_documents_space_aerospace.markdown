@@ -125,7 +125,7 @@ and the United States defence standard on specifications already gives it a narr
 A programme that names its own template a specification sheet should say which sense it intends.
 
 The second is the technical data package.
-The defence standard on the subject defines it as
+The defence standard on the subject defines the package by its content.
 "The authoritative technical description of an item."
 [DoD 2018][mil_std_31000b].
 The European standard on configuration management defines the same phrase as a
@@ -153,7 +153,7 @@ The section on [the bill of materials](#the-bill-of-materials) shows where the f
 NASA's directive defines a specification as
 "A document or data that prescribes, in a complete, precise, verifiable manner, the requirements, design, behavior, or characteristics of a system or system component."
 [NASA 2023a][agency_nasa_npr_7123_1d]
-The defence standard on specifications defines it as
+The defence standard on specifications ties its definition to acquisition.
 "A document prepared to support acquisition that describes essential technical requirements for materiel and the criteria for determining whether those requirements are met."
 [DoD 2020a][mil_std_961e]
 The two agree on the essential pair.
@@ -386,7 +386,7 @@ and does the unit on the stand match them?
 The defence handbook on the subject,
 MIL-HDBK-61B of 7 April 2020,
 names five functions,
-namely configuration management planning,
+which are configuration management planning,
 configuration identification,
 configuration change control,
 configuration audits
@@ -465,7 +465,7 @@ Practice commonly speaks of three baselines,
 functional,
 allocated
 and product,
-and a reader might expect to find them in NASA's directive.
+and NASA's directive would seem the place to find them.
 The documents are less tidy.
 
 NASA's binding text is NASA Procedural Requirements 7123.1D with Change 2,
@@ -502,8 +502,8 @@ and the Critical Design Review in phase C,
 so the glossary's labels for the allocated and product baselines run one phase later
 than the reviews that the body of the handbook names.
 [NASA 2025a][agency_nasa_gsfc_std_1000i]
-The handbook does not explain the difference.
-The author reports both and does not resolve them.
+The handbook does not explain the difference,
+and the author reports both without resolving them.
 
 NASA's inactive standard counts differently again.
 "There are three basic NASA baselines as indicated below:"
@@ -538,7 +538,7 @@ The two standards disagree on that word.
 
 A baseline says what the design is.
 A separate record says what each unit is.
-The defence handbook states the relation between the two in one sentence.
+A single sentence of the defence handbook states the relation between the two.
 "The physical aspect of configuration verification establishes that the as-built configuration is in conformance with the as-designed configuration."
 It expects the status accounting database to hold
 "the as-designed, as-built, as-delivered, or as-modified configuration of any serial-numbered unit of the product as well as of any replaceable component within the product."
@@ -643,7 +643,7 @@ and the product level sets a demanding test.
 The standard adds that product data
 "shall reflect the approved, tested, and accepted configuration of the defined delivered item."
 Every piece of design data carries a minimum of identifying metadata,
-namely the nomenclature,
+made up of the nomenclature,
 the document or drawing number,
 the part number,
 the contract number,
@@ -677,7 +677,7 @@ The governing document is therefore a standard of the American Society of Mechan
 ASME,
 numbered Y14.34-2013 and reaffirmed in 2024
 [ASME 2013][asme_y14_34].
-ASME sells it,
+The standard is not free,
 and the author did not read it.
 Its publisher's summary states its scope.
 "This Standard establishes the minimum requirements for the preparation and revision of application lists, data lists, index lists, part lists, and wire lists."
@@ -703,7 +703,7 @@ and standards that pertain to an item,
 and an indentured data list is one
 "that is structured by successive assembly level"
 in the handbook's words.
-The handbook also says how a programme may show the structure itself.
+The same handbook says how a programme may show the structure itself.
 "Product structure, derived from the functional analysis and allocation process of system engineering, may be depicted graphically as a tree structure or as an indentured listing."
 
 ### NASA's Parts and Materials Lists
@@ -743,7 +743,7 @@ or in a separate list called the Materials Identification and Usage List
 [NASA 2023b][agency_nasa_std_6016c].
 The record must describe the hardware as delivered and not as first drawn.
 "The documentation of M&P usage shall cover the final design as delivered."
-Here M&P stands for materials and processes.
+The letters M&P denote materials and processes.
 An appendix of recommended content gives the fields.
 The first eleven are the detail drawing and dash number,
 the next assembly and dash number,
@@ -817,7 +817,7 @@ The other three lists come from ECSS-Q-ST-70C Rev.2 of 15 October 2019
 [ECSS 2019][ecss_q_st_70c_rev2].
 Its statement of purpose for the materials list is typical of the three.
 "The purpose of the DML is to have a detailed record of all the materials used to produce the products of a project or programme."
-Here DML stands for the declared materials list.
+DML is the abbreviation for the declared materials list.
 Each list has ten numbered columns under a header
 that gives the programme,
 the item number,
@@ -863,7 +863,7 @@ from A for approved through W for approved with a concession to R for rejected a
 "All materials classified “A” may be used without restriction."
 [ECSS 2019][ecss_q_st_70c_rev2]
 
-Two rules of these lists bear on the rest of this article.
+Two rules of these lists bear on later sections.
 The first avoids double entry,
 since the mechanical parts list should not repeat an item that appears in the component list.
 The second limits an appeal to past use.
@@ -904,7 +904,7 @@ whose annex in the configuration standard gives five blocks
 [ECSS 2009c][ecss_m_st_40c_rev1].
 The first holds the cover and scope.
 The second holds the documents that the customer controls,
-namely the specifications and the interface control documents.
+that is, the specifications and the interface control documents.
 The third holds the engineering documents,
 among them the declared lists,
 the lower level specifications,
@@ -956,8 +956,8 @@ The governing United States document is a standard of the American Institute of 
 AIAA,
 numbered S-120A-2015
 [AIAA 2015][aiaa_s_120a_2015].
-AIAA sells it,
-and the author did not read it.
+AIAA sells the standard,
+which the author did not read.
 The best free statement of its terms is rule 1.06 of the design rules of NASA's Goddard Space Flight Center,
 GSFC-STD-1000 Revision I,
 approved on 19 August 2025
@@ -970,7 +970,7 @@ It defines five terms.
   "Basic mass is the current estimated mass of dry hardware based on an assessment of the most recent design (not including mass growth allowance)"
   and the rule adds that practice once called it the current best estimate.
 - **Mass growth allowance.**
-  The rule abbreviates it as MGA.
+  The rule shortens it to MGA.
   "Mass Growth Allowance (MGA) is the predicted increase to the basic mass of an item based on an assessment of the hardware category/design maturity/fabrication status in alignment with AIAA S-120A-2015."
 - **Predicted mass.**
   "Predicted mass = Basic + MGA"
@@ -1038,8 +1038,8 @@ line by line of the equipment list,
 and never from the top down.
 [NASA 2025a][agency_nasa_gsfc_std_1000i]
 
-The vocabulary varies.
-The Goddard rule forbids two words.
+The vocabulary varies,
+and the Goddard rule forbids two words.
 "The terms “reserve” and “contingency” are not to be used in relation to mass margins."
 [NASA 2025a][agency_nasa_gsfc_std_1000i]
 The Expanded Guidance gives contingency as another name for the growth allowance,
@@ -1056,7 +1056,7 @@ A reader of a mass statement should check which vocabulary its author used.
 The AIAA standard grades the allowance by the maturity of each item and by its kind of hardware.
 The author knows its table only at second hand.
 A technical memorandum of the NASA Engineering and Safety Center reproduces the table as an image
-and says that it used the standard as its framework
+and names the standard as its framework
 [Holladay et al. 2024][agency_nasa_tm_20240014203].
 The values below are the author's reading of that image for two of its thirteen hardware columns,
 and they are percentages of the basic mass.
@@ -1129,7 +1129,7 @@ The second is the sum of margin and growth allowance.
 | Test Readiness Review | Not given | 5 to 10 percent |
 | Phase D | Zero | Not given |
 
-The Goddard values come from the rule's table of technical resource margins.
+Values in the Goddard column come from the rule's table of technical resource margins.
 [NASA 2025a][agency_nasa_gsfc_std_1000i]
 The Expanded Guidance groups the System Requirements Review with the two definition reviews that follow it.
 [NASA 2016b][agency_nasa_seh_expanded_vol2]
@@ -1182,8 +1182,7 @@ and A of the table above.
 An appendix of the handbook gives a sample breakdown for a liquid propulsion stage,
 which is the nearest thing in these sources to a standard set of headings for a launch vehicle stage.
 [DoD 1998][mil_hdbk_1811]
-It has nine top-level rows,
-namely structure,
+Its nine top-level rows are structure,
 thermal control,
 main propulsion,
 orientation control,
@@ -1215,7 +1214,7 @@ The growth allowance has a row of its own,
 and the other rows do not hide it.
 
 One older form needs a correction of scope,
-since it is an aircraft form and not a space vehicle form.
+since it is an aircraft form, not a space vehicle form.
 MIL-STD-1374A of 30 September 1977 prescribes weight and balance reporting forms for aircraft and rotorcraft,
 and a notice of 18 July 2005 cancelled it and pointed to a recommended practice numbered SAWE-RP8
 [DoD 1977][mil_std_1374a]
@@ -1250,7 +1249,8 @@ Its columns give the weight,
 the centre of gravity on three axes,
 the moments of inertia
 and the products of inertia.
-The text beside it states the basis of the values in one sentence.
+Beside it,
+one sentence states the basis of the values.
 "The weights and centers of gravity of the individual command and service modules and of the lunar module ascent and descent stages were measured prior to flight, and the inertial values were calculated."
 The table is a sequential mass statement of the kind that the defence handbook later described,
 and its sentence of basis separates the measured from the calculated.
@@ -1262,7 +1262,7 @@ It requires a policy instead.
 "The system engineering function shall define and apply the margin policy agreed between customer and supplier in compliance with Annex D.2.1<4.2>b.5."
 [ECSS 2017b][ecss_e_st_10c_rev1]
 The annex in question puts the policy in the systems engineering plan
-and says that it varies with the project phase,
+and makes it depend on the project phase,
 the product category
 and the maturity level.
 The same standard requires a technical budget for each engineering parameter that the project selects,
@@ -1318,10 +1318,10 @@ The nominal dry mass already includes the equipment margins,
 and the system margin applies on top of it.
 "The total dry mass at launch of the spacecraft shall include an ESA system level mass margin of 20 % of the nominal dry mass at launch (this shall include the equipment level margin as specified in R-M1-4)."
 [ESA 2012][esa_margin_philosophy_2012]
-Let $m\_{i}$ be the estimated mass of equipment $i$ before any margin,
-$k\_{i}$ its maturity margin as a fraction,
-$s$ the system margin as a fraction
-and $M\_{\mathrm{D}}$ the total dry mass at launch.
+Write $m\_{i}$ for the estimated mass of equipment $i$ before any margin,
+$k\_{i}$ for its maturity margin as a fraction,
+$s$ for the system margin as a fraction
+and $M\_{\mathrm{D}}$ for the total dry mass at launch.
 The document prints no formula,
 and the author writes its rules as one.
 
@@ -1352,7 +1352,7 @@ with all margins,
 at the end of life.
 [ESA 2012][esa_margin_philosophy_2012]
 
-The author draws one comparison from the two regimes.
+The comparison of the two regimes that follows is the author's.
 Both grade an allowance on each item by its maturity or heritage,
 and both then hold a separate margin for the system.
 They differ in the base of the second layer.
@@ -1411,7 +1411,7 @@ The handbook sets the rule for the general case.
 
 The Expanded Guidance outlines the requirements document in an appendix.
 [NASA 2016b][agency_nasa_seh_expanded_vol2]
-The author read the outline as far as its entry on vibroacoustics.
+The author's reading of the outline stopped at its entry on vibroacoustics.
 
 1. **Introduction.**
    Purpose and scope,
@@ -1445,7 +1445,7 @@ takes the form of an interface definition document.
 Its Revision F of July 2022 defines a docking interface that the partners of the International Space Station developed and first baselined in 2010
 [IDSS 2022][idss_idd_rev_f_2022].
 Its first two sections follow the outline of the requirements document,
-namely an introduction with purpose and scope,
+with an introduction giving purpose and scope,
 responsibility and change authority
 and conventions,
 and then the applicable and reference documents.
@@ -1479,9 +1479,8 @@ The European standard is ECSS-E-ST-10-24C Rev.1 of 15 November 2024
 [ECSS 2024][ecss_e_st_10_24c_rev1].
 Its file forbids the extraction of text,
 so the two quotations below are the author's transcriptions from the page.
-A reader might expect the standard to define the two documents among its terms.
 Its clause of terms defines nine,
-and neither document is among them.
+and neither of the two documents is among them.
 The working definitions are the statements of purpose in its annexes.
 The first of them places the requirements document inside the family of specifications.
 "For a product, the interface requirements document (IRD) is a specific type of technical requirements specification that defines the requirements for an interface or a collection of interfaces."
@@ -1497,8 +1496,7 @@ the definition of terms,
 the interface requirements
 and the aspects that each interface must address.
 Each requirement carries its verification requirement and says to which end of the interface it applies.
-The control document has five sections of its own,
-namely an introduction,
+The control document's own five sections are an introduction,
 responsibility,
 the applicable and reference documents,
 the definition of terms
@@ -1680,7 +1678,7 @@ The inactive configuration standard states its place among the hardware records.
 "The VDD is the equivalent of an as-built version for software."
 [NASA 2008][agency_nasa_std_0005]
 
-The handbook recommends ten items of content as a minimum.
+NASA's software handbook recommends ten items of content as a minimum.
 [NASA 2020a][agency_nasa_hdbk_2203]
 
 1. Full identification of the system and the software,
@@ -1768,7 +1766,7 @@ the software release document
 and the software user manual.
 
 The release document is the counterpart of NASA's version description.
-The standard abbreviates it as SRelD.
+Its abbreviation in the standard is SRelD.
 "The SRelD is a constituent of the DDF. Its purpose is to describe a given software version including known problems, limitations or restrictions with respect to its approved baseline."
 [ECSS 2025a][ecss_e_st_40c_rev1]
 Its annex fixes seven sections.
@@ -1792,7 +1790,7 @@ Its definition is an annex of the standard on configuration management
 [ECSS 2009c][ecss_m_st_40c_rev1].
 "The objective of the software configuration file is to provide the configuration status of the software configuration item. It controls its evolution during the programme or project life cycle."
 It has twelve sections,
-namely an introduction,
+which run from an introduction,
 the documents,
 the terms,
 an overview of the item,
@@ -1803,10 +1801,10 @@ the means necessary for the item,
 installation instructions,
 a change list,
 auxiliary information
-and the possible problems and known errors.
+to the possible problems and known errors.
 The inventory of the item is exact about what it lists.
 "The SCF shall list all files constituting the software configuration item: 1. source codes with name, version, description; 2. binary codes with name, version, description; 3. associated data files necessary to run the software; 4. media labelling references; 5. checksum values; 6. identification and protection method and tool description."
-Here SCF stands for the software configuration file.
+In that requirement SCF means the software configuration file.
 The section on means names the things outside the item that building and running it require,
 such as the compiler with its version.
 The change list separates the changes incorporated from those not yet incorporated.
@@ -1864,7 +1862,7 @@ from human rated space systems to business software.
 The European categories sort it by the worst consequence of the function it implements,
 reduced by one step where something else stands behind it.
 A description of control software can state either,
-and it should say which scheme it uses.
+and it should identify the scheme it uses.
 [NASA 2022a][agency_nasa_npr_7150_2d]
 [ECSS 2025c][ecss_q_st_80c_rev2]
 
@@ -1900,7 +1898,7 @@ ECSS-E-HB-11A
 ISO sells its standard,
 and its catalogue entry says of the 2013 edition that
 "This publication was last reviewed and confirmed in 2024. Therefore this version remains current."
-The definitions below reach this article through the handbook,
+The definitions below come at second hand through the handbook,
 which presents them as those of the ISO standard.
 
 | Level | NASA directive | European handbook, after ISO 16290 |
@@ -1939,7 +1937,7 @@ and its level 7 is
 "System prototype demonstration in a space environment"
 in the summary of levels.
 The nine definitions that the handbook's figure gives for 1995 match those of the summary.
-The white paper also says that the old level 7 was exceptional.
+The same paper treats the old level 7 as exceptional.
 "TRL 7 would normally only be performed in cases where the technology and/or subsystem application is mission critical and relatively high risk."
 [Mankins 1995][agency_nasa_mankins_1995]
 
@@ -1999,7 +1997,8 @@ first issued as a conference paper in 1988
 [Sadin, Povinelli and Rosen 1989][research_sadin_1989].
 The author confirmed the citation from two bibliographic records and did not read the paper,
 so this article cannot say how many levels it prints.
-The white paper of 1995 is the one link of the chain that this article reads at first hand,
+Of the links in the chain,
+the author holds only the white paper of 1995 at first hand,
 and it fixes the nine levels and their date.
 The earlier links rest here on five secondary accounts,
 three of them NASA's own,
@@ -2030,7 +2029,7 @@ The adoption notice makes those three reviews conditions of the three levels.
 It also rules that an element reaches level 8 only when the system that contains it passes its acceptance review,
 whatever the place of the element in the product tree.
 [ECSS 2014][ecss_e_as_11c]
-The handbook states the limits of any assessment in one sentence.
+The handbook puts the limits of any assessment into one sentence.
 "The measure provided by TRL assessment is valid for a given element, at a given point in time, and a given defined environment."
 [ECSS 2017a][ecss_e_hb_11a]
 
@@ -2053,7 +2052,7 @@ The European record is a list,
 the technology readiness status list of the systems engineering standard,
 which the supplier maintains and gives to the customer at the reviews of the early phases.
 It has eight columns,
-namely the critical function,
+which hold the critical function,
 the technology or element,
 the level currently declared and verified,
 the reference of the assessment report,
@@ -2078,7 +2077,7 @@ The GAO guide sets a higher bar for the moment at which a technology joins a for
 Given the difference between the scales,
 the two thresholds share a number and not necessarily a meaning.
 
-NASA's guide says that it does not address the maturity of software.
+NASA's guide leaves the maturity of software outside its scope.
 [Kimmel et al. 2020][agency_nasa_tra_guide]
 The directive's table gives each level a description for software,
 and the European handbook has annexes for software and for electronic components.
@@ -2157,7 +2156,7 @@ the same environment,
 the same use
 and a record that someone can inspect.
 That summary is the author's.
-The author did not search the European glossary for the word,
+It rests on no search of the European glossary for the word,
 since the author could read only part of that document.
 
 ## Published Vehicle Documents
@@ -2198,7 +2197,7 @@ which repeats each Electron value and passage that this article quotes from Vers
 Its page footers still name Version 7.0.
 The operator's page for Vulcan links the guide of October 2023
 [ULA Vulcan Centaur Page][ula_vulcan_centaur_page].
-The author did not confirm that the Falcon and Ariane 6 guides are the latest revisions.
+Whether the Falcon and Ariane 6 guides are the latest revisions remains unconfirmed.
 
 A user's guide is a planning document and says so.
 The Falcon guide
@@ -2302,10 +2301,10 @@ and that the table holds the odd value.
 Which value is correct the author cannot say.
 
 A unit conversion sharpens the comparison.
-Let $x\_{\mathrm{US}}$ be the numerical value of a quantity in a United States customary unit,
-$c$ the factor from that unit to the corresponding unit of the International System of Units,
+Suppose that $x\_{\mathrm{US}}$ is the numerical value of a quantity in a United States customary unit,
+that $c$ is the factor from that unit to the corresponding unit of the International System of Units,
 SI,
-and $x\_{\mathrm{SI}}$ the converted value.
+and that $x\_{\mathrm{SI}}$ is the converted value.
 The guide to the SI of the National Institute of Standards and Technology,
 NIST,
 sets out the procedure and tabulates the factors.
@@ -2394,8 +2393,8 @@ The author takes the width to be the largest dimension across the engine,
 which the sheet does not say.
 
 The second relation defines specific impulse.
-Let $I\_{\mathrm{sp}}$ be the specific impulse in seconds
-and $g\_{0}$ the standard acceleration of gravity,
+The relation takes $I\_{\mathrm{sp}}$ as the specific impulse in seconds
+and $g\_{0}$ as the standard acceleration of gravity,
 which the NIST guide gives as exactly 9.80665 metres per second squared.
 
 $$
@@ -2432,10 +2431,8 @@ and that a reader can check a sheet which states all four against itself.
 
 The third relation is the ideal rocket equation,
 which neglects drag and gravity.
-Let $\Delta u$ be the change of velocity in metres per second,
-$m\_{0}$ the mass at ignition
-and $m\_{1}$ the mass at the end of the burn,
-both in kilograms.
+Its change of velocity $\Delta u$ is in metres per second,
+and its mass at ignition $m\_{0}$ and mass at the end of the burn $m\_{1}$ are both in kilograms.
 NASA's page calls the ratio of the two the mass ratio.
 
 $$
@@ -2471,10 +2468,10 @@ and add 2 percent of the calculated propellant as residuals.
 Let $m\_{\mathrm{p}}$ be the propellant to load,
 $\delta$ the margin on velocity change as a fraction
 and $r$ the residual fraction.
-The document prints no formula.
-For one manoeuvre at one specific impulse,
-the author writes its rules as one expression
-and takes the total dry mass at launch as the mass at the end of the burn.
+Again the document prints no formula,
+and the author supplies the expression below,
+for one manoeuvre at one specific impulse.
+It takes the total dry mass at launch as the mass at the end of the burn.
 
 $$
 \begin{aligned}
@@ -2551,10 +2548,10 @@ The two figures agree if the dispersion of performance follows a normal distribu
 and the reserve guards against a shortfall only.
 That reading is the author's,
 and neither guide states a distribution.
-Let $z$ be the number of standard deviations that the reserve covers,
-$\Phi$ the cumulative distribution function of the standard normal distribution
-and $P$ the probability of reaching the target orbit.
-The author writes the reading as follows.
+The symbol $z$ stands for the number of standard deviations that the reserve covers,
+$\Phi$ for the cumulative distribution function of the standard normal distribution
+and $P$ for the probability of reaching the target orbit.
+In those symbols the reading is as follows.
 
 $$
 P = \Phi \left( z \right)
@@ -2570,7 +2567,7 @@ The same table puts the one-sided point for 99 percent at 2.326.
 A reserve that guarded against a shortfall and an excess alike would need 2.576 standard deviations for the same probability.
 [NIST e-Handbook][nist_ehandbook_normal_cdf]
 The 2.33 of the two guides therefore marks a one-sided level of confidence,
-and a sheet that states a confidence level should say which side it covers.
+and a sheet that states a confidence level should specify the side it covers.
 
 The Electron guide states no margin,
 no confidence level
@@ -2686,8 +2683,9 @@ The manual does not reconcile them,
 and it does not say whether they describe different conditions or differ only by rounding.
 
 The choice among them carries into any quantity derived from the thrust.
-Let $W$ be the weight of the vehicle
-and $a$ the acceleration that the thrust alone would give it,
+Two more symbols enter,
+the weight of the vehicle $W$
+and the acceleration $a$ that the thrust alone would give it,
 with $F$ and $W$ in the same unit.
 NASA's page on the ratio of thrust to weight relates the two,
 and it notes that a rocket must develop more thrust than its weight in order to lift off.
@@ -2761,7 +2759,7 @@ Here TLI is translunar injection.
 A footnote marks the whole block.
 "*Data are approximate"
 Each element then repeats a fixed set of labels,
-namely the contractor,
+for the contractor,
 height,
 diameter,
 weight fuelled and unfuelled,
@@ -2874,7 +2872,7 @@ The three sheets state heritage in four forms.
    column against column.
    [Ball Aerospace 2020][ball_bcp_small]
 
-The counts in the second form describe the maker and not the bus.
+The counts in the second form describe the maker rather than the bus.
 None of the three sheets states a failure,
 an anomaly
 or the number of units of the offered bus that have flown.
@@ -2904,7 +2902,8 @@ The guides state their records in five ways.
   [ULA 2023][ula_vulcan_users_guide_2023]
 - **A count of payloads.**
   "More than 50 satellites have been deployed to orbit by Electron"
-  is a count of satellites and not of launches.
+  counts satellites,
+  not launches.
   [Rocket Lab 2022][rocket_lab_electron_pug_7]
 - **Pedigree by serial number.**
   "Engines installed on the Artemis II core stage are serial numbers 2047, 2059, 2061, and 2062."
@@ -2939,8 +2938,7 @@ a run of $n$ successes has probability $R^{n}$.
 Let $C$ be a level of confidence as a fraction
 and $R\_{\mathrm{L}}$ the lowest reliability under which a run of $n$ successes keeps a probability of at least $1 - C$.
 None of the guides states such a bound.
-The author writes it as follows,
-under the assumption of independent flights of equal reliability.
+The author derives one under the assumption of independent flights of equal reliability.
 
 $$
 R_{\mathrm{L}} = \left( 1 - C \right)^{1/n}
@@ -2963,8 +2961,9 @@ In launch services the operator writes the interface control document and the cu
 The Vulcan guide makes the signed document binding.
 "The mission ICD is approved by the ULA mission manager and the customer and becomes a contractually binding document when signed."
 [ULA 2023][ula_vulcan_users_guide_2023]
-Here ULA is United Launch Alliance,
-the operator of the vehicle.
+ULA,
+United Launch Alliance,
+is the operator of the vehicle.
 The Ariane 6 manual gives its equivalent precedence over every other technical document in the case of ambiguity.
 [Arianespace 2021][arianespace_ariane_6_users_manual]
 The Vulcan practice matches the standards described above,
@@ -3218,7 +3217,7 @@ Six rules go with the table.
   [SpaceX 2025][spacex_falcon_users_guide_v8]
   [Rocket Lab 2022][rocket_lab_electron_pug_7]
   [NASA 1968][agency_nasa_saturn_v_flight_manual_sa503]
-  A sheet should say which document governs when the two disagree.
+  The sheet should name the document that governs when the two disagree.
 
 ### The History Section
 
@@ -3295,7 +3294,7 @@ The main exceptions follow.
   The growth allowance table is in addition a reproduction in a NASA memorandum and not the standard itself.
 - **Military documents.**
   Every military document came from a mirror site,
-  and the author judged its currency from the mirror's listings and not from the official index.
+  and the author judged its currency from the mirror's listings rather than from the official index.
   MIL-STD-961E with Change 4,
   MIL-HDBK-61B
   and MIL-STD-31000B appear current.
@@ -3372,7 +3371,7 @@ The main exceptions follow.
   The author read Version 8.0 of the Electron guide and the operator's page for Vulcan in November 2026,
   and compared only the values and passages that this article quotes.
   The author did not confirm that the Falcon and Ariane 6 guides are the latest revisions.
-  The author read the Falcon cover date from an image.
+  The Falcon cover date comes from an image.
   The RL10 and Vinci sheets came from an archive,
   and the Vinci sheet carries no date.
   The table of parameters rests on the text of each guide,
