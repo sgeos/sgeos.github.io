@@ -129,7 +129,8 @@ Paragraph numbers below are those of the interim directive.
 
 ### What Counts
 
-The directive opens with the event and not with the report.
+The directive opens with the event,
+not with the report.
 A mishap is
 "an unplanned event resulting in at least one of the following"
 and the list that follows names occupational injury or illness,
@@ -148,7 +149,7 @@ or activation of a safety-critical system that affects the safety of the crew or
 is a mishap or a close call whether or not injury or damage occurred
 [NASA 2026][agency_nasa_nid_8621_157].
 
-The same directive says what does not count.
+The directive also says what does not count.
 Damage in a test is not a mishap when three conditions hold together.
 The damage caused no injury,
 illness
@@ -190,7 +191,7 @@ Its Type A injury cell follows revision D and the appendix of definitions
 [NASA 2020][agency_nasa_npr_8621_1d],
 for a reason that the [Epistemic State](#epistemic-state) section gives.
 
-The directive also says how to reach the dollar figure.
+The directive says how to reach the dollar figure.
 The director of the center or the manager of the programme computes the direct cost,
 with the concurrence of the safety office,
 "by adding all of the actual or estimated costs of damaged or destroyed property, mission failure, lost commodity"
@@ -204,8 +205,8 @@ schedule delays
 and the cost of corrective action
 [NASA 2026][agency_nasa_nid_8621_157].
 
-The author writes the sum and the rule of the worse measure as equations.
-The formalisation is the author's and not the directive's.
+The author writes the sum and the rule of the worse measure as equations,
+a formalisation absent from the directive.
 Let $D$ be the direct cost,
 $C\_{\mathrm{p}}$ the cost of damaged or destroyed property,
 $C\_{\mathrm{m}}$ the cost of mission failure,
@@ -294,7 +295,7 @@ when nobody classifies it.
 The event does not enter the agency's mishap information system,
 and
 "There is no requirement for a CAP with defined actions, timelines, verification, and closure,"
-where CAP stands for corrective action plan,
+where CAP is the corrective action plan,
 the directive's term
 [Starliner Program Investigation Team 2026][agency_nasa_starliner_cft_2026]
 [NASA 2026][agency_nasa_nid_8621_157].
@@ -315,7 +316,7 @@ The directive sets a deadline for each step
 | Every 30 workdays | Status of corrective actions until the plan is closed |
 | 10 workdays from tasking | Lessons learned |
 
-The first record is an entry in a database and not a document.
+The first record is a database entry instead of a document.
 An appendix fixes its fields under five questions,
 who,
 what,
@@ -355,7 +356,7 @@ must ensure that
 The preface gives the reason for the last word.
 "The investigation and resulting products outlined in this NPR will not be used to direct or justify disciplinary action"
 [NASA 2026][agency_nasa_nid_8621_157].
-NPR stands for NASA Procedural Requirements.
+NPR is the abbreviation of NASA Procedural Requirements.
 
 ### The Report
 
@@ -407,7 +408,7 @@ a description of each structured analysis technique used,
 and an event and causal factor tree or a similar diagram of the mishap
 [NASA 2026][agency_nasa_nid_8621_157].
 
-Two rules govern what the report may conclude.
+Two requirements govern what the report may conclude.
 The investigators must
 "Use a structured analysis (such as Fault Tree Analysis or Human Factors Analysis) technique"
 to establish what happened and why.
@@ -528,9 +529,9 @@ A fault tree closes out the physical failure scenarios in an appendix,
 and an event and causal factor tree shows the path from the proximate cause to the root causes.
 The board stated the proximate cause in one sentence.
 "The Board determined the Genesis mishap proximate cause to be that the G-switch sensors did not activate the EST due to the improper orientation on the relay cards of SRC-AU boxes."
-EST stands for the event sequence timer,
-SRC for the sample return capsule
-and AU for its avionics unit.
+In that sentence EST is the event sequence timer,
+SRC the sample return capsule
+and AU its avionics unit.
 
 The N-Prime report organises its root causes by the four levels of a human factors taxonomy
 that a later section describes,
@@ -708,7 +709,7 @@ and the European regulation on investigation states the last three in its own te
 [European Union 2010][eu_reg_996_2010].
 
 The twelve months are a hope more than a rule.
-ICAO's manual reports a review of fatal accidents to large aircraft between 1990 and 2016.
+The manual reports a review of fatal accidents to large aircraft between 1990 and 2016.
 Of those with a public final report,
 a quarter were public within one year
 and about two thirds within two
@@ -770,7 +771,7 @@ The discipline of the format lies in the wall between its parts
 [ICAO 2024a][icao_annex_13]
 [ICAO 2024b][icao_doc_9756_part_iv].
 The analysis may draw only on what the factual part records,
-and the manual adds that
+and the manual states the rule as
 "no new facts should be introduced in the analysis part."
 The conclusions list the findings and then the causes or contributing factors,
 and the Annex asks that the list
@@ -806,7 +807,7 @@ NASA's contributing factor is one whose removal
 The two definitions overlap without coinciding,
 and a factor that made the consequences worse without making the event more likely
 is a contributing factor in the Annex's sense alone.
-That comparison is an inference from the two texts.
+The comparison rests on inference from the two texts.
 
 Both definitions in the Annex end with the same sentence,
 that identifying a cause or a contributing factor
@@ -937,16 +938,16 @@ Its proposal of 2019 set out four,
 numbered from Class 1 to Class 4
 and modelled on NASA and Air Force practice
 [FAA 2019][reg_faa_nprm_2019].
-The final rule of 2020 dropped them,
-and the reason is instructive.
+The final rule of 2020 dropped them
+and gave the reason.
 "The FAA reviewed the regulatory requirements associated with each of the proposed mishap classes and agrees there were no significant differences among the regulatory requirements for each class. The requirements to report, respond to, and investigate mishaps are incumbent upon an operator regardless of a mishap's severity"
 [FAA 2020][reg_faa_final_rule_2020].
 A severity class earns its place only when something depends on it.
-The same preamble says that the agency intends the fourth outcome,
+In the preamble the agency says that it intends the fourth outcome,
 high risk,
 "to cover events akin to a near miss or close-call."
 
-The regulation also defines the tier below a mishap.
+The regulation defines the tier below a mishap.
 "Anomaly means any condition during licensed or permitted activity that deviates from what is standard, normal, or expected, during the verification or operation of a system, subsystem, process, facility, or support equipment"
 [FAA 2026a][reg_14cfr_401_7].
 And it has its own version of the exemption for expected damage.
@@ -995,7 +996,7 @@ and
 It must also
 "identify and implement preventative measures for avoiding recurrence of the mishap prior to the next flight, unless otherwise approved by the Administrator"
 [FAA 2026b][reg_14cfr_450_173].
-The rule prescribes no format for the final report.
+The rule leaves the format of the final report open.
 The agency's advisory circular,
 which does not bind,
 recommends NASA's.
@@ -1004,10 +1005,12 @@ recommends NASA's.
 The circular lists the same six sections,
 asks that the plan provide for
 "the recording of any dissenting opinions,"
-and adds that
+and advises that
 "Corrective actions should not only address technical root causes, but also any organizational root causes."
-It also asks for a step that NASA's directive leaves out on the author's reading,
-saying that
+It also asks for a step that NASA's directive,
+on the author's reading,
+leaves out.
+In the circular's words,
 "an operator's plan should include a process for following up to verify the implementation and effectiveness of preventative measures."
 
 ### Closure and Return to Flight
@@ -1134,8 +1137,8 @@ and the deliberations of the investigators,
 including their findings,
 causes
 and recommendations.
-The privilege does not cover facts,
-which pass to the legal investigation
+Facts fall outside it
+and pass to the legal investigation
 [DoD 2019][mil_dodi_6055_07].
 A public report of an Air Force accident investigation board shows the result.
 Its Summary of Facts and its Statement of Opinion are separate parts
@@ -1221,7 +1224,8 @@ The standard also lists the minimum contents of a hazard record,
 The European Cooperation for Space Standardization,
 ECSS,
 publishes the standards under which the European Space Agency and its contractors work.
-Its unit of record is the nonconformance and not the mishap.
+Its unit of record is the nonconformance,
+not the mishap.
 The current standard on the subject is the first revision of issue C,
 dated 1 March 2018
 [ECSS 2018][ecss_q_st_10_09c_rev1].
@@ -1246,7 +1250,7 @@ A minor nonconformance is any that
 "by definition cannot be classified as major."
 Two rules of classification stand out.
 The class follows consequence,
-and a note adds that
+and a note narrows which consequences count.
 "Classification of nonconformances is not based on their consequences on cost and schedule."
 And doubt resolves upward.
 "In case of doubt, the internal NRB shall classify nonconformances as major"
@@ -1360,7 +1364,7 @@ The standard states when a report may close
 2. "All defined inspections and tests have been performed, and their results verified and reported on or traceable from the NCR."
 3. "Related RFWs are approved."
 
-NCR stands for nonconformance report and RFW for request for waiver.
+NCR is the nonconformance report and RFW the request for waiver.
 The supplier's product assurance representative closes the report,
 and a major report closes
 "only after customer PA endorsement,"
@@ -1510,7 +1514,7 @@ until it identifies the root causes that lead to corrective action
 Its reliability standard requires the contractor to report a major anomaly or failure to the agency immediately,
 orally or by any other means
 [JAXA 2012][jaxa_jmr_004c].
-The same standard sets the strictest closing rule among the standards that this article surveys
+The standard's closing rule is the strictest in the survey
 [JAXA 2012][jaxa_jmr_004c].
 "Close-out of each anomaly or failure shall require at least all of the following"
 and six conditions follow.
@@ -1538,7 +1542,7 @@ The handbook is a former military standard that the department redesignated in 1
 with no change but a new cover,
 and the cover restricts it to use as guidance.
 Its text therefore still says shall
-where it now offers guidance and not a requirement.
+where it now offers guidance rather than a requirement.
 Its steps are failure reporting,
 failure analysis,
 failure verification,
@@ -1549,9 +1553,9 @@ Verification means confirming that the reported failure was real,
 since
 "All reported failures shall be verified as actual or an explanation provided for lack of verification."
 
-The handbook prescribes no form
+The handbook imposes no form
 [DoD 1995][mil_hdbk_2155].
-It asks that a failure report identify the failed item,
+It expects a failure report to identify the failed item,
 the symptoms,
 the test conditions
 and the operating time at failure,
@@ -1607,7 +1611,7 @@ M_{\mathrm{I}} = \frac{M_{\mathrm{C}}}{1 - \alpha}
 \tag{6}
 $$
 
-The handbook explains the instantaneous value as
+The reliability design handbook explains the instantaneous value as
 "The MTBF that the equipment currently on test would exhibit if we stopped the reliability growth and continued testing,"
 where MTBF stands for the mean time between failures
 [DoD 1998][mil_hdbk_338b].
@@ -1704,8 +1708,8 @@ The demonstrated value has a direct use.
 If the programme stops changing the design,
 the failure rate stays constant,
 and the probability that a mission passes with no failure follows the exponential law.
-Let $M$ be a constant mean time between failures in hours
-and $R(\tau)$ the probability of no failure in a mission of $\tau$ hours.
+Write $M$ for a constant mean time between failures in hours
+and $R(\tau)$ for the probability of no failure in a mission of $\tau$ hours.
 
 $$
 R(\tau) = e^{-\tau / M}
@@ -1754,7 +1758,7 @@ The ECSS glossary states the contrast in one line.
 "Corrective action is taken to prevent recurrence whereas preventive action is taken to prevent occurrence"
 [ECSS 2023][ecss_s_st_00_01c_rev1].
 
-The same standard sets out a method in nine steps,
+The problem-solving standard sets out a method in nine steps,
 numbered from zero
 [CEN 2018][en_9136_2018].
 
@@ -1829,7 +1833,7 @@ The same overview supplies the test for each item on the tree.
 "If the action, deficiency, or decision in question were corrected, eliminated or avoided, would the undesired outcome be prevented or avoided?"
 An item that passes stays on the tree as a cause,
 and an item that fails comes off.
-It also supplies three reasons to stop asking why.
+The overview also gives three reasons to stop asking why.
 The analysis has reached the organizational factors,
 or a problem that the organization cannot correct,
 or the end of the data
@@ -1873,7 +1877,8 @@ $$
 Two independent faults with probabilities of 0.01 and 0.02
 give 0.0298 through an OR gate
 and 0.0002 through an AND gate.
-The handbook warns about the assumption.
+Independence is an assumption,
+and the handbook warns about it.
 "If A and B are not independent events, then P(Q) may be significantly greater than P(A)P(B)"
 [Stamatelatos et al. 2002][agency_nasa_fault_tree_handbook_2002].
 A common cause,
@@ -1911,12 +1916,12 @@ A fault tree cannot find the scenario that nobody thought to draw.
 The simplest method is to ask why until the answer stops being a symptom.
 One guide from the United States government describes the five whys as
 "a simple problem-solving technique that helps to get to the root of a problem quickly"
-and adds that
+and allows that
 "It often takes three to five whys, but it can take more than five!"
 [CMS 2014a][ref_cms_five_whys].
 The Japanese quality standard requires the method by name for serious cases
 [JAXA 2008][jaxa_jmr_005a].
-The same guide states its limit.
+The guide warns of the method's limit.
 "Note that the Five Whys technique may not always help you to identify the root cause"
 [CMS 2014a][ref_cms_five_whys].
 A single chain of whys follows one path,
@@ -1938,8 +1943,8 @@ and the team sorts candidate causes along the bones by category
 [CMS 2014b][ref_cms_fishbone].
 The diagram collects candidates.
 It does not test them,
-so each still needs the counterfactual test above.
-That caution is the author's inference,
+so each still needs the counterfactual test.
+The author draws that caution by inference,
 since the guide read for this article describes the diagram's purpose and states no limit.
 
 ### Human Factors Classification
@@ -1963,7 +1968,7 @@ NASA requires the analysis for its most serious classes
 and the N-Prime board organised its root causes along the four levels
 [NOAA N-Prime Mishap Investigation Board 2004][agency_nasa_nprime_2004].
 
-The defence guide makes two rules that keep the method honest
+The defence guide sets two constraints that keep the method honest
 [DoD 2022][mil_dod_hfacs_8_0].
 The first forces the analysis below the surface.
 "Every unsafe act will include at least one individual precondition."
@@ -1975,8 +1980,8 @@ The four levels correspond closely to NASA's ladder.
 The unsafe act is usually the proximate cause,
 the precondition and the supervision are intermediate,
 and the organizational influence is the root.
-That correspondence is an inference,
-and neither document states it.
+Neither document states that correspondence,
+which the author infers.
 
 ## Voluntary and Confidential Reporting
 
@@ -2017,8 +2022,9 @@ and only of a reporter who chose to be reachable.
 The European regulation on occurrence reporting takes a third course and makes the protection a legal duty of the employer,
 as the section on civil aviation described
 [European Union 2014][eu_reg_376_2014].
-On the author's reading,
-all three rest on the reasoning behind the defence privilege.
+All three,
+on the author's reading,
+rest on the reasoning behind the defence privilege.
 People tell the truth about an event when nobody can use the telling against them.
 
 ## What the Standards Share
@@ -2043,8 +2049,8 @@ and each item names the sources behind it.
    [NASA 2026][agency_nasa_nid_8621_157]
    [ICAO 2024a][icao_annex_13]
    [FAA 2026a][reg_14cfr_401_7].
-   The defence instruction defines a near miss
-   but assigns it no class
+   A near miss has a definition in the defence instruction
+   but no class
    [DoD 2019][mil_dodi_6055_07].
    ECSS resolves doubt upward
    [ECSS 2018][ecss_q_st_10_09c_rev1].
@@ -2115,9 +2121,9 @@ and each item names the sources behind it.
    ICAO's manual and NASA's overview both provide for a probable cause
    [ICAO 2024b][icao_doc_9756_part_iv]
    [NASA 2003][agency_nasa_rca_overview_2003].
-   ICAO's manual,
+   An undetermined or unexplained cause has a place in ICAO's manual,
    NASA's directive
-   and NASA's handbook provide for a cause that remains undetermined or unexplained
+   and NASA's handbook
    [ICAO 2024b][icao_doc_9756_part_iv]
    [NASA 2026][agency_nasa_nid_8621_157]
    [NASA 2008][agency_nasa_hdbk_8739_18].
@@ -2125,7 +2131,7 @@ and each item names the sources behind it.
    NASA requires both,
    the second by a matrix
    [NASA 2026][agency_nasa_nid_8621_157].
-   ICAO's manual asks that each recommendation name its addressee
+   Under ICAO's manual each recommendation should name its addressee
    [ICAO 2024b][icao_doc_9756_part_iv].
 10. **Separate what the programme does to the item from what it does about the cause.**
     ECSS distinguishes the disposition from the corrective and the preventive action
@@ -2165,7 +2171,7 @@ The regimes differ on three points that a designer of a report must decide.
 | Japanese reliability standard, the anomaly or failure | A major anomaly or failure reported at once, otherwise not examined | Change proven by test and preventive action proven effective |
 | Defence failure reporting, the failure | Not examined | Corrective action verified, or an approved reason for none |
 
-Each row condenses the section above that treats the regime.
+Each row condenses the earlier section on its regime.
 The NASA row rests on the interim directive
 [NASA 2026][agency_nasa_nid_8621_157],
 the FAA row on the rule and the agency's page on the process
@@ -2190,7 +2196,7 @@ Others close only when the record shows that the action worked.
 The industry standard gives the two their names,
 implementation verification and effectiveness verification
 [CEN 2018][en_9136_2018].
-The second is harder,
+Effectiveness verification is harder,
 because the proof that a rare failure will not recur is the absence of an event.
 The Japanese standard asks for proof by test,
 and the reliability handbooks offer a statistical answer in the growth of the mean time between failures
@@ -2199,9 +2205,9 @@ and the reliability handbooks offer a statistical answer in the growth of the me
 [DoD 2011][mil_hdbk_189c].
 
 The arithmetic of a failure-free run shows how little the absence of an event proves.
-Let $p$ be the probability that the failure occurs on one trial,
+Write $p$ for the probability that the failure occurs on one trial,
 the same on every trial and independent between trials,
-and let $n$ be the number of trials.
+and $n$ for the number of trials.
 The probability $P\_{n}$ of at least one failure in the $n$ trials is
 
 $$
@@ -2328,7 +2334,8 @@ It matters because a defect of the simulator calls for a different corrective ac
 and because a programme that blames its tools too readily learns nothing.
 The counterfactual test applies to this field as to any cause.
 Would a simulator that behaved as documented have prevented the outcome?
-This field is the author's addition and comes from no standard read here.
+The author adds the field,
+and none of the standards read for the article supplies it.
 
 ### Strength of the Action
 
@@ -2341,7 +2348,7 @@ then one that adds a warning,
 and last one that adds a procedure or training.
 For the gravest outcomes the standard advises against relying on the last kind alone.
 A report whose only action is a reminder to take more care has probably stopped at the proximate cause.
-The review of root cause analysis cited above reports the same weakness in practice,
+The review by Peerally and colleagues reports the same weakness in practice,
 finding
 "the endemic tendency of investigators to settle for administrative and perhaps 'weaker' solutions (such as reminders) rather than those that address the latent causes"
 [Peerally et al. 2017][research_peerally_2017].
@@ -2368,8 +2375,8 @@ The main exceptions follow.
   The defence handbook on failure reporting and the Ariane 5 inquiry report are scans.
   The author read their quotations from the page images
   and also matched the Ariane quotations against an unofficial transcription.
-  The author likewise read the equations of the reliability design handbook
-  and the endorsement form of the N-Prime report from page images
+  Page images likewise supplied the equations of the reliability design handbook
+  and the endorsement form of the N-Prime report
   [DoD 1995][mil_hdbk_2155]
   [Lions 1996][esa_ariane_501_1996]
   [DoD 1998][mil_hdbk_338b]
@@ -2387,7 +2394,7 @@ The main exceptions follow.
   [DoD 2022][mil_dod_hfacs_8_0]
   [USAF Accident Investigation Board][mil_usaf_aib_uh1n_2023]
   [NASA 2003][agency_nasa_rca_overview_2003].
-  The author quoted the two European regulations on investigation and occurrence reporting from consolidated versions,
+  Quotations from the two European regulations on investigation and occurrence reporting come from consolidated versions,
   which state that they have no legal effect and that the text in the Official Journal is authentic
   [European Union 2010][eu_reg_996_2010]
   [European Union 2014][eu_reg_376_2014].
@@ -2410,7 +2417,7 @@ The main exceptions follow.
   The article relies on their owners' free guidance
   and on the free preview of the European standard on problem solving,
   which a distributor hosts as the Slovenian national adoption of the standard.
-  The preview holds the definitions and the titles of the nine steps and not the text of the steps
+  The preview holds the definitions and the titles of the nine steps but not the text of the steps
   [ISO Documented Information][iso_documented_information]
   [IAQG 2020][iaqg_9100_2016_overview]
   [CEN 2018][en_9136_2018].
@@ -2426,7 +2433,7 @@ The main exceptions follow.
   [United States Code 2023][mil_10usc2254]
   [USAF Accident Investigation Board][mil_usaf_aib_uh1n_2023].
 - **Translations.**
-  The author read the two Japanese standards in the agency's English translations,
+  The author's copies of the two Japanese standards are the agency's English translations,
   and the Japanese text takes precedence over them
   [JAXA 2008][jaxa_jmr_005a]
   [JAXA 2012][jaxa_jmr_004c].
@@ -2445,26 +2452,27 @@ The main exceptions follow.
   and its discussion of classification,
   and not its technical analyses
   [Starliner Program Investigation Team 2026][agency_nasa_starliner_cft_2026].
-  The author read the contents,
+  Of the SpaceShipTwo report the author read the contents,
   summary,
   findings,
   probable cause
-  and recommendations of the SpaceShipTwo report,
-  and not its factual sections in full
+  and recommendations,
+  but not the factual sections in full
   [NTSB 2015][ntsb_aar_15_02].
   The agency's notice on the earlier Starliner flight states only that a review of a High Visibility Close Call took place
   [NASA News 2020][agency_nasa_starliner_oft_hvcc_2020].
 - **The European alert system.**
-  The agency's pages describe the system,
+  ESA's pages describe the system,
   and the author could not obtain its operating procedure
   [ESA Quality Support Division][esa_tec_qdpa_division].
 - **A review from another field.**
-  The critique of root cause analysis that the article cites studies health care and not aerospace
+  The critique of root cause analysis that the article cites studies health care,
+  a field outside aerospace
   [Peerally et al. 2017][research_peerally_2017].
 
 **Dates.**
-The author read the documents in November 2026,
-and several are in motion.
+The reading dates from November 2026,
+and several of the documents are in motion.
 NASA's interim directive expires in July 2027
 [NASA 2026][agency_nasa_nid_8621_157].
 Amendment 20 to Annex 13 becomes applicable in November 2028,
