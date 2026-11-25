@@ -38,7 +38,7 @@ no mission requirements document
 and no mission success criteria
 [ECSS 2017][ecss_e_st_10c_rev1]
 [ECSS 2008a][ecss_e_st_70c].
-NASA offers its tables of review criteria as recommended practice and not as mandatory text
+NASA offers its tables of review criteria as recommended practice rather than as mandatory text
 [NASA 2024c][agency_nasa_npr_7123_1d].
 The NASA mission reports examined compare planned and actual values in their consumables and performance tables,
 and not in their sequences of events
@@ -126,7 +126,8 @@ The two regimes name these documents differently.
 | Permission to launch | Certification of flight readiness | Authorisation to proceed for launch |
 | The account after flight | Mission report and Final Mission Report | Mission reports, with contents left open |
 
-The pairs in the table are the author's alignment and not a mapping that either regime states.
+The pairs in the table are the author's alignment,
+and neither regime states such a mapping.
 The sections below give the text behind each row.
 The NASA terms come from the directives on project management and on systems engineering,
 the Systems Engineering Handbook,
@@ -161,13 +162,14 @@ Its status needs a caution.
 The page for this directive in the agency's directives library states that an interim directive,
 NID 7120.148,
 "is the interim directive to NPR 7120.5F and contains the most recent requirements."
-NPR stands for NASA Procedural Requirements and NID for NASA Interim Directive.
+NPR and NID are the initials of NASA Procedural Requirements and NASA Interim Directive.
 The interim directive took effect on 9 December 2024
 and prints an expiration date of 9 December 2025
 [NASA 2024b][agency_nasa_nid_7120_148].
 That date had passed when the author read the page in November 2026,
 and the page still pointed to the interim text.
-The author could not determine whether NASA extended it.
+Whether NASA extended it,
+the author could not determine.
 The interim directive reproduces the directive in full,
 and its change history ends with the same Change 4.
 Every passage that this article quotes from the directive appears in both texts.
@@ -190,18 +192,18 @@ which the agency's management handbook repeats in its running text
 | Phase E | Operations and Sustainment | Key Decision Point E, which precedes launch |
 | Phase F | Closeout | Key Decision Point F, after the Decommissioning Review |
 
-The directive defines the gate by who acts at it.
+NPR 7120.5F defines the gate by who acts at it.
 "A KDP is the event where the Decision Authority determines the readiness of a program or project to progress to the next phase of the life cycle and establishes the content, cost, and schedule commitments for the ensuing phase(s)"
 [NASA 2024a][agency_nasa_npr_7120_5f].
-KDP stands for key decision point.
+KDP means key decision point.
 One transition does not follow its decision at once.
 "Transition to the following phase occurs immediately following KDP approval except for the transition from Phase D to E, where transition occurs following on-orbit checkout."
 
-The directive names the Decision Authority by the category of the project.
+Which official serves as the Decision Authority depends on the category of the project.
 "For programs and Category 1 projects, the Decision Authority is the NASA AA. The NASA AA may delegate this authority to the MDAA. For Category 2 and 3 projects, the Decision Authority is the MDAA"
 [NASA 2024a][agency_nasa_npr_7120_5f].
-AA stands for Associate Administrator
-and MDAA for Mission Directorate Associate Administrator.
+In that passage AA means Associate Administrator
+and MDAA means Mission Directorate Associate Administrator.
 The decision therefore belongs to one named official.
 That a review informs the decision and does not take it is the author's reading of the definition.
 
@@ -301,12 +303,12 @@ The appendix expects a project to change them.
 "Tailoring and customizing are expected for projects and programs."
 It asks only that
 "The decision not to tailor and customize life-cycle review criteria should be justified to the ETA,"
-where ETA stands for Engineering Technical Authority.
+where ETA is the Engineering Technical Authority.
 Inside the tables,
 asterisks mark the products that a directive requires.
 The glossary places the binding version of the criteria elsewhere.
 "Success criteria are documented in the corresponding technical review plan."
-The author infers from these passages that the appendix is guidance
+These passages lead the author to infer that the appendix is guidance
 and that the binding text for any one review is the plan the project wrote for it.
 
 ### European Phases and Reviews
@@ -362,7 +364,7 @@ The operations standard calls the review after commissioning a flight qualificat
 It divides phase E into sub-phases E1 and E2
 "in accordance with ECSS-M-ST-10"
 although the saved text of that standard holds no such division.
-This article writes the names of reviews in full for that reason.
+For that reason the names of reviews appear in full throughout.
 
 ### How a European Review Runs
 
@@ -386,8 +388,8 @@ Each review has a written procedure,
 and the standard fixes what the procedure must settle.
 "The review procedure shall define the: 1. Prerequisites for the go-ahead of the review as planned 2. Review objectives 3. Success criteria"
 [ECSS 2008b][ecss_m_st_10_01c].
-A European review therefore takes its success criteria from its own procedure
-and not from a table in the standard.
+The success criteria of a European review therefore come from its own procedure
+rather than from a table in the standard.
 The review examines a data package that must comply with the list of documents specified for the review
 and must suffice to demonstrate that the project has achieved the review's objectives.
 The standard names six meetings,
@@ -478,8 +480,8 @@ The first comes early.
 The second comes later and goes deeper.
 "Operations Concept (OpsCon): Developed later in the life cycle and baselined at PDR, a more detailed description of how the flight system and the ground system are used together to ensure that the concept of operation is reasonable."
 ConOps and OpsCon are the directive's abbreviations for the two names,
-and PDR stands for Preliminary Design Review.
-The directive says what the second should cover.
+and PDR is the Preliminary Design Review.
+A further passage of the directive sets out what the second should cover.
 "The OpsCon should describe how the flight system and ground system work together across mission phases for planning, training, launch, cruise, critical activities, science observations, and end of mission to achieve the mission."
 It allows a project to merge the two.
 "They may exist as a single product or separate products."
@@ -531,7 +533,7 @@ The section on the physical environment asks for more than a list of conditions.
 The section on scenarios ties the document to the requirements that will follow it.
 "A good practice is to label each of these scenarios to facilitate requirements traceability"
 and the handbook's example labels take the form DRM-0100 and DRM-0200,
-where DRM stands for design reference mission.
+where DRM is a design reference mission.
 The off-nominal scenarios have a stated purpose.
 "These scenarios should reveal any additional capabilities or safeguards that are needed in the system."
 
@@ -541,7 +543,7 @@ A common belief holds that the European system engineering standard defines a co
 It does not.
 ECSS-E-ST-10C Rev.1 of 15 February 2017 defines a mission description document in its Annex B
 [ECSS 2017][ecss_e_st_10c_rev1].
-The saved text of the standard holds no occurrence of the phrases concept of operations or operations concept.
+Neither the phrase concept of operations nor the phrase operations concept occurs in the saved text of the standard.
 The content lies in two places.
 
 The first is the mission description document.
@@ -581,7 +583,7 @@ The fifth section assesses the concept against the preliminary requirements and 
 The sixth has a floor.
 "The MDD shall provide the list of identified risk related to the concept, including as a minimum technology, contingencies handling, and programmatic aspects"
 [ECSS 2017][ecss_e_st_10c_rev1].
-MDD stands for mission description document in this standard.
+In this standard MDD is short for mission description document.
 The standard on requirements expands the same abbreviation as mission definition document
 [ECSS 2009b][ecss_e_st_10_06c].
 
@@ -666,9 +668,9 @@ and the Institute of Electrical and Electronics Engineers.
 The handbook compares the two.
 "As shown, the ANSI outline lends itself to new systems while the IEEE standard is well suited to system upgrades with its initial focus on the current system"
 [FHWA Systems Engineering for ITS][ref_fhwa_conops_template].
-ANSI stands for the American National Standards Institute,
+ANSI denotes the American National Standards Institute,
 under whose designation the first guide appears,
-and IEEE for the third of the bodies named above.
+and IEEE the third of the bodies named above.
 The first outline is the nearer of the two to NASA's Appendix S,
 which likewise has sections on the environment,
 on the support environment
@@ -695,8 +697,8 @@ with the line
 The aeronautics institute's guide now bears the designation ANSI/AIAA G-043B-2018
 and the title Guide to the Preparation of Operational Concept Documents
 [AIAA 2018][ref_aiaa_g_043b_2018].
-The author confirmed that designation from a registry record only,
-because the publisher's page refused access.
+Because the publisher's page refused access,
+the author confirmed that designation from a registry record only.
 
 ## Objectives, Requirements and Success Criteria
 
@@ -719,7 +721,7 @@ and the Mission Directorate Associate Administrator approves them.
 The Project Plan governs the project's requirements,
 and the programme manager approves them.
 
-The directive defines success as a subset of those requirements.
+The definition in NPR 7120.5F makes success a subset of those requirements.
 "Success Criteria. That portion of the top-level requirements that defines what is to be achieved to successfully satisfy NASA Strategic Plan objectives addressed by the program or project"
 [NASA 2024a][agency_nasa_npr_7120_5f].
 For a science mission it defines two grades of requirement.
@@ -747,8 +749,8 @@ The phrase full mission success occurs in none of the NASA texts read for this a
 The directive's own vocabulary is baseline and threshold science requirements,
 mission success criteria
 and minimum mission success criteria.
-The author did not obtain a public example of a programme's requirements on a project,
-so this article shows no worked set of minimum success criteria.
+With no public example of a programme's requirements on a project in hand,
+this article shows no worked set of minimum success criteria.
 
 ### Risk Classes
 
@@ -765,14 +767,15 @@ It defines four classes of risk tolerance for a mission or an instrument.
 | C | Moderate tolerance. Medium priority | 1 to 3 years. Medium complexity. Medium cost |
 | D | High tolerance. Low priority | Less than 1 year. Medium to low complexity. Medium to low cost |
 
-The directive words the classes by what drives them.
+NPR 8705.4B words the classes by what drives them.
 "Class A: The lowest risk tolerance that is driven by technical objectives"
 [NASA 2024d][agency_nasa_npr_8705_4b].
 "Class D: High risk tolerance that is driven more by programmatic constraints than technical objectives."
 The Mission Directorate designates the class,
 and it does so early.
 "The Mission Directorate designates the mission or instrument risk tolerance class as early in the formulation process as possible but no later than the KDP B Decision Memo."
-The table of considerations is an aid and not a formula.
+The table of considerations is an aid,
+not a formula.
 "The considerations provided in the table below are not definitive, nor is any specific mission criterion alone intended to be the ultimate driver to designating a mission or instrument risk tolerance class."
 
 ### The European Chain
@@ -848,7 +851,7 @@ CO2M is the document's short name for the mission.
 The document does not treat its text as final.
 "It shall be noted that the document is considered a living document, which will be updated after consultancy with experts and according to new requirement insights."
 
-The saved text of the document holds no occurrence of the term success criteria
+A search of the saved text of the document finds no occurrence of the term success criteria
 [ESA 2020][esa_co2m_mrd_2020].
 The author infers that in this European example success means compliance with the numbered requirements.
 The document does not say so.
@@ -937,7 +940,7 @@ Of the surface infrastructure that the architecture deploys before the crew arri
 "the successful completion of these various activities would be part of the decision criteria for launch of the first crew from Earth."
 It places a second gate at Mars.
 "Before committing the crew to Mars ascent and return to Earth, full systems checkout of the ascent vehicle and the MTV would be required."
-MTV stands for Mars transfer vehicle.
+MTV is the report's abbreviation for the Mars transfer vehicle.
 A reference mission of this kind therefore carries its own go or no-go points,
 long before anyone writes a flight rule.
 
@@ -968,9 +971,9 @@ the time after which two planets that start abreast of each other in their orbit
 A NASA educational page by David Stern derives it from the rates at which Earth and Mars go round the Sun,
 with Earth one full orbit ahead of Mars at the end of each synodic period
 [Stern 2004][agency_nasa_stargazers_21d].
-Let $T\_{\mathrm{I}}$ be the sidereal orbital period of the inner planet,
-$T\_{\mathrm{O}}$ that of the outer planet
-and $S$ the synodic period,
+Write $T\_{\mathrm{I}}$ for the sidereal orbital period of the inner planet,
+$T\_{\mathrm{O}}$ for that of the outer planet
+and $S$ for the synodic period,
 all in the same unit of time.
 
 $$
@@ -1013,7 +1016,7 @@ and a rationale.
 Item 002,
 for example,
 is a ground rule that the architecture will provide abort opportunities throughout all mission phases to the maximum extent possible.
-Its rationale says that the study will examine the feasibility of aborts as time allows.
+The rationale column states that the study will examine the feasibility of aborts as time allows.
 
 The form has three properties worth copying.
 Every assumption has a number,
@@ -1078,9 +1081,10 @@ and it
 ESA publishes the mission analysis of its Jupiter mission,
 the Jupiter Icy Moons Explorer or JUICE,
 as a Consolidated Report on Mission Analysis.
-The author read issue 3,
+Issue 3,
 revision 2,
 of 25 April 2017
+is the one that the author read
 [ESA 2017][esa_juice_crema_2017].
 The server that holds it lists later sets of trajectory data and no later report,
 so this is the latest report text that the author found and not the latest analysis.
@@ -1155,9 +1159,9 @@ A linear sum is pessimistic and assumes that the manoeuvres depend fully on one 
 A root sum square is optimistic and assumes that they are independent.
 The report names the two rules and prints neither as a formula,
 so the following statement of them is the author's.
-Let $\Delta V\_{i}$ be the cost of the $i$th manoeuvre at a chosen percentile,
+The symbol $\Delta V\_{i}$ denotes the cost of the $i$th manoeuvre at a chosen percentile,
 in metres per second,
-and let each sum run over the manoeuvres aggregated.
+and each sum runs over the manoeuvres aggregated.
 
 $$
 \begin{aligned}
@@ -1181,9 +1185,10 @@ A Monte Carlo analysis of one phase found the real cost between the two rules,
 at 74 to 79 percent of the way from the root sum square to the linear sum,
 and the report takes 75 percent for the budget
 [ESA 2017][esa_juice_crema_2017].
-Let $\bar{c}\_{\mathrm{LS}}$ and $\bar{c}\_{\mathrm{RSS}}$ be the two totals divided by the number of fly-bys,
-$f$ that fraction
-and $\Delta V\_{\mathrm{GA}}$ the average stochastic cost that the budget allows for each gravity assist.
+In the next relation,
+$\bar{c}\_{\mathrm{LS}}$ and $\bar{c}\_{\mathrm{RSS}}$ are the two totals divided by the number of fly-bys,
+$f$ is that fraction
+and $\Delta V\_{\mathrm{GA}}$ is the average stochastic cost that the budget allows for each gravity assist.
 
 $$
 \Delta V_{\mathrm{GA}} = \bar{c}_{\mathrm{RSS}} + f \left( \bar{c}_{\mathrm{LS}} - \bar{c}_{\mathrm{RSS}} \right)
@@ -1198,7 +1203,9 @@ With $f$ at 0.75 the relation gives 8.0 metres per second for each gravity assis
 which the report rounds to 8.
 The stochastic budget is therefore neither of the two rules but a stated point between them,
 fixed by a simulation.
-The author's reading is that this report treats the margin as a property of navigation,
+This report,
+as the author reads it,
+treats the margin as a property of navigation,
 computed and tabulated,
 where other documents add it as a percentage.
 
@@ -1234,9 +1241,9 @@ The unallocated margin is about 3 percent of the total delta-v.
 The paper gives the scale of the budget in a sentence.
 "LRO launch mass is required to be less than 2000 kg, of which about 900 kg is fuel mass"
 [Beckman 2007][agency_nasa_lro_mission_design].
-LRO stands for Lunar Reconnaissance Orbiter.
+The paper writes the orbiter's name as LRO.
 
-The author draws four features of form from this table.
+From this table the author draws four features of form.
 Each row is a manoeuvre or a phase in the order of flight.
 Each row carries both the velocity change and the propellant that pays for it.
 Most rows state the basis of their number,
@@ -1257,15 +1264,16 @@ with mass and without delta-v.
 The most explicit definition of margin in the documents read is a rule of NASA's Goddard Space Flight Center.
 Its standard of design rules,
 GSFC-STD-1000I of 19 August 2025,
-is a standard of that Center and not a mandatory standard of the agency
+is a standard of that Center,
+not a mandatory standard of the agency
 [NASA 2025b][agency_nasa_gsfc_std_1000i].
 Rule 1.06 requires that
 "Mission-level resource margins shall be met in accordance with Table 1.06-1."
-The notes to that table define the terms.
-Let $M\_{\mathrm{B}}$ be the basic mass,
-$M\_{\mathrm{G}}$ the mass growth allowance,
-$M\_{\mathrm{P}}$ the predicted mass
-and $M\_{\mathrm{A}}$ the allowable mass.
+The notes to that table define the terms,
+which the next two relations write as $M\_{\mathrm{B}}$ for the basic mass,
+$M\_{\mathrm{G}}$ for the mass growth allowance,
+$M\_{\mathrm{P}}$ for the predicted mass
+and $M\_{\mathrm{A}}$ for the allowable mass.
 The predicted mass is the basic mass with its growth allowance.
 
 $$
@@ -1297,7 +1305,7 @@ more than 2 percent at the System Integration Review
 and zero in Phase D.
 
 The test that a reviewer applies at each of these milestones is the author's formalisation of the table.
-Let $m\_{\mathrm{req}}$ be the margin in percent that the table sets for the review in question.
+In that test $m\_{\mathrm{req}}$ is the margin in percent that the table sets for the review in question.
 
 $$
 m > m_{\mathrm{req}}
@@ -1321,7 +1329,7 @@ The first fixes the vocabulary.
 [NASA 2025b][agency_nasa_gsfc_std_1000i].
 The second separates dry mass from propellant.
 "Margin and MGA apply to dry mass only. Fuel margins are handled through Delta-V margins applied against the predicted mass."
-MGA stands for mass growth allowance.
+MGA is the standard's abbreviation for the mass growth allowance.
 The propellant row of the table accordingly holds no percentage.
 It holds a statistical requirement of three standard deviations.
 A footnote builds it from worst-case mass properties of the spacecraft,
@@ -1349,7 +1357,7 @@ It requires that a budget of impulsive manoeuvres add the gravity losses that th
 On mass it requires a system margin of 20 percent of the nominal dry mass at launch
 and 2 percent of propellant residuals.
 The document does not use the words deterministic or stochastic.
-That division comes from the mission analysis report above.
+That division comes from the Jupiter mission analysis report.
 
 The author writes the delta-v rules of this document as one sum.
 Let $\Delta V\_{\mathrm{acc}}$ be the delta-v of the accurately calculated manoeuvres,
@@ -1394,7 +1402,7 @@ and it applies a margin of 100 percent to the propellant for attitude control by
 It then computes propellant backwards.
 "The propellant computation procedure starts with the computation of the propellant required to perform the de-orbiting manoeuvre and then proceeds backward in the mission timeline ending with the propellant needed for the correction of launcher injection errors."
 The reason lies in its formula.
-Let $P\_{\mathrm{EOL}}$ be the propellant for the manoeuvres at the end of life,
+In that formula $P\_{\mathrm{EOL}}$ is the propellant for the manoeuvres at the end of life,
 $m\_{\mathrm{dry}}$ the dry mass of the satellite,
 $P\_{\mathrm{RES}}$ the propellant residuals,
 $P\_{\mathrm{UNC}}$ the allowance for gauging uncertainty,
@@ -1420,7 +1428,7 @@ $$
 The propellant of each earlier phase uses the same form,
 with the propellant of every later phase added to the mass that the burn must move.
 For the phase of mission operations,
-let $P\_{\mathrm{OP}}$ be its propellant,
+$P\_{\mathrm{OP}}$ denotes its propellant,
 $\Delta V\_{\mathrm{OP}}$ its delta-v
 and $V\_{\mathrm{e,OP}}$ its exhaust velocity.
 
@@ -1435,15 +1443,16 @@ $$
 [ESA 2019][esa_delta_v_guidelines_2019]
 
 The formula for the beginning of life adds $P\_{\mathrm{OP}}$ in its turn.
-The author notes a consequence.
-Nobody can read a budget built this way off a table of delta-v alone,
+One consequence,
+which the author notes,
+is that nobody can read a budget built this way off a table of delta-v alone,
 since each row depends on the rows after it.
 The guideline sets the residuals at 1 percent
 and the gauging allowance at 2 percent of the maximum propellant load of the selected tank,
 and a system margin of 15 percent on dry mass where the satellite's requirements are silent
 [ESA 2019][esa_delta_v_guidelines_2019].
 
-The guideline works its procedure through an example satellite
+Through an example satellite the guideline works its procedure
 and warns of its own figures.
 "It is highlighted that the numbers provided in this example may not be accurate"
 [ESA 2019][esa_delta_v_guidelines_2019].
@@ -1515,7 +1524,7 @@ Rule A1-56 begins
 [NASA 2002][agency_nasa_nsts_12820_vol_a].
 Its rationale opens
 "The purpose of this rule is to minimize the possibility of invoking a flight rule as a result of transducer failures, shifts, or errors introduced in the communications path from the vehicle to the MCC."
-MCC stands for Mission Control Center.
+MCC there refers to the Mission Control Center.
 The rule tells the controller what to do,
 and the rationale tells a later reader when the rule would no longer apply.
 
@@ -1577,7 +1586,7 @@ A further rule gives the commander responsibility for the conduct of the flight,
 within the framework of the flight rules,
 when the crew cannot communicate with Mission Control.
 
-The volume grades equipment for the decision to launch
+For the decision to launch the volume grades equipment
 [NASA 2002][agency_nasa_nsts_12820_vol_a].
 A mandatory element is one that crew safety requires,
 or that the rules for launch go or no-go,
@@ -1602,7 +1611,7 @@ The rationale of that paragraph is the nearest thing to a definition that the Sh
 "Launch commit criteria are designed to ensure those systems that are monitorable operate within acceptable limits during the final hours in the launch countdown."
 It also says what a deviation costs.
 "Any deviation must be accounted for, either by repair, replacement, or a waiver from the MMT."
-MMT stands for Mission Management Team.
+MMT refers to the Mission Management Team named earlier.
 The author found no definition of launch commit criteria in a NASA directive.
 
 A more recent definition comes from the Commercial Crew Program,
@@ -1626,7 +1635,8 @@ mission termination criteria,
 and
 "rules and criteria for emergencies and anomalies not covered by existing contingency procedures"
 which the standard relates to multiple or unforeseen failures for which no pre-defined recovery exists.
-The author's reading is that the launch hold criteria answer to the launch commit criteria
+In the author's judgement,
+the launch hold criteria answer to the launch commit criteria
 and the remaining mission rules to the flight rules.
 
 ## Readiness Reviews and the Decision to Fly
@@ -1640,7 +1650,7 @@ and who says so?
 Appendix G of the systems engineering directive describes the Operational Readiness Review by what it must confirm.
 "The ORR ensures that all system and support (flight and ground) hardware, software, personnel, procedures, supporting capabilities, and user documentation accurately reflect the deployed state of the system and are operationally ready"
 [NASA 2024c][agency_nasa_npr_7123_1d].
-ORR stands for Operational Readiness Review.
+The quotation uses ORR for that review.
 Its table recommends twelve entrance criteria.
 Among them,
 the project has completed its ground testing,
@@ -1684,7 +1694,7 @@ a policy directive fixes the sequence and the signatures.
 It is NASA Policy Directive 8610.24C,
 which the agency revalidated on 2 April 2025 with Change 3
 [NASA 2025a][agency_nasa_npd_8610_24c].
-The directive describes four steps.
+Its text describes four steps.
 
 1. The Launch Vehicle Readiness Review,
    30 to 60 days before launch,
@@ -1704,7 +1714,7 @@ The directive describes four steps.
 The spacecraft project holds its own Mission Readiness Review before the second step
 [NASA 2025a][agency_nasa_npd_8610_24c].
 The sources do not agree on the timing of that step.
-The directive says in one clause both that the Flight Readiness Review falls between 3 and 12 days before launch
+In one clause the directive says both that the Flight Readiness Review falls between 3 and 12 days before launch
 and that it falls about 3 days before,
 and the management handbook says about 5 days
 [NASA 2022a][agency_nasa_pm_handbook_2022].
@@ -1712,16 +1722,17 @@ and the management handbook says about 5 days
 The certificate comes at the third step.
 "The Certificate of Flight Readiness (CoFR) is signed at the conclusion of LRR"
 [NASA 2025a][agency_nasa_npd_8610_24c].
-LRR stands for Launch Readiness Review.
+The Launch Readiness Review of the third step appears there as LRR.
 The authority to sign descends by delegation.
 The Associate Administrator of the Space Operations Mission Directorate is responsible for certifying the readiness of the launch vehicle.
 That official delegates the authority to the Director for Launch Services,
 who delegates the signing to the manager of the Launch Services Program.
-The directive then lists who else signs.
+Beyond that manager,
+the directive lists who else signs.
 "In addition to the LSP Manager, signatories to the CoFR shall include the NASA Spacecraft Mission Director, the NLM, the launch services contractor representative, the LSP ITAs, and a range official."
-LSP stands for Launch Services Program,
-NLM for NASA Launch Manager
-and ITA for Independent Technical Authority.
+The abbreviations of the list expand as Launch Services Program for LSP,
+NASA Launch Manager for NLM
+and Independent Technical Authority for ITA.
 The programme keeps the record.
 "A record of all LSP prelaunch reviews, action items disposition, and the original CoFR will be maintained by the LSP."
 
@@ -1749,8 +1760,8 @@ The Mission Directorate Associate Administrator chairs that last review and the 
 The handbook places the decision of Key Decision Point E at its end,
 and the signature with it.
 "The Certification of Flight Readiness (COFR) is signed at the conclusion of the Agency FRR."
-FRR stands for Flight Readiness Review.
-The handbook describes the role of the safety review as letting senior safety and engineering management
+FRR abbreviates Flight Readiness Review.
+In the handbook the role of the safety review is to let senior safety and engineering management
 "either concur or nonconcur in program decisions to proceed with a launch or significant flight activity."
 
 The Commercial Crew Program's plan shows the practice in detail.
@@ -1776,7 +1787,7 @@ The plan gives the poll a rule and a limit.
 The members sign,
 and
 "The CTS CoFR Certificate is considered endorsed when all signatures have been obtained."
-CTS stands for Crew Transportation System.
+CTS is the Crew Transportation System.
 An appendix gives the words of the chair's own statement.
 "I have concluded, with the concurrence of the Flight Readiness Review Board that pending satisfactory completion of standard open work, the CTS is ready to execute the mission, as briefed,"
 it begins,
@@ -1799,7 +1810,7 @@ The minutes of the review for the flight STS-100,
 which met at the Kennedy Space Center on 5 April 2001,
 run to six pages
 [NASA 2001][agency_nasa_sts_100_frr_minutes].
-STS stands for Space Transportation System.
+The prefix STS is short for Space Transportation System.
 They name the chair and the presenters
 and summarise each presentation under the name of its organisation.
 The summary for payload processing reports one exception to the certificate of flight readiness as closed
@@ -1807,7 +1818,7 @@ and a second as open with an estimated date of completion.
 A section on exceptions and action items records that no organisation submitted an exception to the review
 and that two action items went to the International Space Station Program
 for closure at the Prelaunch Mission Management Team meeting.
-The minutes then record the poll.
+The poll comes next in the minutes.
 The chair polled the principal managers and organisations,
 and all of them responded ready to support the mission.
 The Manager of Launch Integration signed the minutes,
@@ -1856,7 +1867,9 @@ The fifth is to authorise the use of the ground segment for operations in orbit.
 The review does not stand alone.
 "The results of the ORR shall be presented at the flight readiness review (FRR)."
 
-The saved text of the project planning standard holds no wording of go or no-go
+The project planning standard,
+in its saved text,
+holds no wording of go or no-go
 [ECSS 2009a][ecss_m_st_10c_rev1].
 The authorisation to proceed for launch is its nearest equivalent.
 The passages read name no signatory and no certificate for that authorisation.
@@ -1880,7 +1893,7 @@ On the NASA side the directives name the plan and leave its contents to the proj
 The standard defines the plan in one sentence.
 "The mission operations plan (MOP) contains all the rules, procedures and timelines necessary to implement the in-orbit operations for the mission during all mission phases in accordance with the mission objectives and respecting any constraints imposed by the design of the space and ground segments"
 [ECSS 2008a][ecss_e_st_70c].
-MOP stands for mission operations plan.
+Its short name in the standard is MOP.
 The plan also holds the rules and procedures for contingency operations.
 After an introduction and a list of documents,
 Annex G gives it four sections.
@@ -2034,8 +2047,8 @@ and describes it in three sentences
 The Systems Engineering Handbook places the detail in the procedures and the rules.
 "Additional detail in the form of operational guidelines and constraints should be incorporated in mission operations procedures and flight rules"
 [NASA 2016a][agency_nasa_se_handbook_2016].
-The author obtained no NASA flight plan or book of procedures for this article,
-so the outline of those documents above rests on the European standard.
+Since the author obtained no NASA flight plan or book of procedures,
+the outline of those documents above rests on the European standard.
 
 ## Reports After Flight
 
@@ -2052,7 +2065,7 @@ and the first of its recommended success criteria sets the standard for a compar
 [NASA 2024c][agency_nasa_npr_7123_1d].
 The Post-Flight Assessment Review belongs to human space flight.
 "The PFAR evaluates how well mission objectives were met during a mission and identifies all flight and ground system anomalies that occurred during the flight and determines the actions necessary to mitigate or resolve the anomalies for future flights of the same spacecraft design."
-PFAR stands for Post-Flight Assessment Review.
+PFAR is the short form of that review's name.
 The appendix recommends six entrance criteria for it,
 which require that the project has dispositioned all anomalies,
 made the documentation available,
@@ -2167,10 +2180,10 @@ The text above the table states the agreement as a tolerance.
 The consumed row is consistent with that statement to the nearest percent.
 The actual total falls 30 pounds short of the plan,
 a difference of about 5 percent of the planned figure.
-The author writes that difference as a formula.
-Let $q\_{\mathrm{A}}$ be the actual value of a quantity,
-$q\_{\mathrm{P}}$ its planned value in the same unit
-and $\delta$ the difference in percent of the plan.
+The author writes that difference as a formula,
+with $q\_{\mathrm{A}}$ as the actual value of a quantity,
+$q\_{\mathrm{P}}$ as its planned value in the same unit
+and $\delta$ as the difference in percent of the plan.
 
 $$
 \delta = \frac{q_{\mathrm{A}} - q_{\mathrm{P}}}{q_{\mathrm{P}}} \times 100
@@ -2240,7 +2253,7 @@ without comment.
 Each test objective receives a verdict in a paragraph,
 including the case in which the flight produced nothing.
 "The conditions at landing did not support this DTO; consequently no data were collected for the DTO."
-DTO stands for development test objective.
+A DTO is a development test objective.
 
 Three practices recur across the two reports.
 The assessment restates each objective before judging it.
@@ -2280,7 +2293,8 @@ and the disposition.
 
 The Apollo report ends with nine numbered conclusions
 [NASA 1969][agency_nasa_apollo_11_mission_report].
-They are findings and not recommendations,
+They are findings,
+not recommendations,
 as in
 "The two-man prelaunch checkout and countdown for ascent from the lunar surface were well planned and executed."
 
@@ -2299,7 +2313,7 @@ A flight qualification review ends the commissioning,
 in-orbit operations reviews recur through the utilisation phase,
 and two reviews end the mission.
 "Phase E2 shall be concluded by the end-of-life review (ELR), which shall verify that the mission has completed its useful operation or service and that the procedures for disposal are in place."
-ELR stands for end-of-life review.
+That review goes by ELR in the standard.
 The mission close-out review then ends phase F,
 and its purpose is
 "to assess the performance of the services provided and to confirm proper disposal of space and ground segments."
@@ -2337,7 +2351,7 @@ It compares behaviour with prediction.
 And it gives the accuracy of a manoeuvre.
 "Post manoeuvre assessment based on Doppler data indicated that manoeuvre accuracy was within 0.034%."
 
-The author found in neither European report a table of requirement against achieved value.
+In neither European report did the author find a table of requirement against achieved value.
 That absence is an observation about two documents and not a finding about ESA practice at large.
 
 One European document does come with a fixed outline at the end of a mission.
@@ -2353,8 +2367,8 @@ justifications for any non-compliance
 and,
 by an ECSS addition,
 "a justification for the selection of the disposal option."
-The author did not read ISO 24113,
-which its publisher sells.
+Its publisher sells ISO 24113,
+and the author did not read it.
 ESA's own standard,
 which carries the marking For Official Use,
 adds a report that states how the project implemented and verified its compliance
@@ -2375,8 +2389,9 @@ Every regime asks for lessons and none prescribes their form.
 NASA's directive on programmes and projects defines a lesson as
 "Captured knowledge or understanding gained through experience which, if shared, would benefit the work of others"
 [NASA 2024a][agency_nasa_npr_7120_5f].
-The agency's knowledge policy says that a project prepares its Final Mission Report together with its lessons,
-under the agency's knowledge policy
+The same directive pairs the Final Mission Report with the documentation of the mission's lessons,
+which the agency's knowledge policy describes
+[NASA 2024a][agency_nasa_npr_7120_5f]
 [NASA 2019a][agency_nasa_npd_7120_6a].
 The launch service directive requires lessons and corrective actions after each mission,
 and the European operations standard requires reports on
@@ -2468,7 +2483,7 @@ An agency page describes one of the active analogues only by what it simulates.
 The Crew Health and Performance Exploration Analog is a series of missions that
 "simulate year-long stays on the surface of Mars"
 [NASA 2026b][agency_nasa_chapea_page].
-The author found no NASA page that states by name what that analogue does not reproduce.
+No NASA page that the author found states by name what that analogue does not reproduce.
 The pattern holds on the European side.
 ESA's page on its cave training course lists the resemblances,
 among them
@@ -2575,7 +2590,7 @@ before it says what the site may still teach
 [Preston et al. 2012][esa_catalogue_planetary_analogues].
 Another qualifies one of the uses that it lists,
 "surface EVA in terrestrial gravity"
-where EVA stands for extravehicular activity.
+where EVA is extravehicular activity.
 The author reads the qualification as a statement of a limit.
 And where a comparison needs scaling,
 the entry says so.
@@ -2803,7 +2818,7 @@ One rule of the standard protects a template against quiet omission.
 "When a section or subsection of a template is not applicable, the section or subsection shall be retained for completeness"
 and marked as not applicable
 [DoD 2012][mil_std_3022].
-A reader then knows that the author considered the heading and found nothing to put under it.
+A reader then knows that the writer of the document considered the heading and found nothing to put under it.
 NASA's handbook points to this standard,
 saying that the outline of its verification and validation report
 "could be utilized as a tailorable template to incorporate into M&S activities"
@@ -2824,7 +2839,7 @@ The glossary defines fidelity as the degree to which a model or simulation repro
 and it adds that a writer should describe fidelity with respect to the measures or standards used in stating it.
 The thesis reports a distinction that matters to any reader of a simulated result.
 "According to Pace, simulation fidelity is an absolute concept while simulation validity is a relative concept, dependent upon the simulation application."
-The author draws the consequence that a stand-in of low fidelity can be valid for a modest use,
+From that distinction the author draws the consequence that a stand-in of low fidelity can be valid for a modest use,
 and one of high fidelity invalid for an ambitious one.
 The file of the thesis forbids copying,
 and the author transcribed these passages by hand.
@@ -2836,7 +2851,9 @@ The author did not read the guide itself.
 The site gives a name to the use of a model beyond its validation.
 Prediction is the
 "Use of a CFD model to foretell the state of a physical system under conditions for which the CFD model has not been validated."
-CFD stands for computational fluid dynamics.
+CFD,
+the subject of the site,
+is computational fluid dynamics.
 The site is frank about what supports a prediction.
 "The best one can do is point to the verification results and the most similar validation case."
 Its overview sorts the uses of a result into three levels,
@@ -2919,8 +2936,8 @@ and its results transfer only where an argument shows that they do.
 
 The paper's table of scale factors shows such a scheme
 [Wolowicz et al. 1979][agency_nasa_tp_1435].
-Let $n$ be the ratio of a length in the model to the same length in the aircraft
-and $k\_{V}$ the ratio of their velocities.
+Write $n$ for the ratio of a length in the model to the same length in the aircraft
+and $k\_{V}$ for the ratio of their velocities.
 Under Froude scaling the ratio of the gravity fields is one,
 and equal Froude numbers then require the velocity ratio that the table gives,
 the square root of the length ratio.
@@ -2947,7 +2964,7 @@ to the game's planet Eve.
 The game's community wiki states the relation between the two bodies.
 "Eve is the second planet from Kerbol, the closest planet to Kerbin, and KSP's analogue for the planet Venus"
 [Kerbal Space Program Wiki 2026a][ref_ksp_wiki_eve].
-KSP stands for Kerbal Space Program,
+In the quotation KSP is the game itself,
 Kerbol is the game's star
 and Kerbin is its counterpart of Earth.
 
@@ -2959,9 +2976,9 @@ in the revisions that the author retrieved in November 2026
 [Kerbal Space Program Wiki 2026a][ref_ksp_wiki_eve]
 [Kerbal Space Program Wiki 2026b][ref_ksp_wiki_kerbin].
 The wiki is a community source.
-Its editors are players and not the game's developer,
-the author did not check its numbers against the game,
-and the author did not establish which version of the game each number describes.
+Its editors are players rather than the game's developer,
+and the author neither checked its numbers against the game
+nor established which version of the game each number describes.
 Every figure for Eve and Kerbin below carries that weakness.
 
 **Intended use.**
@@ -3003,12 +3020,13 @@ without a unit,
 while the wiki's text says that scale height varies with altitude,
 which it calls a change from versions of the game before 1.0
 [Kerbal Space Program Wiki 2026b][ref_ksp_wiki_kerbin].
-The author treats those numbers as doubtful and omits them.
+Treating those numbers as doubtful,
+the author omits them.
 
 The second table compares each planet with its own home world.
 The fact sheet prints the ratio of Venus to Earth for each quantity
 [Williams 2024a][agency_nasa_venus_fact_sheet].
-The author computed the ratio of Eve to Kerbin from the wiki's values
+The ratio of Eve to Kerbin is the author's computation from the wiki's values
 [Kerbal Space Program Wiki 2026a][ref_ksp_wiki_eve]
 [Kerbal Space Program Wiki 2026b][ref_ksp_wiki_kerbin].
 
@@ -3060,7 +3078,7 @@ after NASA's requirement M&S 11
 The consequences are the author's reading of the ratios.
 
 - **The planetary system is far smaller than the real one.**
-  The wiki says of the home world that
+  Of the home world the wiki states that
   "Kerbin has approximately one-tenth the radius of Earth and 1/113th the mass"
   [Kerbal Space Program Wiki 2026b][ref_ksp_wiki_kerbin].
   The orbit of Venus is about 11 times the size of Eve's orbit.
@@ -3079,7 +3097,7 @@ The consequences are the author's reading of the ratios.
   an inner planet reached from a home planet whose orbit is larger in the same proportion,
   therefore survives the change of scale
   so far as the semi-major axes and the periods describe it.
-  The tables record no eccentricity and no inclination for either system.
+  No eccentricity and no inclination appear in the tables for either system.
 - **The planet is not a scaled Venus.**
   Venus is smaller,
   lighter
@@ -3101,7 +3119,7 @@ The consequences are the author's reading of the ratios.
   and the highest temperature that the wiki records for Eve is 420 K
   [Williams 2024a][agency_nasa_venus_fact_sheet]
   [Kerbal Space Program Wiki 2026a][ref_ksp_wiki_eve].
-  The wiki also says of Eve's atmosphere that
+  On Eve's atmosphere the wiki adds that
   "The pressure-altitude profile is globally constant and independent of temperature."
   No result about heating,
   aerodynamic loads
@@ -3122,7 +3140,7 @@ The consequences are the author's reading of the ratios.
 After NASA's requirement M&S 13 and its recommendation on aspects not validated,
 the record must say that this illustration validated nothing
 [NASA 2024e][agency_nasa_std_7009b].
-The author compared no result of the game with any referent.
+The author's comparison sets no result of the game against any referent.
 The tables compare inputs,
 which are properties that the sources give for the planets,
 and not outputs.
@@ -3140,7 +3158,7 @@ It can support a comparison between two designs flown in the same game,
 as a statement about the game,
 and the transfer of that comparison to Venus is an assumption that the record must name.
 It cannot support an absolute quantity.
-This article records no delta-v for either planet,
+The illustration states no delta-v for either planet,
 and the ratios above are enough to show that a budget for Eve is not a budget for Venus.
 
 **Warnings and uncertainty.**
@@ -3181,7 +3199,7 @@ and the analogue report all insist
 [NASA 2024e][agency_nasa_std_7009b]
 [Keeton et al. 2011][agency_nasa_analog_assessment_tool].
 
-A comparison of this kind cannot validate the stand-in.
+Such a comparison cannot validate the stand-in.
 A table of ratios compares inputs.
 Validation compares results with a referent,
 and nothing in the table does that.
@@ -3218,7 +3236,7 @@ and each item names the sources behind it.
    NASA requires the technical team to take part in developing entrance and success criteria,
    and its glossary places the success criteria in the review plan
    [NASA 2024c][agency_nasa_npr_7123_1d].
-   The ECSS review standard requires a procedure that defines prerequisites,
+   Under the ECSS review standard a procedure must define prerequisites,
    objectives
    and success criteria
    [ECSS 2008b][ecss_m_st_10_01c].
@@ -3260,9 +3278,9 @@ and each item names the sources behind it.
 8. **Take the foreseeable decisions in advance and write the reason beside each.**
    The Shuttle flight rules pair every rule with a rationale
    [NASA 2002][agency_nasa_nsts_12820_vol_a].
-   The ECSS mission operations plan holds mission rules,
+   Mission rules,
    launch hold criteria
-   and mission termination criteria
+   and mission termination criteria sit in the ECSS mission operations plan
    [ECSS 2008a][ecss_e_st_70c].
 9. **Validate the procedures before flight and record the status of each.**
    The ECSS operations standard requires a matrix of procedures with their validation status,
@@ -3302,7 +3320,7 @@ and each item names the sources behind it.
     [NASA 1969][agency_nasa_apollo_11_mission_report].
     The Shuttle report tracks each in a numbered table
     [NASA 1997][agency_nasa_sts_81_mission_report].
-    The ECSS operations standard prescribes the contents of an operations anomaly report
+    For an operations anomaly report the ECSS operations standard prescribes the contents
     [ECSS 2008a][ecss_e_st_70c].
 14. **Say what a stand-in is for, how it differs and what follows.**
     The NASA standard requires records of intended use,
@@ -3517,11 +3535,11 @@ The exceptions follow.
   The quotations from them match that layer.
   The author read the header and most rows of the lunar orbiter's budget from the page image,
   and four of its rows match the text layer.
-  The author read the headers of the two Apollo tables from page images.
+  The headers of the two Apollo tables likewise came from page images.
   The minutes of the STS-100 Flight Readiness Review are a scan with no text layer,
   from an archive copy of a file that NASA released with the material on the Columbia accident.
-  The author read all six pages from page images,
-  and the article paraphrases them and quotes nothing from them.
+  From page images the author read all six pages,
+  which the article paraphrases without quoting.
 - **Documents marked For Official Use.**
   Five ESA files carry that marking on every page although the agency serves them from public addresses.
   They are the margin philosophy,
@@ -3543,8 +3561,8 @@ The exceptions follow.
   on a registry record,
   on the highway handbook
   and on a NASA page that reproduces definitions.
-  The author did not obtain the report of the study group on fidelity,
-  and its definition rests on the excerpt in the thesis.
+  The definition of the study group on fidelity rests on the excerpt in the thesis,
+  since the author did not obtain the group's report.
 - **Documents not obtained.**
   The author did not obtain the Shuttle launch commit criteria,
   the Shuttle programme's document on certification of flight readiness,
@@ -3560,10 +3578,11 @@ The exceptions follow.
   The derivation of the synodic period comes from a NASA educational page that the agency keeps online for archival purposes,
   last updated in 2004.
 - **A mirror.**
-  The author read the defence standard from a mirror site and did not confirm that Change 1 is its current state.
+  The defence standard came from a mirror site,
+  and the author did not confirm that Change 1 is its current state.
 - **A community source.**
-  The values for Eve and Kerbin come from a wiki that players edit.
-  The author did not check them against the game.
+  The values for Eve and Kerbin come from a wiki that players edit,
+  and the author did not check them against the game.
   Several values in the wiki's summary boxes,
   such as mass and escape velocity,
   appear to come from the wiki's own calculations and need not be constants of the game.
@@ -3649,12 +3668,12 @@ and the text names each as one where it appears.
 **Unresolved.**
 The launch service directive gives two timings for its Flight Readiness Review in one clause,
 and the management handbook gives a third.
-The author did not resolve the difference.
+That difference remains unresolved.
 The delta-v guideline's example prints propellant for mission operations and for the beginning of life that its own formulas,
 applied by the author to its own inputs,
 do not reproduce.
 The guideline warns that the example's numbers may not be accurate,
-and the author did not resolve those differences either.
+and those differences also stand unresolved.
 The operations standard divides phase E into E1 and E2 in accordance with the project planning standard,
 whose saved text holds no such division,
 and the two standards use CRR for different reviews.
@@ -3693,12 +3712,12 @@ None of them is a requirement of any standard.
   and planetary protection have their own documents,
   and the article names them only where a plan points to them.
 - **Investigation.**
-  The article describes how a mission report records an anomaly.
-  It does not describe how an agency investigates a mishap.
+  How a mission report records an anomaly is in scope,
+  and how an agency investigates a mishap is not.
 - **Commercial licensing.**
   The documents that a regulator requires of a commercial launch operator are a separate subject.
 - **Orbital mechanics.**
-  The article shows how the documents tabulate a budget and derives none.
+  The survey shows how the documents tabulate a budget and derives none.
 - **Validation of any simulator.**
   The article compares recorded properties of Venus,
   Eve
