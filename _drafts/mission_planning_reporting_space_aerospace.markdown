@@ -33,7 +33,7 @@ closes each phase with a review,
 and gives the decision to proceed to a named authority that is not the review team.
 Each asks for the same accounts of a mission under different names.
 The survey also finds that several common beliefs about these documents are wrong.
-The European standards define no document called a concept of operations,
+The European standards read here define no document called a concept of operations,
 no mission requirements document
 and no mission success criteria
 [ECSS 2017][ecss_e_st_10c_rev1]
@@ -1605,7 +1605,7 @@ It also says what a deviation costs.
 MMT stands for Mission Management Team.
 The author found no definition of launch commit criteria in a NASA directive.
 
-A current definition comes from the Commercial Crew Program,
+A more recent definition comes from the Commercial Crew Program,
 whose plan for certifying flight readiness has a glossary
 [NASA 2022b][agency_nasa_cct_pln_2100].
 It defines flight rules as
@@ -1799,6 +1799,7 @@ The minutes of the review for the flight STS-100,
 which met at the Kennedy Space Center on 5 April 2001,
 run to six pages
 [NASA 2001][agency_nasa_sts_100_frr_minutes].
+STS stands for Space Transportation System.
 They name the chair and the presenters
 and summarise each presentation under the name of its organisation.
 The summary for payload processing reports one exception to the certificate of flight readiness as closed
@@ -2112,7 +2113,6 @@ and a glossary.
 The report of a later Space Shuttle flight keeps the same bones.
 The STS-81 Space Shuttle Mission Report of March 1997 runs as follows
 [NASA 1997][agency_nasa_sts_81_mission_report].
-STS stands for Space Transportation System.
 
 1. Introduction.
 2. Mission Summary.
@@ -2288,7 +2288,7 @@ as in
 
 The European operations standard names many reports and outlines one
 [ECSS 2008a][ecss_e_st_70c].
-Besides those of the previous section,
+Besides the operations reports described earlier,
 it lists mission reports that cover the experience of mission operations,
 a summary of the spacecraft's performance in orbit
 and the results of end-of-life tests,
@@ -2448,6 +2448,8 @@ The sources for the table are the fact sheet,
 the conference paper,
 a facility document for the third analogue
 [NASA 2019b][agency_nasa_hera_2019],
+the analogue assessment report described below
+[Keeton et al. 2011][agency_nasa_analog_assessment_tool],
 and two peer-reviewed reviews.
 The first review states the general position.
 "Analogs, by definition, will never be perfect, but they are a useful component of an integrated effort to understand the human risks of living and working in space."
@@ -2462,7 +2464,7 @@ missions in the Human Exploration Research Analog
 "have been limited in their ability to induce spaceflight-like behavioral responses"
 [Rahill et al. 2025][research_rahill_2025].
 
-An agency page describes its newest analogue only by what it simulates.
+An agency page describes one of the active analogues only by what it simulates.
 The Crew Health and Performance Exploration Analog is a series of missions that
 "simulate year-long stays on the surface of Mars"
 [NASA 2026b][agency_nasa_chapea_page].
@@ -2985,7 +2987,7 @@ The table gives each quantity as its source states it
 | Surface pressure | 92 bars | 506.625 kPa, or 5 atmospheres |
 | Temperature | Average 737 K | Maximum 420 K, minimum 160.02 K, no average given |
 | Atmosphere | 96.5 percent carbon dioxide and 3.5 percent nitrogen, near the surface, by volume | Composition not stated |
-| Scale height | 15.9 km | None in the article's summary box |
+| Scale height | 15.9 km | None in the wiki's summary box |
 | Sidereal rotation period | 5,832.6 hours, retrograde | 80,500 seconds |
 | Semi-major axis | 108.210 million km | 9,832,684,544 m |
 
@@ -2998,7 +3000,8 @@ and suggests from its molecular weight that it may be largely carbon dioxide
 [Kerbal Space Program Wiki 2026a][ref_ksp_wiki_eve].
 And the wiki's data pages hold a number labelled scale height for each body,
 without a unit,
-while the article says that scale height varies with altitude in current versions of the game
+while the wiki's text says that scale height varies with altitude,
+which it calls a change from versions of the game before 1.0
 [Kerbal Space Program Wiki 2026b][ref_ksp_wiki_kerbin].
 The author treats those numbers as doubtful and omits them.
 
@@ -3074,7 +3077,9 @@ The consequences are the author's reading of the ratios.
   The launch windows therefore recur every 1.60 years of the home world in both.
   The shape of the transfer problem,
   an inner planet reached from a home planet whose orbit is larger in the same proportion,
-  therefore survives the change of scale.
+  therefore survives the change of scale
+  so far as the semi-major axes and the periods describe it.
+  The tables record no eccentricity and no inclination for either system.
 - **The planet is not a scaled Venus.**
   Venus is smaller,
   lighter
@@ -3119,10 +3124,11 @@ the record must say that this illustration validated nothing
 [NASA 2024e][agency_nasa_std_7009b].
 The author compared no result of the game with any referent.
 The tables compare inputs,
-which are the properties of two planets,
+which are properties that the sources give for the planets,
 and not outputs.
 On the validation scale of the NASA standard such a stand-in could not rise above level 1,
-since nobody has compared a result with measurements even from a representative system.
+since the illustration compares no result with measurements,
+even from a representative system.
 That placement is the author's.
 
 **What the result supports.**
@@ -3134,7 +3140,7 @@ It can support a comparison between two designs flown in the same game,
 as a statement about the game,
 and the transfer of that comparison to Venus is an assumption that the record must name.
 It cannot support an absolute quantity.
-The research for this article recorded no delta-v for either planet,
+This article records no delta-v for either planet,
 and the ratios above are enough to show that a budget for Eve is not a budget for Venus.
 
 **Warnings and uncertainty.**
@@ -3152,7 +3158,8 @@ a clear statement that no estimate is available.
 After the standard's recommendation of concluding remarks,
 the record ends with a sentence that a reader can act on
 [NASA 2024e][agency_nasa_std_7009b].
-The flight to Eve is credible as a rehearsal of the form and sequence of a mission to Venus.
+On the author's reading of the ratios,
+the flight to Eve is credible as a rehearsal of the form and sequence of a mission to Venus.
 It is not credible as a source of numbers for one.
 
 ### What Such a Comparison Supports
@@ -3524,6 +3531,8 @@ The exceptions follow.
   and the debris mitigation standard.
   The article describes their structure and quotes them briefly.
   The GOCE report came from an archive copy of an ESA page.
+- **An archive capture.**
+  The Shuttle flight rules come from an archive capture of a file that NASA released with the material on the Columbia accident.
 - **Standards not read.**
   The author did not read ISO 24113,
   ISO/IEC/IEEE 29148,
@@ -3604,22 +3613,32 @@ and the text names each as one where it appears.
   and the other pairings of the vocabulary table.
 - That Level 1 requirements is working vocabulary for a programme's requirements on a project.
 - That success in the European example means compliance with the numbered requirements.
+- That the first outline in the highway handbook is the nearer of the two to NASA's Appendix S.
 - That the second outline in the highway handbook descends from IEEE 1362.
 - The form of a reference mission,
   of an Apollo anomaly entry
   and of a Shuttle anomaly entry,
   each drawn from the entries read.
+- That the numbered, typed and reasoned form of the Mars ground rules and assumptions is worth copying.
 - That the Jupiter report treats margin as a computed cost of navigation,
   and the list of five conventions for margin.
 - That the Jupiter report applies the root sum square within each phase of the tour and adds the phases linearly,
   which rests on the author's arithmetic on its tables.
+- The four features of form that the author draws from the lunar orbiter's budget,
+  and the form of a comparison that the author draws from the two NASA mission reports.
+- That the bare zero for Phase D in the Goddard margin table means a margin of no less than zero.
 - That launch hold criteria answer to launch commit criteria and mission rules to flight rules.
 - That the launch poll requires unanimity while the board's poll advises a chair.
+- That the minutes of the STS-100 review are an instance of the review record.
 - That the weights of the analogue assessment report rank analogues against one another and measure no absolute distance.
 - That public agency pages describe the similarities of an analogue and leave its limits to the technical literature.
   The evidence is a handful of pages.
+- That the planetary analogue catalogue's qualification of terrestrial gravity states a limit.
 - That the catalogue's mark of a non-mandatory standard means that the models and simulations standard binds only where something invokes it.
 - That the defence standard's heading of four parts is the nearest published template for a section on differences.
+- That a stand-in of low fidelity can be valid for a modest use and one of high fidelity invalid for an ambitious one.
+- That the three levels of use on the NASA site for computational fluid dynamics apply to stand-ins in general.
+- The pattern for a report of a scaled test that the author draws from the similitude paper's tables.
 - That the negative rotation period of Venus denotes retrograde rotation.
 - That the four bodies of practice on stand-ins overlap on use,
   assumptions
@@ -3636,6 +3655,10 @@ applied by the author to its own inputs,
 do not reproduce.
 The guideline warns that the example's numbers may not be accurate,
 and the author did not resolve those differences either.
+The operations standard divides phase E into E1 and E2 in accordance with the project planning standard,
+whose saved text holds no such division,
+and the two standards use CRR for different reviews.
+The author did not resolve that conflict.
 
 **The author's view.**
 The list of fourteen shared elements,
@@ -3677,7 +3700,9 @@ None of them is a requirement of any standard.
 - **Orbital mechanics.**
   The article shows how the documents tabulate a budget and derives none.
 - **Validation of any simulator.**
-  The article compares the recorded properties of two planets.
+  The article compares recorded properties of Venus,
+  Eve
+  and their home worlds.
   It tests no simulator against any referent.
 
 ## Conclusion
@@ -3695,7 +3720,7 @@ and a review with written criteria precedes each commitment.
 During flight a plan of operations,
 a set of rules with their reasons
 and a body of validated procedures govern what the operators do,
-and someone named in advance decides whatever the rules do not cover.
+and in the NASA documents someone named in advance decides whatever the rules do not cover.
 After flight a report sets the actual against the planned,
 judges each objective,
 and follows each anomaly to its closure.
