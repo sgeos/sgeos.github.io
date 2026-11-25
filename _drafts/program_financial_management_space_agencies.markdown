@@ -51,8 +51,9 @@ and the standards of the European Cooperation for Space Standardization,
 ECSS.
 The second describes reporting to overseers and to the public,
 the several meanings of cost per mission,
-the financial reporting of a commercial launch company
-and the launch manifest.
+the financial reporting of a commercial launch company,
+the launch manifest
+and the policy on lessons learned.
 The third draws out what the practices share
 and consolidates it into a status report and a set of financial records that a small programme can use.
 The description of each document rests on the document itself.
@@ -1715,15 +1716,14 @@ which it defines as a
 
 The defence guide describes the register in its glossary.
 "It includes information for each risk such as risk category, risk statement, likelihood, consequence, planned mitigation measures, the risk owner, WBS/IMS linkage, and, where applicable, expected closure dates and documentation of changes."
-Its sample table has fourteen columns.
+Its sample table has thirteen columns.
 They are the risk number,
 the linked identifier in the work breakdown structure or the schedule,
 the owner,
 the type of risk,
 the status,
 the risk event,
-the likelihood,
-the consequence rating,
+a single rating of likelihood and consequence,
 the mitigation strategy,
 the dates on which the programme identified and approved the risk,
 the planned closure date,
@@ -2313,6 +2313,9 @@ A summary table later in the same request prints the same two estimates
 with a base year of 2022 and a change of 1.7 per cent downward
 [NASA 2026c][agency_nasa_budget_2027].
 The author did not resolve the difference of base year.
+The two estimates themselves give a change of about 1.65 per cent downward,
+so the two printed changes are consistent with a difference of rounding alone.
+That arithmetic is the author's.
 A third table breaks the same two estimates down by element
 [NASA 2026c][agency_nasa_budget_2027].
 The author observes that its headings resemble the second level of the work breakdown structure.
@@ -2542,7 +2545,8 @@ The article uses the past tense because the section ends with a termination clau
 The clause stood in the code as the author read it in November 2026.
 On the face of the statute the duty to submit these reports has therefore lapsed,
 while the definitions in the section remain in use by the chapter that follows it.
-The author did not investigate what reporting has replaced it.
+That the duty has lapsed is an inference from the text of the section and not a statement of any department,
+and the author did not investigate what reporting has replaced it.
 
 The following chapter turns the unit costs into thresholds
 [United States Code 2026b][usc_10_4371].
@@ -3243,7 +3247,8 @@ The weaknesses follow.
   the charts in the auditor's project profiles,
   the colours of the defence risk matrix,
   the shading of the ECSS risk figure,
-  the cover dates of the two defence guides on earned value
+  the cover dates of the two defence guides on earned value,
+  the charts of the budget by source of funding and by member state in the European agency's annual report
   and the whole of the SpaceX price sheet.
   The article quotes none of these as exact text.
   The one figure taken from the price sheet rests on a hand transcription.
@@ -3315,6 +3320,12 @@ NASA's budget request gives NEO Surveyor two base years,
 2023 in its project table and 2022 in its summary table,
 with changes of 1.6 and 1.7 per cent on the same two estimates
 [NASA 2026c][agency_nasa_budget_2027].
+The changes differ only in rounding,
+and the base years remain unresolved.
+The European agency's annual report calls the financial statements behind its highlights unaudited on one page
+and audited on the next
+[ESA 2026][esa_annual_report_2025].
+The author did not find the auditor's report that would settle their status.
 
 **Inferences.**
 The following are inferences,
@@ -3326,14 +3337,20 @@ and the text names each as one where it appears.
 - That NASA's second level mixes products with functions where the defence template gathers the functions.
 - That the ECSS work package description carries no cost field.
 - That the ECSS traffic light thresholds are an illustration.
-- That the first two forms of the estimate at completion on the energy card are algebraically equal.
+- That the statute's full life-cycle cost is a wider quantity than NASA's life-cycle cost.
+- That NASA's twelve tasks of estimating and the auditor's twelve steps agree on their frame.
 - That cost and schedule outcomes move together in the cost handbook's example of a joint confidence level.
+- That the three-month cost index weighs a month of heavy spending more than a quiet one.
+- That the first two forms of the estimate at completion on the energy card are algebraically equal.
 - That the company's measure of progress equals the percentage complete of earned value under the general estimate at completion.
 - That the European estimate at completion treats physical progress as a judgement,
   and that payment by milestone is a coarse measure of earned value.
 - That a minimum NASA risk record holds the fields listed.
+- That the ECSS cost and manpower report is the European budget against actual statement.
 - That a complete European status package consists of four documents.
 - That the statement of budgetary resources is a statement of resources against use and not a table of budget beside actual by mission.
+- That the headings of the budget request's table of cost by element resemble the second level of the work breakdown structure.
+- That the Convention's right of withdrawal is the nearest European counterpart to a rebaselining threshold.
 - That the duty to submit Selected Acquisition Reports has lapsed on the face of the statute.
 - That a manifest record holds a mission,
   a date,
@@ -3341,6 +3358,7 @@ and the text names each as one where it appears.
   a vehicle
   and a site.
 - That the five examples of cost per mission are quantities of different kinds.
+- That the agency's reports and the company's reports differ in purpose.
 
 **The author's view.**
 The list of thirteen shared elements,
@@ -3387,9 +3405,11 @@ None of them is a requirement of any standard.
   or probabilistic risk analysis.
 - **Configuration and review processes.**
   The life-cycle reviews and the control of configuration receive mention only where a record depends on them.
-- **Company performance.**
-  The article reports how one company defines its measures
-  and draws no conclusion about that company or any other.
+- **Agency and company performance.**
+  The article reports how agencies and one company define and present their measures
+  and draws no conclusion about the performance of any agency,
+  project
+  or company.
 - **Investment advice.**
   Nothing in the article is financial advice.
 
@@ -3398,7 +3418,7 @@ None of them is a requirement of any standard.
 Space agencies and the aerospace industry keep a small set of records about their programmes and their money,
 under vocabularies that do not match.
 NASA requires a Program Plan and a Project Plan with every section accounted for,
-two nested baselines,
+a Management Agreement and an Agency Baseline Commitment,
 a work breakdown structure whose second level it dictates,
 an integrated master schedule
 and a commitment at a stated joint confidence level
@@ -3441,9 +3461,9 @@ A company's report shows revenue against cost by segment
 [Rocket Lab 2026][rocketlab_10k_fy2025].
 None of them yields a cost per mission without a definition,
 and the primary examples show at least five definitions in use.
-A programme that states which one it means,
-keeps its baseline under control
-and explains its variances has adopted the substance of the professional practice,
+A programme that keeps its baseline under control
+and explains its variances has adopted two of the elements that the regimes share,
+and one that states which cost per mission it means has settled a choice that they leave open,
 whatever its size and whatever its currency.
 
 ## Equations
