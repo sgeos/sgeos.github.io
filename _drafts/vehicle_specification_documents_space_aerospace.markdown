@@ -134,7 +134,8 @@ The European standard on configuration management defines the same phrase as a
 The first is a body of content and the second is a container.
 
 The third is the bill of materials.
-A search of the saved text of every document read for this article finds the phrase in two of them.
+Of the documents read for this article,
+two contain the phrase.
 The superseded defence handbook on configuration management lists it among its abbreviations
 [DoD 2001][mil_hdbk_61a].
 NASA's systems engineering directive names it once,
@@ -142,7 +143,8 @@ among the entrance criteria of the review that precedes production
 [NASA 2023a][agency_nasa_npr_7123_1d].
 "The bill of materials is available and critical parts identified."
 Neither document defines it.
-The search could not cover three European documents whose files forbid the extraction of text,
+Three European documents forbid the extraction of text,
+and the author could not search them in full,
 so the finding for those three rests on the pages the author read.
 The section on [the bill of materials](#the-bill-of-materials) shows where the function lives.
 
@@ -802,7 +804,7 @@ After three introductory entries the annex asks for sixteen fields.
 | Generic procurement specification | The specification for the family |
 | Detail procurement specification | With issue and revision for parts that are not qualified |
 | Specification amendment | With issue and revision |
-| Procurement agent | The agent named as CPPA, the supplier or the distributor |
+| Procurement agent | The centralised parts procurement agent, the supplier or the distributor |
 | Quality level and lot test | The level and the lot acceptance or lot validation test, or the military equivalents |
 | Space qualified status | Yes or no |
 | Radiation verification testing | Yes or no |
@@ -1173,7 +1175,7 @@ The handbook also asks that every value state its basis.
 [DoD 1998][mil_hdbk_1811]
 It notes that a value taken from released drawings counts as calculated
 and that practice had called the measured category actual.
-The three words match the letters E,
+The author reads the three words as matching the letters E,
 C
 and A of the table above.
 
@@ -1390,7 +1392,9 @@ A small project may combine the two as one document in two parts.
 
 The guidance also separates a document that two parties agree from one that a single party issues.
 The control document is usually an agreement between two or more organisations.
-The interface definition document is one-sided.
+The interface definition document,
+IDD,
+is one-sided.
 "An IDD is a unilateral document controlled by the end-item provider, and it basically provides the details of the interface for a design solution that is already established."
 [NASA 2016a][agency_nasa_seh_expanded_vol1]
 The abbreviation IDD needs care,
@@ -1606,7 +1610,8 @@ and the grade sets how much qualification the product needs.
 
 The definition of a modification is broad.
 "Off-the-shelf product with modifications. Modification includes changes to design, parts, materials, tools, processes, procedures, supplier, or manufacturer."
-By that definition a change of supplier alone moves a product from category A to category C.
+The author reads that definition as moving a product from category A to category C
+on a change of supplier alone.
 The standard also limits qualification by similarity,
 since the precedent may not itself rest on qualification by similarity.
 [ECSS 2018][ecss_e_st_10_02c_rev1]
@@ -2292,7 +2297,8 @@ in a row that goes on to the second stage.
 [SpaceX 2025][spacex_falcon_users_guide_v8]
 The guide gives the thrust of one engine as 845 kilonewtons or 190,000 pounds of force,
 and nine times those values is 7,605 kilonewtons and 1,710,000 pounds of force.
-The prose is therefore consistent with the engine figure and the table is the odd one.
+The author infers that the prose is consistent with the engine figure
+and that the table holds the odd value.
 Which value is correct the author cannot say.
 
 A unit conversion sharpens the comparison.
@@ -2670,11 +2676,11 @@ gives thrust for one engine and for the stage,
 and labels its own precision.
 
 The manual states one quantity in three places.
-Its figure gives the total thrust of the first stage as 7,610,000,
-its section on that stage gives another value,
-and its section on performance gives a third,
-approximate value in prose.
+Its figure gives the total thrust of the first stage as 7,610,000.
+Its section on that stage gives a second value.
 "nominal sea level thrust of 7,650,000 pounds total, and have a burn time of 150.7 seconds"
+Its section on performance gives a third,
+an approximate sea-level value of 7,648,000 pounds in prose.
 [NASA 1968][agency_nasa_saturn_v_flight_manual_sa503]
 The manual does not reconcile them,
 and it does not say whether they describe different conditions or differ only by rounding.
@@ -2696,7 +2702,7 @@ $$
 The manual gives a gross weight before launch of about 6,094,073 pounds.
 [NASA 1968][agency_nasa_saturn_v_flight_manual_sa503]
 Against it the 7,610,000 pounds of the figure give a ratio of 1.249,
-and the 7,650,000 pounds of the performance section give 1.255.
+and the 7,650,000 pounds of the stage section give 1.255.
 The difference is small,
 but a sheet that states the ratio should name the thrust behind it.
 The weight should carry its event as well,
@@ -3275,16 +3281,17 @@ The main exceptions follow.
   both from the interface standard,
   rest on that transcription.
   Everything taken from the glossary and the notice is a paraphrase of a transcription.
-  The author read only part of the interface standard and 18 of the 61 pages of the glossary.
+  The author read only part of the interface standard and 21 of the 61 pages of the glossary.
 - **Tables and figures read from images.**
   The author read eight items by eye from page images.
   They are the growth allowance table of the AIAA standard,
   the Goddard table of required margins,
   the baseline figure and the heritage chart of NASA's handbook,
   the summary figure of the Saturn manual,
-  the form of MIL-STD-1374A
-  and the mass properties table of the Apollo 11 report.
-  The sequence of figures for each stage in the Apollo 11 technical information summary also comes from images of its contents pages.
+  the form of MIL-STD-1374A,
+  the mass properties table of the Apollo 11 report
+  and the contents pages of the Apollo 11 technical information summary,
+  which give the sequence of figures for each stage.
   The growth allowance table is in addition a reproduction in a NASA memorandum and not the standard itself.
 - **Military documents.**
   Every military document came from a mirror site,
@@ -3317,6 +3324,7 @@ The main exceptions follow.
   NASA-STD-0005 has been inactive for new design since 2015,
   and its cover names SAE EIA-649-2 as its successor.
   [NASA 2008][agency_nasa_std_0005]
+  The author read the Expanded Guidance's outline of the requirements document only as far as its entry on vibroacoustics.
   GSFC-STD-1000 is the standard of one centre.
   The software handbook is a set of web pages that carry no revision date of their own,
   read as they stood in November 2026.
@@ -3330,13 +3338,16 @@ The main exceptions follow.
   governs early studies
   and carries a marking for official use.
   The author quoted one sentence from it and did not look for a successor.
-- **Expansions.**
-  The expansions of CAGE,
-  ESCC,
-  LAT,
-  LVT
-  and RVT are the author's.
-  The passages read print the abbreviations without them.
+- **Conflicts left unresolved.**
+  The article reports several disagreements within or between its sources and resolves none of them.
+  They concern the phases that the glossary of NASA's handbook gives its baselines,
+  the functional specification that the European configuration standard keeps and the specification standard removed,
+  the year under which two NASA documents cite the AIAA standard,
+  the two first-stage thrusts of the Falcon guide,
+  the three first-stage thrusts of the Saturn manual,
+  the dry weights of the two RS-25 sheets,
+  the decade that the secondary accounts give for the first readiness scale,
+  and a definition document that NASA's guidance calls unilateral against the IDSS document that its partners sign.
 - **The origin of the readiness scale.**
   The author did not read the paper of 1989.
   The white paper of 1995 came from an archived copy of NASA's former address,
@@ -3396,16 +3407,21 @@ and the text names each as one where it appears.
   concept
   and life before requirements while the defence specification does not.
 - That approval of a European specification follows the baselines.
+- That the number under which the superseded defence handbook cites the ASME standard is a misprint.
 - That the European bill of materials is the product tree,
   the part number breakdown,
   the declared lists
   and the as-built list taken together,
   and that United States practice divides the function in the same way.
 - That the three bases of a mass value in the defence handbook match the letters of the AIAA table.
+- That the group weight statement of MIL-STD-1374A sums its groups to a weight empty
+  and adds the useful load to reach a gross weight.
 - That the two regimes both layer an item allowance beneath a system margin and differ in the base of the second layer.
 - That the formula for total dry mass expresses the ESA rules,
   which the document states in words,
   and that the expression for the propellant load does so for one manoeuvre at one specific impulse.
+- That the name of an interface document does not by itself settle who controls it,
+  on the evidence of the IDSS document.
 - That the 2.33 standard deviations of the Vulcan and Atlas V guides describe a normal dispersion guarded on one side,
   and that a run of successes bounds reliability as the author's expression states under independent flights of equal reliability.
 - That the European review of design has no counterpart by name in the defence list of methods,
@@ -3417,12 +3433,14 @@ and the text names each as one where it appears.
   that a statement of performance needs four things beside the number,
   and that the bus table is a catalogue template.
 - That the thrust in the Saturn figure is in pounds,
+  that a sheet must name the serial number of the vehicle it describes as well as its own revision,
   and that the Falcon table and not the Falcon prose holds the odd value.
 - That the width on the RS-25 sheet is the largest dimension across the engine.
 
 **The author's view.**
 The list of twelve shared elements with its thirteenth,
 the table of differences,
+the remark that a design which one team both specifies and builds may need fewer baselines than any regime names,
 the specification sheet,
 its six rules,
 the mapping of the as-built record onto one simulated flight
@@ -3816,7 +3834,7 @@ $$
 [ecss_q_st_80c_rev2]: https://ecss.nl/wp-content/uploads/2025/05/ECSS-Q-ST-80C-Rev.2(30April2025).pdf
 [ecss_s_st_00_01c_rev1]: https://ecss.nl/wp-content/uploads/2023/10/ECSS-S-ST-00-01C_Rev.1(11October2023).pdf
 [esa_margin_philosophy_2012]: https://sci.esa.int/documents/34375/36249/1567260131067-Margin_philosophy_for_science_assessment_studies_1.3.pdf
-[gao_20_48g]: https://web.archive.org/web/20261117192821id_/https://www.gao.gov/assets/gao-20-48g.pdf
+[gao_20_48g]: https://web.archive.org/web/20261105060110id_/https://www.gao.gov/assets/gao-20-48g.pdf
 [idss_idd_rev_f_2022]: https://ntrs.nasa.gov/api/citations/20220011643/downloads/IDSS%20IDD%20Rev%20F%20Final_07262022.pdf
 [iso_16290_2013]: https://www.iso.org/standard/56064.html
 [iso_22010_2022]: https://www.iso.org/standard/81693.html
