@@ -4,6 +4,37 @@
 
 ## Last Updated
 
+**Date**: 2026-11-25 (second entry)
+**Task**: **Pathological language pass on A391 to A394. Done, committed locally, not pushed, not published.**
+
+| Article | Main reductions | Sentences changed | Commit |
+|---|---|---|---|
+| A391 | "and not" 13 to 5, "stands for" 9 to 5, "adds that" 5 to 1, "The same X" openers 8 to 3 | about 54 | `78d0a29` |
+| A392 | "Let ... be" 10 to 4, "namely" 23 to 14, "says that" 17 to 13 | about 62 | `ecdd730` |
+| A393 | "X stands for Y" 27 to 1, "Let ... be" 9 to 2, "The author" openers 45 to 25 | about 100 | `effc0dd` |
+| A394 | "and not" 24 to 12, "The author writes" 9 to 2, "Let ... be" 15 to 7 | 67 | `5c937d7` |
+
+**Method.** Each article was measured against the 385 published articles with the house diction tool. Each finding was judged by its collocates before any word was changed. Terms of art and each article's subject words stay, for example "configuration" in A392. After editing, each article was measured again, and the formulas that the rewrites themselves had introduced were removed.
+
+**Fixes made on review.**
+- **Lost attributions.** Three rewrites had dropped the sentence that credits a bespoke equation to the author, two in A394 and one in A391. All three are restored.
+- **Indentation.** Some list lines in A394 had gained a deeper indent. They are restored.
+- **A393, lessons learned.** One sentence repeated itself and credited only the knowledge policy. It now credits NPR 7120.5F, which pairs the Final Mission Report with the mission's lessons, and also the policy that it names.
+- **A393, a vague reference.** A vague "the author" that meant the document's writer now says so.
+- **A391, a wrong pointer.** One opener had pointed at the wrong antecedent, and that is corrected.
+
+No claim, number, quotation, citation or inference label changed otherwise.
+
+**Verification.** Lint, references, quotations, worked numbers, the claims for numbers written as words, and equations all pass on all four. A full deploy gate ran on a scratch copy of the committed tree with all four as posts: 390 posts, 0 verifier warnings, the build, and 558 pages with no rendered findings.
+
+**Passes now done on A391 to A394.** Independent review, equation density, reference density, publication readiness and pathological language.
+
+**Remaining.** The source-database import and the full URL check. Neither is started.
+
+**Still open for you.** As listed in the first entry of today and in the entry of 2026-11-18.
+
+## Previous Report (2026-11-25, first entry)
+
 **Date**: 2026-11-25 (first entry)
 **Task**: **Publication readiness pass on A391 to A394. Done, committed locally, not pushed, not published.** A language pass is under way.
 
