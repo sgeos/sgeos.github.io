@@ -289,7 +289,8 @@ The classification is first made within 24 hours on an estimate,
 and the directive accepts that
 "The final mishap classification level could change based on the final estimate of the direct cost"
 [NASA 2026][agency_nasa_nid_8621_157].
-The team that investigated the first crewed flight of the Starliner spacecraft listed what an event loses when nobody classifies it.
+The team that investigated the first crewed flight of the Starliner spacecraft listed what an event loses
+when nobody classifies it.
 The event does not enter the agency's mishap information system,
 and
 "There is no requirement for a CAP with defined actions, timelines, verification, and closure,"
@@ -426,9 +427,7 @@ and each definition carries a test
   "An event or condition that existed before the proximate cause, directly resulted in its occurrence, and if eliminated or modified, would have prevented the proximate cause from occurring."
 - **Root cause.**
   "An event or condition, primarily associated with organizational factors, which existed before the intermediate cause and directly resulted in its occurrence"
-  and which,
-  had it been eliminated,
-  would have prevented the outcome.
+  and whose elimination would have prevented the outcome.
   The definition allows that
   "In the absence of a prevalent organizational factor, the root cause may be identified as undetermined."
 - **Contributing factor.**
@@ -572,7 +571,8 @@ The team judged that the loss of control during the approach to the space statio
 and allowed that
 "An alternative argument could be made to classify as a High Visibility Close Call,"
 since the crew regained control and docked.
-The agency declared the Type A mishap when it released the report in February 2026
+The agency declared the Type A mishap
+when it released the report in February 2026
 [NASA News 2026][agency_nasa_starliner_cft_release_2026].
 The same report names the cost of a practice that the next section describes,
 the closing of a problem as an unexplained anomaly.
@@ -857,9 +857,10 @@ what the board found
 and what it recommended.
 Its conclusions hold 35 numbered findings and then a statement of probable cause,
 which begins
-"The National Transportation Safety Board determines that the probable cause of this accident was"
-and is followed by a sentence that begins
-"Contributing to the accident was."
+"The National Transportation Safety Board determines that the probable cause of this accident was."
+A sentence that begins
+"Contributing to the accident was"
+follows it.
 It issues nineteen new recommendations,
 each to a named addressee
 and each with its own number.
@@ -916,7 +917,7 @@ The regulation also protects the reporter,
 under the name of just culture.
 "'just culture' means a culture in which front-line operators or other persons are not punished for actions, omissions or decisions taken by them that are commensurate with their experience and training, but in which gross negligence, wilful violations and destructive acts are not tolerated."
 An employee who reports,
-or who is named in a report,
+or whom a report names,
 "shall not be subject to any prejudice by their employer"
 [European Union 2014][eu_reg_376_2014].
 
@@ -941,16 +942,16 @@ and the reason is instructive.
 "The FAA reviewed the regulatory requirements associated with each of the proposed mishap classes and agrees there were no significant differences among the regulatory requirements for each class. The requirements to report, respond to, and investigate mishaps are incumbent upon an operator regardless of a mishap's severity"
 [FAA 2020][reg_faa_final_rule_2020].
 A severity class earns its place only when something depends on it.
-The same preamble says that the fourth outcome,
+The same preamble says that the agency intends the fourth outcome,
 high risk,
-is meant
 "to cover events akin to a near miss or close-call."
 
 The regulation also defines the tier below a mishap.
 "Anomaly means any condition during licensed or permitted activity that deviates from what is standard, normal, or expected, during the verification or operation of a system, subsystem, process, facility, or support equipment"
 [FAA 2026a][reg_14cfr_401_7].
 And it has its own version of the exemption for expected damage.
-Test-induced damage is not a mishap when the operator agreed its scope with the agency beforehand
+Test-induced damage is not a mishap
+when the operator agreed its scope with the agency beforehand
 and the damage caused no serious injury or fatality,
 no damage to property unconnected with the licensed activity
 and no hazardous debris outside the predefined hazard area
@@ -1067,7 +1068,8 @@ and its conclusions then give 17 findings and a statement of probable cause.
 Ten recommendations follow,
 eight to the FAA
 and two to the Commercial Spaceflight Federation.
-The statement of cause names the operator's failure to guard against a single human error before it names the act of the crew.
+The statement of cause names the operator's failure to guard against a single human error
+before it names the act of the crew.
 "The National Transportation Safety Board determines that the probable cause of this accident was Scaled Composites' failure to consider and protect against the possibility that a single human error could result in a catastrophic hazard to the SpaceShipTwo vehicle"
 [NTSB 2015][ntsb_aar_15_02].
 
@@ -1132,7 +1134,8 @@ and the deliberations of the investigators,
 including their findings,
 causes
 and recommendations.
-Facts are not privileged and pass to the legal investigation
+The privilege does not cover facts,
+which pass to the legal investigation
 [DoD 2019][mil_dodi_6055_07].
 A public report of an Air Force accident investigation board shows the result.
 Its Summary of Facts and its Statement of Opinion are separate parts
@@ -1154,12 +1157,12 @@ and risk as
 "A combination of the severity of the mishap and the probability that the mishap will occur."
 It grades severity in four categories.
 
-| Category | Name | Injury criterion | Monetary loss |
-|---|---|---|---|
-| 1 | Catastrophic | Death or permanent total disability | 10 million dollars or more |
-| 2 | Critical | Permanent partial disability, or three or more people in hospital | 1 million to 10 million dollars |
-| 3 | Marginal | One or more lost work days | 100,000 dollars to 1 million |
-| 4 | Negligible | No lost work day | Less than 100,000 dollars |
+| Category | Injury criterion | Monetary loss |
+|---|---|---|
+| 1, Catastrophic | Death or permanent total disability | 10 million dollars or more |
+| 2, Critical | Permanent partial disability, or three or more people in hospital | 1 million to 10 million dollars |
+| 3, Marginal | One or more lost work days | 100,000 dollars to 1 million |
+| 4, Negligible | No lost work day | Less than 100,000 dollars |
 
 It grades probability in six levels,
 from A,
@@ -1447,7 +1450,9 @@ out of the single report and into a channel of its own.
 A note to the definition in the glossary lists what an alert holds.
 "An alert describes the observed failure or problem, its cause, the actions to be taken to correct it and to prevent its recurrence, as well as comments from the manufacturer of the affected product"
 [ECSS 2023][ecss_s_st_00_01c_rev1].
-The European Space Agency runs such a channel for its own projects.
+The European Space Agency,
+ESA,
+runs such a channel for its own projects.
 Its quality support division describes the ESA Alert System as
 "aiming at ensuring the prompt interchange of information on failures and problems of general concern among the participants of the system, with the involvement of the manufacturer of affected items"
 [ESA Quality Support Division][esa_tec_qdpa_division].
@@ -1498,12 +1503,14 @@ the confirmed results of the dispositions
 and the corrective actions
 [JAXA 2008][jaxa_jmr_005a].
 For serious cases it requires an analysis of background factors by a named method,
-and
-"The reason for noncompliance shall be investigated until the"
-root causes that lead to corrective action are identified
+and the investigation of the reason for a noncompliance must continue
+until it identifies the root causes that lead to corrective action
 [JAXA 2008][jaxa_jmr_005a].
 
-Its reliability standard sets the strictest closing rule read for this article
+Its reliability standard requires the contractor to report a major anomaly or failure to the agency immediately,
+orally or by any other means
+[JAXA 2012][jaxa_jmr_004c].
+The same standard sets the strictest closing rule among the standards that this article surveys
 [JAXA 2012][jaxa_jmr_004c].
 "Close-out of each anomaly or failure shall require at least all of the following"
 and six conditions follow.
@@ -1783,7 +1790,7 @@ The second asks whether it worked.
 ## Methods of Cause Analysis
 
 The standards above require a structured analysis and mostly decline to name one.
-Five methods recur in them and in the reports written under them.
+Six methods recur in them and in the reports written under them.
 
 ### The Timeline
 
@@ -2010,7 +2017,8 @@ and only of a reporter who chose to be reachable.
 The European regulation on occurrence reporting takes a third course and makes the protection a legal duty of the employer,
 as the section on civil aviation described
 [European Union 2014][eu_reg_376_2014].
-All three rest on the reasoning behind the defence privilege.
+On the author's reading,
+all three rest on the reasoning behind the defence privilege.
 People tell the truth about an event when nobody can use the telling against them.
 
 ## What the Standards Share
@@ -2119,7 +2127,7 @@ and each item names the sources behind it.
    [NASA 2026][agency_nasa_nid_8621_157].
    ICAO's manual asks that each recommendation name its addressee
    [ICAO 2024b][icao_doc_9756_part_iv].
-10. **Separate what is done to the item from what is done about the cause.**
+10. **Separate what the programme does to the item from what it does about the cause.**
     ECSS distinguishes the disposition from the corrective and the preventive action
     [ECSS 2018][ecss_q_st_10_09c_rev1].
     NASA's handbook distinguishes remedial action,
@@ -2130,7 +2138,7 @@ and each item names the sources behind it.
     corrective action
     and preventive action
     [CEN 2018][en_9136_2018].
-    The ECSS alert and the last field of the FAA's preliminary report both ask who else is exposed
+    The ECSS alert and the last field of the FAA's preliminary report both ask who else has the same problem
     [ECSS 2018][ecss_q_st_10_09c_rev1]
     [FAA 2026b][reg_14cfr_450_173].
 11. **Close on stated conditions, by someone other than the person who did the work.**
@@ -2305,7 +2313,7 @@ Four rules of writing go with the table.
 - **A cause names the function that failed, not only the person.**
   Operator error is where the analysis starts.
 - **The report records an unknown cause as unknown.**
-  The report names the most likely candidate and says that it is unproven.
+  The report names the most likely candidate and says that the evidence does not prove it.
 
 ### Classifying the Origin
 
@@ -2319,7 +2327,7 @@ The last is the analogue of a failure of test equipment.
 It matters because a defect of the simulator calls for a different corrective action,
 and because a programme that blames its tools too readily learns nothing.
 The counterfactual test applies to this field as to any cause.
-Would the outcome have been prevented had the simulator behaved as documented?
+Would a simulator that behaved as documented have prevented the outcome?
 This field is the author's addition and comes from no standard read here.
 
 ### Strength of the Action
@@ -2373,6 +2381,8 @@ The main exceptions follow.
   the defence human factors guide from SKYbrary,
   the Air Force board report from the site of a magazine,
   and NASA's 2003 overview of root cause analysis from the Internet Archive
+  [DoD 1995][mil_hdbk_2155]
+  [DoD 1998][mil_hdbk_338b]
   [DoD 2011][mil_hdbk_189c]
   [DoD 2022][mil_dod_hfacs_8_0]
   [USAF Accident Investigation Board][mil_usaf_aib_uh1n_2023]
@@ -2399,7 +2409,8 @@ The main exceptions follow.
   or the industry standards on problem solving in full.
   The article relies on their owners' free guidance
   and on the free preview of the European standard on problem solving,
-  which holds the definitions and the titles of the nine steps and not the text of the steps
+  which a distributor hosts as the Slovenian national adoption of the standard.
+  The preview holds the definitions and the titles of the nine steps and not the text of the steps
   [ISO Documented Information][iso_documented_information]
   [IAQG 2020][iaqg_9100_2016_overview]
   [CEN 2018][en_9136_2018].
@@ -2414,6 +2425,11 @@ The main exceptions follow.
   [DoD 2019][mil_dodi_6055_07]
   [United States Code 2023][mil_10usc2254]
   [USAF Accident Investigation Board][mil_usaf_aib_uh1n_2023].
+- **Translations.**
+  The author read the two Japanese standards in the agency's English translations,
+  and the Japanese text takes precedence over them
+  [JAXA 2008][jaxa_jmr_005a]
+  [JAXA 2012][jaxa_jmr_004c].
 - **Tables.**
   The tables of classes and deadlines condense the source tables and are not quotations.
 - **Public statements.**
@@ -2473,6 +2489,7 @@ and the text names each as one where it appears.
   and none to verify an action afterwards.
 - That a fishbone diagram collects candidate causes without testing them.
 - That the FAA's closure statements typically carry the same items.
+- That the three channels of voluntary reporting rest on the reasoning behind the defence privilege.
 
 **Unresolved.**
 NASA's directive requires a cause to be necessary and sufficient on its own
@@ -2832,7 +2849,7 @@ $$
 [agency_nasa_asrs_summary]: https://asrs.arc.nasa.gov/overview/summary.html
 [agency_nasa_fault_tree_handbook_2002]: https://extapps.ksc.nasa.gov/reliability/Documents/Fault_Tree_Handbook_with_Aerospace_Applications_August_2002.pdf
 [agency_nasa_genesis_mib]: https://www.nasa.gov/wp-content/uploads/2015/01/149414main_Genesis_MIB.pdf
-[agency_nasa_hdbk_8739_18]: https://standards.nasa.gov/standard/NASA/NASA-HDBK-873918
+[agency_nasa_hdbk_8739_18]: https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline/0/nasa-hdbk-873918.pdf
 [agency_nasa_mco_1999]: https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf
 [agency_nasa_nid_8621_157]: https://nodis3.gsfc.nasa.gov/OPD_Docs/NID_8621_157_.pdf
 [agency_nasa_npd_7120_6a]: https://nodis3.gsfc.nasa.gov/displayDir.cfm?t=NPD&c=7120&s=6A
@@ -2845,7 +2862,7 @@ $$
 [agency_nasa_starliner_cft_release_2026]: https://www.nasa.gov/news-release/nasa-releases-report-on-starliner-crewed-flight-test-investigation/
 [agency_nasa_starliner_oft_hvcc_2020]: https://www.nasa.gov/news-release/nasa-provides-update-on-commercial-crew-program-close-call-review-of-boeings-orbital-flight-test/
 [ecss_e_st_70c]: https://ecss.nl/wp-content/uploads/standards/ecss-e/ECSS-E-ST-70C31July2008.pdf
-[ecss_q_st_10_09c_rev1]: https://ecss.nl/standard/24183/
+[ecss_q_st_10_09c_rev1]: https://ecss.nl/wp-content/uploads/2018/03/ECSS-Q-ST-10-09C-Rev.1(1March2018).pdf
 [ecss_q_st_10c_rev1]: https://ecss.nl/wp-content/uploads/2021/01/ECSS-Q-ST-10C-Rev.1(15March2016).pdf
 [ecss_s_st_00_01c_2012]: https://ecss.nl/wp-content/uploads/standards/ecss-s/ECSS-S-ST-00-01C1October2012.pdf
 [ecss_s_st_00_01c_rev1]: https://ecss.nl/wp-content/uploads/2023/10/ECSS-S-ST-00-01C_Rev.1(11October2023).pdf
@@ -2871,7 +2888,7 @@ $$
 [mil_dod_hfacs_8_0]: https://skybrary.aero/sites/default/files/bookshelf/34475.pdf
 [mil_dodi_6055_07]: https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/605507p.pdf
 [mil_hdbk_189c]: https://everyspec.com/MIL-HDBK/MIL-HDBK-0099-0199/download.php?spec=MIL-HDBK-189C.034842.pdf
-[mil_hdbk_2155]: https://everyspec.com/MIL-HDBK/MIL-HDBK-2000-2999/MIL-HDBK-2155_21714/
+[mil_hdbk_2155]: https://everyspec.com/MIL-HDBK/MIL-HDBK-2000-2999/download.php?spec=MIL-HDBK-2155.021714.PDF
 [mil_hdbk_338b]: https://everyspec.com/MIL-HDBK/MIL-HDBK-0300-0499/download.php?spec=MIL-HDBK-338B.015041.pdf
 [mil_std_882e]: https://www.cto.mil/wp-content/uploads/2025/07/MIL-STD-882E-w_CHANGE-1.pdf
 [mil_usaf_aib_uh1n_2023]: https://airandspaceforces.com/app/uploads/2024/11/30AUG23-AFGSC-FEW-AFB-AIB-Report_pdf.pdf
