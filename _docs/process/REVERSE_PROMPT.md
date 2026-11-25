@@ -4,6 +4,38 @@
 
 ## Last Updated
 
+**Date**: 2026-11-25 (first entry)
+**Task**: **Publication readiness pass on A391 to A394. Done, committed locally, not pushed, not published.** A language pass is under way.
+
+| Article | Claims | Commit |
+|---|---|---|
+| A391 | 26 to 53 | `9b78a67` |
+| A392 | 44 to 50 | `c9f82a7` |
+| A393 | 78 to 95 | `8bdd3a6` |
+| A394 | 48 to 57 | `9d73e90` |
+
+**What the pass checked.**
+- **Numbers.** Every computed number and stated count now has a claim that recomputes it and can fail. The numbers tool's injection skips numbers written as words, so for A391 and A393 a companion script proves those claims can fail. Over 130 numbers copied from sources were spot-checked against the saved copies.
+- **Dates.** No source or event postdates the editorial dates.
+- **The rest.** Counts, pointers, structure, the Epistemic State, acronyms, prose rules, front matter and references.
+
+**Errors fixed, among others.**
+- **A391.** "Five methods" listed six.
+- **A392.** A Saturn thrust figure was credited to the wrong section. The glossary had 21 pages read, not 18. An Epistemic State bullet wrongly called five abbreviation expansions the author's. The GAO archive link pointed to a capture dated after the editorial date, and now points to an identical capture of 5 November.
+- **A393.** The Venus and Eve comparison claimed more than its values show.
+- **A394.** The defence risk register has thirteen columns, not fourteen.
+- **All four.** Unlabelled or unlisted inferences and undisclosed weaknesses were added to the Epistemic States.
+
+**Verification.** All checks pass on all four. A full deploy gate ran on a scratch copy of the committed tree with all four as posts: 390 posts, 0 verifier warnings, the build, and 558 pages with no rendered findings.
+
+**For you.**
+1. **A393's For Official Use quotations.** Each is one sentence: three from the delta-v guideline, three from GOCE, two from JUICE and one from the margin philosophy. Whether that is brief is your call.
+2. **Disclosure phrases.** Phrases such as "read for this article" disclose evidence and sit near the rule against self-description.
+3. **A391's citations.** Annex 13 is cited to ICAO's store page because the Annex is sold. DoDI 6055.07 is cited to its issuing site, though the copy read came from an NTSB docket. Both are disclosed.
+4. **A392's Ariane 6 currency.** The Arianespace page that links the current Ariane 6 manual could be cited as a 79th reference. It is optional.
+
+## Previous Report (2026-11-22, first entry)
+
 **Date**: 2026-11-22 (first entry)
 **Task**: **Reference density pass on A391 to A394. Done, committed locally, not pushed, not published.**
 

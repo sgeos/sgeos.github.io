@@ -36,7 +36,8 @@ master session's and provisional. Research is under `tmp/a392/`, `tmp/a393/` and
 **Current status 2026-11-18. Drafted, independently reviewed, findings applied, committed locally, not published.**
 Each article's review findings and their dispositions are in `tmp/a39N/review/FINDINGS.md`. An equation density pass followed on 2026-11-21, with A391, and a scratch deploy gate passed with all four built
 as posts. A reference density pass followed on 2026-11-22, A391 going from 61 to 70 references, and the gate
-passed again. No URL check or source-database import has run.
+passed again. A publication readiness pass followed on 2026-11-25 and the gate passed. A language pass is under way.
+No URL check or source-database import has run.
 
 ## Incident Reporting Standards in Space Agencies and Aerospace A391 DRAFT
 
