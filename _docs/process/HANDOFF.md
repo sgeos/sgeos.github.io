@@ -11,27 +11,24 @@ resuming agent. Read it first, validate it, then read the live channels.
 ## Validity
 
 - **Branch**: `master`
-- **Parent commit** (the repository state this handoff describes): `17ce35e`
-- **Written**: 2026-11-25, by the master blog session on Claude Opus 5.5, after the language pass on A391 to A394.
-  This file's own commit sits directly on top, so `git rev-parse HEAD~1` must print `17ce35e...` for this handoff
+- **Parent commit** (the repository state this handoff describes): `b5ebd61`
+- **Written**: 2026-12-04, by the master blog session on Claude Opus 5.5, after publishing A391 to A394.
+  This file's own commit sits directly on top, so `git rev-parse HEAD~1` must print `b5ebd61...` for this handoff
   to be valid. `python3 _lib/blog.py handoff` makes that comparison.
 - **Tree at write**: clean for the master session. The untracked `multi_agent_space_simulation_*` drafts and
   `_sources/equations/A387.toml` and `A388.toml` belong to two sister sessions. **Do not edit, stage, commit, move,
   number or date them.**
-- **PUSH STATE.** `origin/master` is `c95e535`, the A386 publication. Every later commit, including this file's,
-  is local and unpushed.
-- **PUBLICATION STATE.** A1 to A386 are published, and A386 is confirmed live. A391 to A394 are drafts through
-  review, equation density, reference density, publication readiness and pathological language.
+- **PUSH STATE.** This commit is pushed to `ci/a391-a394-publication`. When `CI result` passes, `master` is
+  fast-forwarded to it and the branch is deleted. If `origin/master` is behind `HEAD` on resume, check that branch's
+  CI run and finish the fast-forward, or report a failure.
+- **PUBLICATION STATE.** A1 to A386 and A391 to A394 are published. A387 to A389 are sister drafts and A390 is
+  held. The next free number is A395.
 
 ## Resume Here
 
-**Nothing is in flight.** Wait for the operator. The latest report is `REVERSE_PROMPT.md`, second entry of 2026-11-25.
-Passes done on A391 to A394: independent review, equation density, reference density, publication readiness and
-pathological language, each committed per article. Remaining in the operator's usual order: the source-database
-import and the full URL check. Run neither without the operator's word. The import follows
-`_docs/process/SOURCE_CONVERSION.md`; never rerun it on a converted draft.
-
-The pass briefs are under `tmp/*_PASS_BRIEF.md`. Scratch gate copies under `tmp/gate_*` may be removed.
+**A391 to A394 are published** on the operator's instruction of 2026-12-04, without the source-database import and
+the full URL check. The release announcements are in `REVERSE_PROMPT.md`, first entry of 2026-12-04. **Nothing else
+is in flight.** Wait for the operator. The import and URL check may follow publication if the operator asks.
 
 ## Resume Here (superseded, written 2026-11-22 after the reference pass)
 
