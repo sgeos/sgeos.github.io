@@ -4,6 +4,105 @@
 
 ## Last Updated
 
+**Date**: 2026-12-04 (first entry)
+**Task**: **A391 to A394 published on your instruction**, in the two-commit pattern, at their editorial dates of 8 to 11 November 2026.
+
+**What was done.** The four drafts, each committed after every pass, moved to `_posts/` under their dated names. They had not been imported into the source database, so no name map needed renaming. `./_check.sh` passed in the main checkout with all four in place: 390 posts, the build, and a rendered audit of 558 pages with no findings. The verifier's one warning is in a sister draft, which the push does not carry. The push goes through a `ci/` branch.
+
+**Published without two of the usual passes, as you instructed.** There was no import into the source database, so the reference lists remain in the legacy format. There was no full URL check beyond the links individually checked during the passes.
+
+**URLs.**
+- A391, https://sgeos.github.io/aerospace/engineering/safety/2026/11/11/incident_reporting_standards_space_aerospace.html
+- A392, https://sgeos.github.io/aerospace/engineering/space/2026/11/10/vehicle_specification_documents_space_aerospace.html
+- A393, https://sgeos.github.io/aerospace/engineering/space/2026/11/09/mission_planning_reporting_space_aerospace.html
+- A394, https://sgeos.github.io/aerospace/engineering/management/2026/11/08/program_financial_management_space_agencies.html
+
+**Release announcements, for you to review before posting.**
+
+A391.
+
+```
+New Blog Post: Incident Reporting Standards in Space Agencies and Aerospace
+
+How do NASA, civil aviation, commercial launch regulators and the European space standards report that something went wrong? This survey reads their governing documents side by side and consolidates them into a report structure a small programme can use.
+
+Key takeaways:
+- The regimes share a structure beneath vocabularies that do not match: decide whether an event is reportable, grade it by consequence, record it quickly, investigate to prevent rather than to blame, and close on stated conditions.
+- A severity class is worth having only where something depends on it, which is why the FAA dropped the classes it had proposed.
+- Some standards close a report when the corrective action is taken, others only when it is shown to work.
+
+You can read the full article here:
+https://sgeos.github.io/aerospace/engineering/safety/2026/11/11/incident_reporting_standards_space_aerospace.html
+
+Let me know your thoughts. I would love to hear how your own organisation decides when an incident report is closed!
+
+hashtag#Aerospace hashtag#Safety hashtag#NASA hashtag#IncidentReporting hashtag#RootCauseAnalysis hashtag#SystemsEngineering
+```
+
+A392.
+
+```
+New Blog Post: Vehicle Specification Documents in Space Agencies and Aerospace
+
+What does a real specification of a launch vehicle or spacecraft contain? This survey reads the NASA, defence and European standards and the operators' own user's guides, and ends with a one-vehicle specification sheet.
+
+Key takeaways:
+- A specification, a configuration baseline, a bill of materials and a mass statement with its margins are separate records with separate owners.
+- A mass margin given as a percentage means nothing until its denominator is stated, and NASA's own guidance prints three.
+- Technology readiness level 6 on NASA's scale corresponds to level 7 on the ISO scale, so a readiness claim should name its scale.
+
+You can read the full article here:
+https://sgeos.github.io/aerospace/engineering/space/2026/11/10/vehicle_specification_documents_space_aerospace.html
+
+Let me know your thoughts. I would love to hear how your team documents the heritage of a design!
+
+hashtag#Aerospace hashtag#SystemsEngineering hashtag#Spacecraft hashtag#LaunchVehicles hashtag#ConfigurationManagement hashtag#TRL
+```
+
+A393.
+
+```
+New Blog Post: Mission Planning and Reporting Standards in Space Agencies
+
+How do space agencies document a mission before, during and after flight, and how should a mission flown in a simulator or analogue state what it can and cannot show? This survey covers both.
+
+Key takeaways:
+- NASA's tables of review criteria are recommended practice, and the binding text for a review is the plan the project writes for it.
+- Mission reports compare planned and actual values in their consumables and performance tables, which gives a template for any post-flight report.
+- NASA's standard for models and simulations sets out how to record the limits of a stand-in and how to warn when a result leaves its validated domain.
+
+You can read the full article here:
+https://sgeos.github.io/aerospace/engineering/space/2026/11/09/mission_planning_reporting_space_aerospace.html
+
+Let me know your thoughts. I would love to hear how you document the limits of a simulator or analogue!
+
+hashtag#Aerospace hashtag#MissionPlanning hashtag#NASA hashtag#ESA hashtag#ModelingAndSimulation hashtag#SpaceOperations
+```
+
+A394.
+
+```
+New Blog Post: Programme and Financial Management Standards in Space Agencies
+
+How do space agencies plan a programme, track its progress and account for its money? This survey reads NASA, defence and European practice and ends with a status report and a set of financial records a small programme can keep.
+
+Key takeaways:
+- United States practice measures performance with earned value, while the European management standards read compare a baseline with a current forecast.
+- The phrase cost per mission names at least five quantities of different kinds, so a figure without its definition cannot be compared with another.
+- Every earned value formula is given as its source prints it, with a worked example.
+
+You can read the full article here:
+https://sgeos.github.io/aerospace/engineering/management/2026/11/08/program_financial_management_space_agencies.html
+
+Let me know your thoughts. I would love to hear how your programme states its cost per mission!
+
+hashtag#Aerospace hashtag#ProgramManagement hashtag#EarnedValue hashtag#CostEstimating hashtag#NASA hashtag#ProjectControls
+```
+
+**Still open.** The source-database import and URL check for A391 to A394, which can follow publication. The reading-date wording, the For Official Use quotations in A392 and A393, and the citation choices listed in the entries of 2026-11-25.
+
+## Previous Report (2026-11-25, second entry)
+
 **Date**: 2026-11-25 (second entry)
 **Task**: **Pathological language pass on A391 to A394. Done, committed locally, not pushed, not published.**
 

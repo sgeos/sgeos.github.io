@@ -17,7 +17,7 @@ Missing sections and prose will need to be drafted.
 Stubs and largely incomplete drafts are assessed for topicality and publication merit.
 
 
-## Standards Survey Series A392 to A394 DRAFT
+## Standards Survey Series A392 to A394 PUBLISHED
 
 Three analytical surveys requested by the Ikria line in cross-session messages that relayed the pilot's words, so that
 a programme run in a simulation can model its records on agency and industry practice. Numbers and dates are the
@@ -33,15 +33,15 @@ master session's and provisional. Research is under `tmp/a392/`, `tmp/a393/` and
   Standards in Space Agencies*, dated 2026-11-08, categories `aerospace engineering management`. About 18,700 words, 55
   references, 34 equations. Ends with a programme status report and a set of financial records.
 
-**Current status 2026-11-18. Drafted, independently reviewed, findings applied, committed locally, not published.**
+**Published 2026-12-04** as `_posts/2026-11-10-vehicle_specification_documents_space_aerospace.markdown`, `_posts/2026-11-09-mission_planning_reporting_space_aerospace.markdown` and `_posts/2026-11-08-program_financial_management_space_agencies.markdown`, without the source-database import or the full URL check. **Earlier status 2026-11-18. Drafted, independently reviewed, findings applied, committed locally, not published.**
 Each article's review findings and their dispositions are in `tmp/a39N/review/FINDINGS.md`. An equation density pass followed on 2026-11-21, with A391, and a scratch deploy gate passed with all four built
 as posts. A reference density pass followed on 2026-11-22, A391 going from 61 to 70 references, and the gate
 passed again. A publication readiness pass followed on 2026-11-25 and the gate passed. A pathological language pass followed the same day, and the gate passed again.
 No URL check or source-database import has run.
 
-## Incident Reporting Standards in Space Agencies and Aerospace A391 DRAFT
+## Incident Reporting Standards in Space Agencies and Aerospace A391 PUBLISHED
 
-`_drafts/incident_reporting_standards_space_aerospace.markdown`, A391, analytical essay, categories
+`_posts/2026-11-11-incident_reporting_standards_space_aerospace.markdown`, A391, **published 2026-12-04**, analytical essay, categories
 `aerospace engineering safety`, standalone. The number is provisional, since A387 to A390 are reserved for the
 multi-agent series, and the pilot has not confirmed it. The Ikria line requested the article in a cross-session message
 of 2026-11-14 that relayed the pilot's words, so that its incident report template can rest on agency and industry
